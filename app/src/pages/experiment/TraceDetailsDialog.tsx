@@ -5,14 +5,14 @@ import {
   DialogCloseButton,
   LinkButton,
   Loading,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { TraceDetails } from "@phoenix/pages/trace";
+} from "@butterpaper/components/core/dialog";
+import { TraceDetails } from "@butterpaper/pages/trace";
 
 export function TraceDetailsDialog({
   traceId,

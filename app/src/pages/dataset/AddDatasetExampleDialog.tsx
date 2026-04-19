@@ -5,7 +5,7 @@ import { Controller, useForm } from "react-hook-form";
 import { useHotkeys } from "react-hotkeys-hook";
 import { graphql, useMutation } from "react-relay";
 
-import type { CardProps } from "@phoenix/components";
+import type { CardProps } from "@butterpaper/components";
 import {
   Alert,
   Button,
@@ -23,21 +23,21 @@ import {
   TextField,
   View,
   VisuallyHidden,
-} from "@phoenix/components";
-import { JSONEditor } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import { JSONEditor } from "@butterpaper/components/code";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { useModifierKey } from "@phoenix/hooks/useModifierKey";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { useModifierKey } from "@butterpaper/hooks/useModifierKey";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 import {
   createEmptyJSONStructure,
   isJSONObjectString,
-} from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/utils/jsonUtils";
 
 import type { AddDatasetExampleDialogMutation } from "./__generated__/AddDatasetExampleDialogMutation.graphql";
 

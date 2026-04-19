@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Alert, Button, Icon, Icons } from "@phoenix/components";
+import { Alert, Button, Icon, Icons } from "@butterpaper/components";
 
 const meta: Meta<typeof Alert> = {
   title: "Core/Feedback/Alert",

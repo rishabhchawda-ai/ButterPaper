@@ -13,8 +13,8 @@ import {
   Popover,
   SelectChevronUpDownIcon,
   View,
-} from "@phoenix/components";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
+} from "@butterpaper/components";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
 
 import type { SpanColumnSelector_annotations$key } from "./__generated__/SpanColumnSelector_annotations.graphql";
 const UN_HIDABLE_COLUMN_IDS = ["spanKind", "name"];

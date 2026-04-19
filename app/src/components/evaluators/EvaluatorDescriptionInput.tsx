@@ -1,12 +1,12 @@
 import React, { useEffect } from "react";
 import { Controller, useForm } from "react-hook-form";
 
-import { FieldError, Input, Label } from "@phoenix/components";
-import { TextField, type TextFieldProps } from "@phoenix/components/core/field";
+import { FieldError, Input, Label } from "@butterpaper/components";
+import { TextField, type TextFieldProps } from "@butterpaper/components/core/field";
 import {
   useEvaluatorStore,
   useEvaluatorStoreInstance,
-} from "@phoenix/contexts/EvaluatorContext";
+} from "@butterpaper/contexts/EvaluatorContext";
 
 const useEvaluatorDescriptionInputForm = () => {
   const store = useEvaluatorStoreInstance();

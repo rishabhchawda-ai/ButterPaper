@@ -17,12 +17,12 @@ import {
   TabList,
   Tabs,
   View,
-} from "@phoenix/components";
-import type { APIKeyFormParams } from "@phoenix/components/auth";
+} from "@butterpaper/components";
+import type { APIKeyFormParams } from "@butterpaper/components/auth";
 import {
   CreateAPIKeyDialog,
   OneTimeAPIKeyDialog,
-} from "@phoenix/components/auth";
+} from "@butterpaper/components/auth";
 
 import type { APIKeysCardCreateSystemAPIKeyMutation } from "./__generated__/APIKeysCardCreateSystemAPIKeyMutation.graphql";
 import type { APIKeysCardQuery } from "./__generated__/APIKeysCardQuery.graphql";

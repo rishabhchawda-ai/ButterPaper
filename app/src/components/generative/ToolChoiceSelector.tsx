@@ -9,9 +9,9 @@ import {
   SelectItem,
   SelectValue,
   Token,
-} from "@phoenix/components";
-import type { CanonicalToolChoice } from "@phoenix/store/playground/types";
-import { assertUnreachable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import type { CanonicalToolChoice } from "@butterpaper/store/playground/types";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 /**
  * Per-provider configuration for rendering tool choice options.

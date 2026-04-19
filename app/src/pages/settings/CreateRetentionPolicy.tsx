@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { ConnectionHandler, graphql, useMutation } from "react-relay";
 
-import { Alert } from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+import { Alert } from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type {
   CreateRetentionPolicyMutation,

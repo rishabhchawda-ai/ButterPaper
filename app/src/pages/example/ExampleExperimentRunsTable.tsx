@@ -9,15 +9,15 @@ import { useCallback, useMemo, useRef } from "react";
 import { graphql, usePaginationFragment } from "react-relay";
 import { useNavigate } from "react-router";
 
-import { Button, Flex, Icon, Icons, Text, View } from "@phoenix/components";
+import { Button, Flex, Icon, Icons, Text, View } from "@butterpaper/components";
 import {
   AnnotationLabel,
   AnnotationTooltip,
-} from "@phoenix/components/annotation";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TextCell } from "@phoenix/components/table/TextCell";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+} from "@butterpaper/components/annotation";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TextCell } from "@butterpaper/components/table/TextCell";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 
 import type { ExampleExperimentRunsTableFragment$key } from "./__generated__/ExampleExperimentRunsTableFragment.graphql";
 import type { ExampleExperimentRunsTableQuery } from "./__generated__/ExampleExperimentRunsTableQuery.graphql";

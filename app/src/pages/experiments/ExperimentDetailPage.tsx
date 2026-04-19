@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { DialogTrigger } from "react-aria-components";
 import { useNavigate, useParams } from "react-router";
 
-import { Loading, Modal, ModalOverlay } from "@phoenix/components";
+import { Loading, Modal, ModalOverlay } from "@butterpaper/components";
 
 import { ExperimentDetailsDialog } from "./ExperimentDetailsDialog";
 

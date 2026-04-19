@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 
-import { Text } from "@phoenix/components";
-import { formatNumber } from "@phoenix/utils/numberFormatUtils";
+import { Text } from "@butterpaper/components";
+import { formatNumber } from "@butterpaper/utils/numberFormatUtils";
 
 const tokenCountDetailsCSS = css`
   display: flex;

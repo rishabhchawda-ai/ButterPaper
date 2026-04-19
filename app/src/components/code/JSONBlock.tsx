@@ -8,7 +8,7 @@ import type {
 import CodeMirror, { EditorView } from "@uiw/react-codemirror";
 import { useMemo } from "react";
 
-import { useTheme } from "@phoenix/contexts";
+import { useTheme } from "@butterpaper/contexts";
 
 type JSONBlockProps = Omit<
   ReactCodeMirrorProps,

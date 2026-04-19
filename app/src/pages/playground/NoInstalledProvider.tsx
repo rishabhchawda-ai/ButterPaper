@@ -1,6 +1,6 @@
-import { Flex, Text, View } from "@phoenix/components";
-import { BashBlock } from "@phoenix/components/code";
-import { Empty } from "@phoenix/components/core/Empty";
+import { Flex, Text, View } from "@butterpaper/components";
+import { BashBlock } from "@butterpaper/components/code";
+import { Empty } from "@butterpaper/components/core/Empty";
 
 import type { PlaygroundQuery$data } from "./__generated__/PlaygroundQuery.graphql";
 

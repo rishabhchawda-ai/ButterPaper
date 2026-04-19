@@ -7,10 +7,10 @@ import {
   IconButton,
   Icons,
   Text,
-} from "@phoenix/components";
-import { AnnotationNameAndValue } from "@phoenix/components/annotation";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import type { EvaluatorKind } from "@phoenix/types";
+} from "@butterpaper/components";
+import { AnnotationNameAndValue } from "@butterpaper/components/annotation";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import type { EvaluatorKind } from "@butterpaper/types";
 
 export type EvaluatorItem = {
   id: string;

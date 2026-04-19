@@ -1,6 +1,6 @@
 import { graphql } from "relay-runtime";
 
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
 
 import type { GeneratedContextFile } from "../types";
 import { createGraphqlContextFile, createJsonContextFile } from "./shared";
@@ -42,16 +42,16 @@ export function buildDatasetStarterFiles(
 ): GeneratedContextFile[] {
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/dataset-by-id.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/examples/dataset-by-id.graphql`,
       request: datasetByIdQuery,
       requestName: "datasetPageContextByIdQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/dataset-by-id.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/examples/dataset-by-id.variables.json`,
       value: { id: datasetId },
     }),
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/dataset-experiments.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/examples/dataset-experiments.graphql`,
       request: datasetExperimentsQuery,
       requestName: "datasetPageContextExperimentsQuery",
     }),
@@ -67,12 +67,12 @@ export function buildDatasetRecipeFiles(
 
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/dataset-experiments.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/dataset-experiments.graphql`,
       request: datasetExperimentsQuery,
       requestName: "datasetPageContextExperimentsQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/dataset-experiments.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/dataset-experiments.variables.json`,
       value: { id: datasetId },
     }),
   ];

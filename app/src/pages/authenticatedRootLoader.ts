@@ -1,8 +1,8 @@
 import { fetchQuery, graphql } from "react-relay";
 import { redirect } from "react-router";
 
-import RelayEnvironment from "@phoenix/RelayEnvironment";
-import { createRedirectUrlWithReturn } from "@phoenix/utils/routingUtils";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
+import { createRedirectUrlWithReturn } from "@butterpaper/utils/routingUtils";
 
 import type { authenticatedRootLoaderQuery } from "./__generated__/authenticatedRootLoaderQuery.graphql";
 

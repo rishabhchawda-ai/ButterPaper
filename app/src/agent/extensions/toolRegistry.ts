@@ -4,20 +4,20 @@ import type { UIMessage } from "ai";
 import {
   bashToolDefinition,
   getBashToolInput,
-} from "@phoenix/agent/tools/bash";
-import type { BashToolInput } from "@phoenix/agent/tools/bash";
+} from "@butterpaper/agent/tools/bash";
+import type { BashToolInput } from "@butterpaper/agent/tools/bash";
 /**
  * For the workflow to add, edit, or remove a frontend tool, see
- * `.agents/skills/phoenix-pxi/rules/extending-frontend-tool-registry.md`.
+ * `.agents/skills/ButterPaper-pxi/rules/extending-frontend-tool-registry.md`.
  */
-import { handleBashToolCall } from "@phoenix/agent/tools/bash/handleBashToolCall";
+import { handleBashToolCall } from "@butterpaper/agent/tools/bash/handleBashToolCall";
 import {
   elicitToolDefinition,
   parseElicitToolInput,
-} from "@phoenix/agent/tools/elicit";
-import type { ElicitToolInput } from "@phoenix/agent/tools/elicit";
-import type { FrontendToolDefinition } from "@phoenix/agent/tools/types";
-import type { AgentStore } from "@phoenix/store/agentStore";
+} from "@butterpaper/agent/tools/elicit";
+import type { ElicitToolInput } from "@butterpaper/agent/tools/elicit";
+import type { FrontendToolDefinition } from "@butterpaper/agent/tools/types";
+import type { AgentStore } from "@butterpaper/store/agentStore";
 
 import {
   getAgentCapabilityDefinition,

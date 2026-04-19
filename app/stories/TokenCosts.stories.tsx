@@ -2,9 +2,9 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { Suspense } from "react";
 import { Pressable } from "react-aria";
 
-import { Loading, RichTooltip, TooltipTrigger } from "@phoenix/components";
-import { TokenCosts } from "@phoenix/components/trace/TokenCosts";
-import { TokenCostsDetails } from "@phoenix/components/trace/TokenCostsDetails";
+import { Loading, RichTooltip, TooltipTrigger } from "@butterpaper/components";
+import { TokenCosts } from "@butterpaper/components/trace/TokenCosts";
+import { TokenCostsDetails } from "@butterpaper/components/trace/TokenCostsDetails";
 
 /**
  * TokenCosts displays a cost value with an icon. When composed with tooltips,

@@ -1,5 +1,5 @@
-import { Icon, Icons } from "@phoenix/components";
-import { assertUnreachable } from "@phoenix/typeUtils";
+import { Icon, Icons } from "@butterpaper/components";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import type { SpanStatusCodeType } from "./types";
 import { useSpanStatusCodeColor } from "./useSpanStatusCodeColor";

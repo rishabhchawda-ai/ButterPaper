@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { PropsWithChildren } from "react";
 
-import { Text } from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+import { Text } from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 
 /**
  * Component that renders a small preview of the plot item

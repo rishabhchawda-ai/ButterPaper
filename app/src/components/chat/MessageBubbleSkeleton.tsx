@@ -1,6 +1,6 @@
 import { css } from "@emotion/react";
 
-import { Skeleton } from "@phoenix/components";
+import { Skeleton } from "@butterpaper/components";
 
 import { messageContainerCSS, messageRowCSS } from "./styles";
 

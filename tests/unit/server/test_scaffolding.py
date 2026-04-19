@@ -3,8 +3,8 @@ from datetime import datetime, timedelta, timezone
 import pytest
 from sqlalchemy import select
 
-from phoenix.db import models
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.fixture

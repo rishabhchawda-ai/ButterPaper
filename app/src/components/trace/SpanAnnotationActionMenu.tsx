@@ -1,7 +1,7 @@
 import { startTransition, useCallback, useRef, useState } from "react";
 import { graphql, useMutation } from "react-relay";
 
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Button,
   Dialog,
@@ -16,14 +16,14 @@ import {
   Popover,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogContent,
   DialogHeader,
   DialogTitle,
-} from "@phoenix/components/core/dialog";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import type { NotificationHookParams } from "@phoenix/contexts/NotificationContext";
+} from "@butterpaper/components/core/dialog";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import type { NotificationHookParams } from "@butterpaper/contexts/NotificationContext";
 
 import type { SpanAnnotationActionMenuDeleteMutation } from "./__generated__/SpanAnnotationActionMenuDeleteMutation.graphql";
 

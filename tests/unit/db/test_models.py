@@ -10,9 +10,9 @@ from deepdiff.diff import DeepDiff
 from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 
-from phoenix.db import models
-from phoenix.db.helpers import SupportedSQLDialect
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.helpers import SupportedSQLDialect
+from butterpaper.db.types.annotation_configs import (
     AnnotationConfigType,
     CategoricalAnnotationConfig,
     CategoricalAnnotationValue,
@@ -21,17 +21,17 @@ from phoenix.db.types.annotation_configs import (
     OptimizationDirection,
     OutputConfigType,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptOpenAIInvocationParameters,
     PromptOpenAIInvocationParametersContent,
     PromptStringTemplate,
     PromptTemplateFormat,
     PromptTemplateType,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 async def test_projects_with_session_injection(

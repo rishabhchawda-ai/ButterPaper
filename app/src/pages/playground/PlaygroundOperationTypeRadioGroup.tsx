@@ -1,6 +1,6 @@
-import { ToggleButton, ToggleButtonGroup } from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import type { GenAIOperationType } from "@phoenix/store";
+import { ToggleButton, ToggleButtonGroup } from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import type { GenAIOperationType } from "@butterpaper/store";
 
 function isGenAIOperationType(v: string): v is GenAIOperationType {
   return v === "chat" || v === "text_completion";

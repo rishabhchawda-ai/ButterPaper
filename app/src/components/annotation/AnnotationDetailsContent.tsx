@@ -1,8 +1,8 @@
-import { Flex, Text, View } from "@phoenix/components";
-import { AnnotationColorSwatch } from "@phoenix/components/annotation/AnnotationColorSwatch";
-import { JSONText } from "@phoenix/components/code/JSONText";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { floatFormatter } from "@phoenix/utils/numberFormatUtils";
+import { Flex, Text, View } from "@butterpaper/components";
+import { AnnotationColorSwatch } from "@butterpaper/components/annotation/AnnotationColorSwatch";
+import { JSONText } from "@butterpaper/components/code/JSONText";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { floatFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import { AnnotationScoreText } from "./AnnotationScoreText";
 import type { Annotation } from "./types";

@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import type { PropsWithChildren } from "react";
 
-import { View } from "@phoenix/components";
+import { View } from "@butterpaper/components";
 
 export function AuthLayout({ children }: PropsWithChildren) {
   return (
@@ -52,13 +52,13 @@ export function AuthLayout({ children }: PropsWithChildren) {
           }
         `}
       >
-        <a href="https://arize.com/docs/phoenix">Documentation</a>|
-        <a href="https://join.slack.com/t/arize-ai/shared_invite/zt-3r07iavnk-ammtATWSlF0pSrd1DsMW7g">
+        <a href="https://ButterPaper.com/docs/ButterPaper">Documentation</a>|
+        <a href="https://join.slack.com/t/ButterPaper/shared_invite/zt-3r07iavnk-ammtATWSlF0pSrd1DsMW7g">
           Community
         </a>
-        |<a href="https://twitter.com/ArizePhoenix">Social</a>|
-        <a href="https://github.com/Arize-ai/phoenix">GitHub</a>|
-        <a href="https://github.com/Arize-ai/phoenix/releases">{`arize-phoenix v${window.Config.platformVersion}`}</a>
+        |<a href="https://twitter.com/ButterPaperButterPaper">Social</a>|
+        <a href="https://github.com/ButterPaper/ButterPaper">GitHub</a>|
+        <a href="https://github.com/ButterPaper/ButterPaper/releases">{`ButterPaper v${window.Config.platformVersion}`}</a>
       </footer>
     </main>
   );

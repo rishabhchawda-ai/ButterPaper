@@ -1,7 +1,7 @@
-import { IconButton } from "@phoenix/components/core/button";
-import { Icon, FileOutline, CloseOutline } from "@phoenix/components/core/icon";
-import { ProgressBar } from "@phoenix/components/core/progress";
-import { storageSizeFormatter } from "@phoenix/utils/storageSizeFormatUtils";
+import { IconButton } from "@butterpaper/components/core/button";
+import { Icon, FileOutline, CloseOutline } from "@butterpaper/components/core/icon";
+import { ProgressBar } from "@butterpaper/components/core/progress";
+import { storageSizeFormatter } from "@butterpaper/utils/storageSizeFormatUtils";
 
 import type { FileListItemProps, FileWithProgress } from "./types";
 

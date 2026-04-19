@@ -1,9 +1,9 @@
-import { ExternalLink, Heading, Text, View } from "@phoenix/components";
+import { ExternalLink, Heading, Text, View } from "@butterpaper/components";
 import {
   CodeWrap,
   PackageManagerCommandBlock,
   PythonBlockWithCopy,
-} from "@phoenix/components/code";
+} from "@butterpaper/components/code";
 const ADD_SESSION_ID_PYTHON = `import uuid
 
 import openai
@@ -90,7 +90,7 @@ export function PythonSessionsGuide() {
       <View paddingBottom="size-100" paddingTop="size-100">
         <Text>
           For more information on how to use sessions, consult the{" "}
-          <ExternalLink href="https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-sessions">
+          <ExternalLink href="https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-sessions">
             documentation
           </ExternalLink>
         </Text>

@@ -1,6 +1,6 @@
 import type { Selection } from "react-aria-components";
 
-import { getAgentCapabilitiesForControlSurface } from "@phoenix/agent/extensions/capabilities";
+import { getAgentCapabilitiesForControlSurface } from "@butterpaper/agent/extensions/capabilities";
 import {
   Icon,
   Icons,
@@ -8,9 +8,9 @@ import {
   MenuContainer,
   MenuItem,
   MenuTrigger,
-} from "@phoenix/components";
-import { PromptInputButton } from "@phoenix/components/ai/prompt-input";
-import { useAgentContext, useAgentStore } from "@phoenix/contexts/AgentContext";
+} from "@butterpaper/components";
+import { PromptInputButton } from "@butterpaper/components/ai/prompt-input";
+import { useAgentContext, useAgentStore } from "@butterpaper/contexts/AgentContext";
 
 /** Capability controls that should be shown in the prompt toolbar debug menu. */
 const debugMenuCapabilities =

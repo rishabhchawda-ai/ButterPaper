@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Badge, Icon, Icons } from "@phoenix/components";
-import type { BadgeProps } from "@phoenix/components/core/badge";
+import { Badge, Icon, Icons } from "@butterpaper/components";
+import type { BadgeProps } from "@butterpaper/components/core/badge";
 
 const meta: Meta<typeof Badge> = {
   title: "Core/Badge",

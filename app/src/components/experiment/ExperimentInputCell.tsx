@@ -1,13 +1,13 @@
 import { css } from "@emotion/react";
 
-import { Flex, Icon, IconButton, Icons, Text } from "@phoenix/components";
+import { Flex, Icon, IconButton, Icons, Text } from "@butterpaper/components";
 import {
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components/core/tooltip";
-import { DynamicContent } from "@phoenix/components/DynamicContent";
-import { CellTop, OverflowCell } from "@phoenix/components/table";
+} from "@butterpaper/components/core/tooltip";
+import { DynamicContent } from "@butterpaper/components/DynamicContent";
+import { CellTop, OverflowCell } from "@butterpaper/components/table";
 
 const contentCSS = css`
   flex: none;

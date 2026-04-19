@@ -2,7 +2,7 @@ import type { Dispatch, PropsWithChildren, SetStateAction } from "react";
 import { createContext, useContext, useState } from "react";
 import invariant from "tiny-invariant";
 
-import type { DatasetEvaluatorSort } from "@phoenix/pages/dataset/evaluators/__generated__/DatasetEvaluatorsTableEvaluatorsQuery.graphql";
+import type { DatasetEvaluatorSort } from "@butterpaper/pages/dataset/evaluators/__generated__/DatasetEvaluatorsTableEvaluatorsQuery.graphql";
 
 export type DatasetEvaluatorsFilterContext = {
   filter: string;

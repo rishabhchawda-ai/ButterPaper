@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import type { ReactNode, SyntheticEvent } from "react";
 
-import { useTheme } from "@phoenix/contexts/ThemeContext";
+import { useTheme } from "@butterpaper/contexts/ThemeContext";
 
 import { Text } from "../content";
 import { CloseOutline, Icon } from "../icon";

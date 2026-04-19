@@ -87,5 +87,5 @@ export interface BashToolRuntime {
       customCommandPolicy?: BashCustomCommandPolicy;
     }
   ) => Promise<BashToolCommandResult>;
-  replacePhoenixFiles: (files: InitialFiles) => Promise<void>;
+  replaceButterPaperFiles: (files: InitialFiles) => Promise<void>;
 }

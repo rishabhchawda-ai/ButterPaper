@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { useCallback, useState } from "react";
 
-import { Timer } from "@phoenix/components";
+import { Timer } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Feedback/Timer",

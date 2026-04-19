@@ -1,6 +1,6 @@
 import pytest
 
-from phoenix.server.utils import get_root_path, prepend_root_path
+from butterpaper.server.utils import get_root_path, prepend_root_path
 
 
 class TestGetRootPath:

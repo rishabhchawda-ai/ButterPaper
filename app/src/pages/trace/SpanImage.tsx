@@ -2,8 +2,8 @@ import { css } from "@emotion/react";
 import type { ReactNode } from "react";
 import { useState } from "react";
 
-import { Button, Icon, Icons } from "@phoenix/components";
-import { classNames } from "@phoenix/utils/classNames";
+import { Button, Icon, Icons } from "@butterpaper/components";
+import { classNames } from "@butterpaper/utils/classNames";
 
 type SpanImageProps = {
   /**

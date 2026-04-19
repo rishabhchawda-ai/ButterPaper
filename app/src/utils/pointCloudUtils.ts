@@ -1,4 +1,4 @@
-import { InferencesRole } from "@phoenix/types";
+import { InferencesRole } from "@butterpaper/types";
 
 export function getInferencesRoleFromEventId(eventId: string): InferencesRole {
   if (eventId.includes("PRIMARY")) {

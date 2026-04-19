@@ -45,7 +45,7 @@ COPY ./uv.lock /phoenix/
 COPY ./LICENSE /phoenix/
 COPY ./IP_NOTICE /phoenix/
 COPY ./README.md /phoenix/
-COPY --from=frontend-builder /phoenix/src/phoenix/server/static/ /phoenix/src/phoenix/server/static/
+COPY --from=frontend-builder /phoenix/src/butterpaper/server/static/ /phoenix/src/butterpaper/server/static/
 RUN uv sync \
   --no-dev \
   --no-install-project \

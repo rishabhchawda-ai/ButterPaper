@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { useRef, useState } from "react";
 
-import type { DialogProps } from "@phoenix/components";
+import type { DialogProps } from "@butterpaper/components";
 import {
   Button,
   Dialog,
@@ -10,14 +10,14 @@ import {
   type PopoverProps,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
+} from "@butterpaper/components/core/dialog";
 
 const meta: Meta = {
   title: "Core/Overlays/Dialog",

@@ -13,9 +13,9 @@ import {
   Label,
   TextField,
   View,
-} from "@phoenix/components";
-import { ComboBox, ComboBoxItem } from "@phoenix/components/core/combobox";
-import { useNotifySuccess } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { ComboBox, ComboBoxItem } from "@butterpaper/components/core/combobox";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import type { DocumentAnnotationFormCreateMutation } from "./__generated__/DocumentAnnotationFormCreateMutation.graphql";
 import type { DocumentAnnotationFormPatchMutation } from "./__generated__/DocumentAnnotationFormPatchMutation.graphql";

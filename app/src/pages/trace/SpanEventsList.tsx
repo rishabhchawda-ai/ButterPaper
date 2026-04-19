@@ -11,9 +11,9 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { useTimeFormatters } from "@phoenix/hooks";
+} from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { useTimeFormatters } from "@butterpaper/hooks";
 
 import type { SpanEventsListQuery } from "./__generated__/SpanEventsListQuery.graphql";
 import { ReadonlyJSONBlock } from "./ReadonlyJSONBlock";

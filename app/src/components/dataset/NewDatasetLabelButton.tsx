@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { DataID } from "react-relay";
 
-import { Button, DialogTrigger, Icon, Icons } from "@phoenix/components";
-import { Modal, ModalOverlay } from "@phoenix/components/core/overlay";
+import { Button, DialogTrigger, Icon, Icons } from "@butterpaper/components";
+import { Modal, ModalOverlay } from "@butterpaper/components/core/overlay";
 
 import { NewDatasetLabelDialog } from "./NewDatasetLabelDialog";
 

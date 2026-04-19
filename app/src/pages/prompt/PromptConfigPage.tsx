@@ -2,9 +2,9 @@ import { usePreloadedQuery } from "react-relay";
 import { useLoaderData } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Flex, View } from "@phoenix/components";
-import type { PromptConfigLoaderData } from "@phoenix/pages/prompt/promptConfigLoader";
-import { promptConfigLoaderQuery } from "@phoenix/pages/prompt/promptConfigLoader";
+import { Flex, View } from "@butterpaper/components";
+import type { PromptConfigLoaderData } from "@butterpaper/pages/prompt/promptConfigLoader";
+import { promptConfigLoaderQuery } from "@butterpaper/pages/prompt/promptConfigLoader";
 
 import type { promptConfigLoaderQuery as PromptConfigLoaderQuery } from "./__generated__/promptConfigLoaderQuery.graphql";
 import { PromptVersionTagsConfigCard } from "./PromptVersionTagsConfigCard";

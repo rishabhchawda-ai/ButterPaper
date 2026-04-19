@@ -9,9 +9,9 @@ import {
   Icons,
   LinkButton,
   Text,
-} from "@phoenix/components";
-import { compactResizeHandleCSS } from "@phoenix/components/resize/styles";
-import type { AgentSession } from "@phoenix/store/agentStore";
+} from "@butterpaper/components";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize/styles";
+import type { AgentSession } from "@butterpaper/store/agentStore";
 
 import { PxiGlyph } from "./PxiGlyph";
 import { SessionListMenu } from "./SessionListMenu";

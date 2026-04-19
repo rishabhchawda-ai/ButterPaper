@@ -2,8 +2,8 @@ import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { useState } from "react";
 
-import { Text, View } from "@phoenix/components";
-import { JSONBlock } from "@phoenix/components/code";
+import { Text, View } from "@butterpaper/components";
+import { JSONBlock } from "@butterpaper/components/code";
 
 import { OverflowCell } from "../src/components/table/OverflowCell";
 

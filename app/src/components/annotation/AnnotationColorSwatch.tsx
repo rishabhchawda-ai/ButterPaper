@@ -1,6 +1,6 @@
-import { ColorSwatch } from "@phoenix/components/color/ColorSwatch";
-import type { SizingProps } from "@phoenix/components/core/types";
-import { useWordColor } from "@phoenix/hooks/useWordColor";
+import { ColorSwatch } from "@butterpaper/components/color/ColorSwatch";
+import type { SizingProps } from "@butterpaper/components/core/types";
+import { useWordColor } from "@butterpaper/hooks/useWordColor";
 
 export function AnnotationColorSwatch({
   annotationName,

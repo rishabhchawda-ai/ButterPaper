@@ -1,4 +1,4 @@
-import { ComboBox, ComboBoxItem, Flex } from "@phoenix/components";
+import { ComboBox, ComboBoxItem, Flex } from "@butterpaper/components";
 
 export type ModelTokenKind = "PROMPT" | "COMPLETION";
 

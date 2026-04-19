@@ -3,7 +3,7 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools, persist } from "zustand/middleware";
 
-import type { ProjectTab } from "@phoenix/pages/project/constants";
+import type { ProjectTab } from "@butterpaper/pages/project/constants";
 
 type VisibilityState = Record<string, boolean>;
 export interface TracingProps {
@@ -50,7 +50,7 @@ const makeTracingStoreKey = ({
 }: {
   projectId: string;
   tableId: ProjectTab;
-}) => `arize-phoenix-tracing-${projectId}-${tableId}`;
+}) => `ButterPaper-tracing-${projectId}-${tableId}`;
 
 export type CreateTracingStoreProps = {
   projectId: string;

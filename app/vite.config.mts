@@ -55,7 +55,7 @@ export default defineConfig(() => {
     },
     resolve: {
       alias: {
-        "@phoenix": resolve(__dirname, "src"),
+        "@butterpaper": resolve(__dirname, "src"),
         "@codemirror/state": resolve(
           __dirname,
           "./node_modules/@codemirror/state/dist/index.cjs"
@@ -71,7 +71,7 @@ export default defineConfig(() => {
     },
     build: {
       manifest: true,
-      outDir: resolve(__dirname, "../src/phoenix/server/static"),
+      outDir: resolve(__dirname, "../src/butterpaper/server/static"),
       emptyOutDir: true,
       sourcemap: enableSourceMap,
       rolldownOptions: {

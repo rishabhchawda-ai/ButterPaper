@@ -1,15 +1,15 @@
 import type { LoaderFunctionArgs } from "react-router";
 
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
-import { fetchPlaygroundPromptAsInstance } from "@phoenix/pages/playground/fetchPlaygroundPrompt";
-import type { PromptParam } from "@phoenix/pages/playground/playgroundURLSearchParamsUtils";
-import { parsePromptParams } from "@phoenix/pages/playground/playgroundURLSearchParamsUtils";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
+import { fetchPlaygroundPromptAsInstance } from "@butterpaper/pages/playground/fetchPlaygroundPrompt";
+import type { PromptParam } from "@butterpaper/pages/playground/playgroundURLSearchParamsUtils";
+import { parsePromptParams } from "@butterpaper/pages/playground/playgroundURLSearchParamsUtils";
 import type {
   PlaygroundInstance,
   PlaygroundProps,
   PlaygroundStateByDatasetId,
-} from "@phoenix/store";
-import { createNormalizedPlaygroundInstance } from "@phoenix/store";
+} from "@butterpaper/store";
+import { createNormalizedPlaygroundInstance } from "@butterpaper/store";
 
 import { fetchExperimentPlaygroundProps } from "./experimentRehydration";
 

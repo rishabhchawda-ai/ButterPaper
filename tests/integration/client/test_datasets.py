@@ -8,8 +8,8 @@ from typing import Any, Sequence
 
 import pandas as pd
 import pytest
-from phoenix.client.__generated__ import v1
-from phoenix.client.resources.datasets import Dataset
+from butterpaper.client.__generated__ import v1
+from butterpaper.client.resources.datasets import Dataset
 
 from .._helpers import _AppInfo, _await_or_return, _ExistingSpan, _gql
 
@@ -25,8 +25,8 @@ class TestDatasetIntegration:
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -68,8 +68,8 @@ class TestDatasetIntegration:
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -107,8 +107,8 @@ class TestDatasetIntegration:
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -152,8 +152,8 @@ class TestDatasetIntegration:
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -246,8 +246,8 @@ Capital of Germany?,Berlin,geography,validation
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -284,8 +284,8 @@ Capital of Germany?,Berlin,geography,validation
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -345,8 +345,8 @@ Capital of Germany?,Berlin,geography,validation
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -462,8 +462,8 @@ Capital of Germany?,Berlin,geography,validation
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -514,8 +514,8 @@ Capital of Germany?,Berlin,geography,validation
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -546,8 +546,8 @@ Capital of Germany?,Berlin,geography,validation
         """Test that dataset.examples can be passed directly to add_examples_to_dataset."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -631,9 +631,9 @@ Capital of Germany?,Berlin,geography,validation
         """Test that Dataset.to_dict() and Dataset.from_dict() work correctly for round-tripping."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
-        from phoenix.client.resources.datasets import Dataset
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
+        from butterpaper.client.resources.datasets import Dataset
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -758,8 +758,8 @@ Capital of Germany?,Berlin,geography,validation
         """  # noqa: E501
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -977,8 +977,8 @@ Capital of Germany?,Berlin,geography,validation
         api_key = _app.admin_secret
         api_key_str = str(api_key)
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1127,8 +1127,8 @@ Capital of Germany?,Berlin,geography,validation
         api_key = _app.admin_secret
         api_key_str = str(api_key)
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1276,8 +1276,8 @@ Capital of Germany?,Berlin,geography,validation
         tmp_path: Path,
     ) -> None:
         """Test creating dataset with span_id_key parameter from CSV."""
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
         api_key = _app.admin_secret
@@ -1358,8 +1358,8 @@ What is NLP?,Natural Language Processing,
         _existing_spans: Sequence[_ExistingSpan],
     ) -> None:
         """Test creating dataset with span_id_key parameter from DataFrame."""
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
         api_key = _app.admin_secret
@@ -1436,8 +1436,8 @@ What is NLP?,Natural Language Processing,
         _existing_spans: Sequence[_ExistingSpan],
     ) -> None:
         """Test creating dataset with span_id in examples parameter (JSON path)."""
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
         api_key = _app.admin_secret
@@ -1526,8 +1526,8 @@ What is NLP?,Natural Language Processing,
         _existing_spans: Sequence[_ExistingSpan],
     ) -> None:
         """Test adding examples with span_id to existing dataset."""
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
         api_key = _app.admin_secret
@@ -1613,8 +1613,8 @@ What is NLP?,Natural Language Processing,
         when they have no meaningful values. The server should handle missing
         keys and create examples with default values.
         """
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
         api_key = _app.admin_secret

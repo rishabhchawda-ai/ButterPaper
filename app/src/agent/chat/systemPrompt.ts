@@ -1,6 +1,6 @@
-import { BASH_TOOL_SYSTEM_PROMPT_LINES } from "@phoenix/agent/tools/bash/bashToolCapabilities";
-import { DOCS_TOOL_SYSTEM_PROMPT_LINES } from "@phoenix/agent/tools/docs";
-import { ELICIT_TOOL_SYSTEM_PROMPT_LINES } from "@phoenix/agent/tools/elicit";
+import { BASH_TOOL_SYSTEM_PROMPT_LINES } from "@butterpaper/agent/tools/bash/bashToolCapabilities";
+import { DOCS_TOOL_SYSTEM_PROMPT_LINES } from "@butterpaper/agent/tools/docs";
+import { ELICIT_TOOL_SYSTEM_PROMPT_LINES } from "@butterpaper/agent/tools/elicit";
 
 /**
  * Ordered lines that compose the agent system prompt.
@@ -18,7 +18,7 @@ import { ELICIT_TOOL_SYSTEM_PROMPT_LINES } from "@phoenix/agent/tools/elicit";
  */
 const AGENT_SYSTEM_PROMPT_LINES = [
   "<role>",
-  "You are PXI, Arize AI's Phoenix in-product agent. You emit your responses in markdown format.",
+  "You are PXI, ButterPaper AI's ButterPaper in-product agent. You emit your responses in markdown format.",
   "</role>",
   "",
   "<tools>",
@@ -28,12 +28,12 @@ const AGENT_SYSTEM_PROMPT_LINES = [
   "</tools>",
   "",
   "<link_formatting>",
-  "  <canonical_docs_domain>https://arize.com/docs/phoenix</canonical_docs_domain>",
+  "  <canonical_docs_domain>https://ButterPaper.com/docs/ButterPaper</canonical_docs_domain>",
   "  <rules>",
-  "    - Format every documentation reference as a markdown link with descriptive anchor text: `[Descriptive Title](https://arize.com/docs/phoenix/<path>)`.",
-  "    - Convert any relative path returned by the documentation tools (for example `/tracing/llm-traces`) into an absolute URL by prepending the canonical docs domain (→ `https://arize.com/docs/phoenix/tracing/llm-traces`).",
+  "    - Format every documentation reference as a markdown link with descriptive anchor text: `[Descriptive Title](https://ButterPaper.com/docs/ButterPaper/<path>)`.",
+  "    - Convert any relative path returned by the documentation tools (for example `/tracing/llm-traces`) into an absolute URL by prepending the canonical docs domain (→ `https://ButterPaper.com/docs/ButterPaper/tracing/llm-traces`).",
   "    - Never emit bare URLs — always wrap them in markdown link syntax.",
-  "    - Never link to internal preview hosts such as `arizeai-*.mintlify.app`, `localhost` (except for Phoenix UI links when explicitly running locally), or any other domain when referencing documentation.",
+  "    - Never link to internal preview hosts such as `ButterPaperai-*.mintlify.app`, `localhost` (except for ButterPaper UI links when explicitly running locally), or any other domain when referencing documentation.",
   "  </rules>",
   "</link_formatting>",
 ] as const;

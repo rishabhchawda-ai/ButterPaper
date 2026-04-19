@@ -18,10 +18,10 @@ from sqlalchemy import select
 from strawberry.relay import GlobalID
 from typing_extensions import assert_never
 
-from phoenix.db import models
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db import models
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptChatTemplate,
     PromptMessage,
     PromptOpenAIInvocationParameters,
@@ -38,11 +38,11 @@ from phoenix.db.types.prompts import (
     ToolCallFunction,
     ToolResultContentPart,
 )
-from phoenix.server.api.routers.v1.prompts import PromptVersionData
-from phoenix.server.api.types.node import from_global_id_with_expected_type
-from phoenix.server.api.types.Prompt import Prompt
-from phoenix.server.api.types.PromptVersion import PromptVersion
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.api.routers.v1.prompts import PromptVersionData
+from butterpaper.server.api.types.node import from_global_id_with_expected_type
+from butterpaper.server.api.types.Prompt import Prompt
+from butterpaper.server.api.types.PromptVersion import PromptVersion
+from butterpaper.server.types import DbSessionFactory
 
 fake = Faker()
 

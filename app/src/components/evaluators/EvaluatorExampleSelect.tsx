@@ -2,18 +2,18 @@ import { css } from "@emotion/react";
 import { Suspense, useMemo } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 
-import { Button, Flex, Label, Text } from "@phoenix/components";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import { ListBox } from "@phoenix/components/core/listbox";
-import { Popover } from "@phoenix/components/core/overlay";
+import { Button, Flex, Label, Text } from "@butterpaper/components";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import { ListBox } from "@butterpaper/components/core/listbox";
+import { Popover } from "@butterpaper/components/core/overlay";
 import {
   Select,
   SelectItem,
   SelectValue,
-} from "@phoenix/components/core/select";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import type { EvaluatorExampleSelectQuery } from "@phoenix/components/evaluators/__generated__/EvaluatorExampleSelectQuery.graphql";
-import { IdTruncate } from "@phoenix/pages/playground/PromptMenu";
+} from "@butterpaper/components/core/select";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import type { EvaluatorExampleSelectQuery } from "@butterpaper/components/evaluators/__generated__/EvaluatorExampleSelectQuery.graphql";
+import { IdTruncate } from "@butterpaper/pages/playground/PromptMenu";
 
 export type EvaluatorExampleSelectProps = {
   datasetId: string | null;

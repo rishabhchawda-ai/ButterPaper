@@ -1,9 +1,9 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import type { ComponentProps } from "react";
 
-import { Button, Flex } from "@phoenix/components";
-import { ToastRegion } from "@phoenix/components/core/toast/ToastRegion";
-import { useNotify, useNotifySuccess } from "@phoenix/contexts";
+import { Button, Flex } from "@butterpaper/components";
+import { ToastRegion } from "@butterpaper/components/core/toast/ToastRegion";
+import { useNotify, useNotifySuccess } from "@butterpaper/contexts";
 
 /**
  * ToastRegion manages the display of one or more queued toasts

@@ -1,16 +1,16 @@
 import type { InitialFiles } from "just-bash";
 
-import { createManifestFile } from "@phoenix/agent/tools/bash/context/filesystem/manifest";
+import { createManifestFile } from "@butterpaper/agent/tools/bash/context/filesystem/manifest";
 import {
-  PHOENIX_META_ROOT,
-  PHOENIX_ROOT,
-} from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
+  ButterPaper_META_ROOT,
+  ButterPaper_ROOT,
+} from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
 import type {
   AdapterResult,
   AdapterMetadata,
   AgentContextRefreshReason,
   AgentPageContext,
-} from "@phoenix/agent/tools/bash/context/pageContextTypes";
+} from "@butterpaper/agent/tools/bash/context/pageContextTypes";
 
 import { buildGraphqlContextFiles } from "./fileBuilders/buildGraphqlContextFiles";
 
@@ -44,13 +44,13 @@ async function buildPageContextFiles(
   pageContext: AgentPageContext
 ): Promise<InitialFiles> {
   return {
-    [`${PHOENIX_ROOT}/page-context.json`]: createJsonFile(pageContext),
+    [`${ButterPaper_ROOT}/page-context.json`]: createJsonFile(pageContext),
     ...(await buildGraphqlContextFiles(pageContext)),
   };
 }
 
 /**
- * Materializes the lightweight `/phoenix` page context files for the current route.
+ * Materializes the lightweight `/ButterPaper` page context files for the current route.
  */
 export async function generatePageContextFiles({
   pageContext,
@@ -65,16 +65,16 @@ export async function generatePageContextFiles({
     refreshReason,
     files: [
       ...Object.keys(fileContents),
-      `${PHOENIX_ROOT}/MANIFEST.md`,
-      `${PHOENIX_META_ROOT}/context.json`,
+      `${ButterPaper_ROOT}/MANIFEST.md`,
+      `${ButterPaper_META_ROOT}/context.json`,
     ],
   });
 
   return {
     files: {
       ...fileContents,
-      [`${PHOENIX_META_ROOT}/context.json`]: createJsonFile(metadata),
-      [`${PHOENIX_ROOT}/MANIFEST.md`]: createManifestFile({
+      [`${ButterPaper_META_ROOT}/context.json`]: createJsonFile(metadata),
+      [`${ButterPaper_ROOT}/MANIFEST.md`]: createManifestFile({
         metadata,
         manifestFragment: PAGE_CONTEXT_MANIFEST_FRAGMENT,
       }),

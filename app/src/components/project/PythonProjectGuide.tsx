@@ -10,11 +10,11 @@ import {
   Tabs,
   Text,
   View,
-} from "@phoenix/components";
-import { BashBlockWithCopy } from "@phoenix/components/code/BashBlockWithCopy";
-import { CodeWrap } from "@phoenix/components/code/CodeWrap";
-import { PackageManagerCommandBlock } from "@phoenix/components/code/PackageManagerCommandBlock";
-import { PythonBlockWithCopy } from "@phoenix/components/code/PythonBlockWithCopy";
+} from "@butterpaper/components";
+import { BashBlockWithCopy } from "@butterpaper/components/code/BashBlockWithCopy";
+import { CodeWrap } from "@butterpaper/components/code/CodeWrap";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code/PackageManagerCommandBlock";
+import { PythonBlockWithCopy } from "@butterpaper/components/code/PythonBlockWithCopy";
 
 import { GenerateAPIKeyButton, IsAdmin, IsAuthenticated } from "../auth";
 import { IS_HOSTED_DEPLOYMENT } from "./hosting";
@@ -24,13 +24,13 @@ import {
   getOtelInitCodePython,
 } from "./integrationSnippets";
 
-const PHOENIX_OTEL_DOC_LINK =
-  "https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-tracing";
+const ButterPaper_OTEL_DOC_LINK =
+  "https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-tracing";
 
 const OTEL_DOC_LINK =
-  "https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-tracing/setup-tracing-python/using-otel-python-directly";
-const PHOENIX_ENVIRONMENT_VARIABLES_LINK =
-  "https://arize.com/docs/phoenix/setup/configuration";
+  "https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-tracing/setup-tracing-python/using-otel-python-directly";
+const ButterPaper_ENVIRONMENT_VARIABLES_LINK =
+  "https://ButterPaper.com/docs/ButterPaper/setup/configuration";
 
 const INSTRUMENT_OPENAI_PYTHON = `from openinference.instrumentation.openai import OpenAIInstrumentor
 
@@ -79,14 +79,14 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
       </View>
       <View paddingBottom="size-100">
         <Text>
-          Use the Phoenix OTEL or{" "}
+          Use the ButterPaper OTEL or{" "}
           <ExternalLink href={OTEL_DOC_LINK}>OpenTelemetry</ExternalLink> to
-          configure your application to send traces to Phoenix.
+          configure your application to send traces to ButterPaper.
         </Text>
       </View>
       <PackageManagerCommandBlock
         language="Python"
-        packages={["arize-phoenix-otel"]}
+        packages={["ButterPaper-otel"]}
       />
       <View paddingTop="size-200" paddingBottom="size-100">
         <Heading level={2} weight="heavy">
@@ -101,9 +101,9 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
           gap="size-100"
         >
           <Text>
-            <b>arize-phoenix-otel</b> automatically picks up your configuration
+            <b>ButterPaper-otel</b> automatically picks up your configuration
             from{" "}
-            <ExternalLink href={PHOENIX_ENVIRONMENT_VARIABLES_LINK}>
+            <ExternalLink href={ButterPaper_ENVIRONMENT_VARIABLES_LINK}>
               environment variables
             </ExternalLink>
           </Text>
@@ -157,7 +157,7 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
         <View paddingBottom="size-100">
           <Text>
             To configure gRPC and batching, see our{" "}
-            <ExternalLink href={PHOENIX_OTEL_DOC_LINK}>
+            <ExternalLink href={ButterPaper_OTEL_DOC_LINK}>
               setup guide
             </ExternalLink>
             .
@@ -185,7 +185,7 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
             <View padding="size-200">
               <Text>
                 Trace your application using{" "}
-                <ExternalLink href="https://github.com/Arize-ai/openinference">
+                <ExternalLink href="https://github.com/ButterPaper/openinference">
                   OpenInference
                 </ExternalLink>{" "}
                 instrumentation and OpenTelemetry
@@ -195,7 +195,7 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
               </View>
               <Text>
                 For more integrations, checkout our{" "}
-                <ExternalLink href="https://arize.com/docs/phoenix/tracing/integrations-tracing">
+                <ExternalLink href="https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing">
                   comprehensive guide
                 </ExternalLink>
               </Text>
@@ -205,7 +205,7 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
             <View padding="size-200">
               <p>
                 Install{" "}
-                <ExternalLink href="https://github.com/Arize-ai/openinference">
+                <ExternalLink href="https://github.com/ButterPaper/openinference">
                   OpenInference
                 </ExternalLink>{" "}
                 instrumentation as well as <b>openai</b>
@@ -224,7 +224,7 @@ export function PythonProjectGuide(props: PythonProjectGuideProps) {
               </View>
               <p>
                 Use <b>openai</b> as you normally and traces will be sent to
-                Phoenix
+                ButterPaper
               </p>
               <View paddingBottom="size-50">
                 <CodeWrap>

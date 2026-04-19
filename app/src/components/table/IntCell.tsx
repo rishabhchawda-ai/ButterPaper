@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { CellContext } from "@tanstack/react-table";
 
-import { isNumberOrNull } from "@phoenix/typeUtils";
-import { intFormatter } from "@phoenix/utils/numberFormatUtils";
+import { isNumberOrNull } from "@butterpaper/typeUtils";
+import { intFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 const floatRightCSS = css`
   float: right;

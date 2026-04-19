@@ -10,9 +10,9 @@ import {
   ListItem,
   Text,
   View,
-} from "@phoenix/components";
-import { ModelProviders } from "@phoenix/constants/generativeConstants";
-import type { PromptLLM__main$key } from "@phoenix/pages/prompt/__generated__/PromptLLM__main.graphql";
+} from "@butterpaper/components";
+import { ModelProviders } from "@butterpaper/constants/generativeConstants";
+import type { PromptLLM__main$key } from "@butterpaper/pages/prompt/__generated__/PromptLLM__main.graphql";
 
 const ModelProviderItem = ({
   keyName,

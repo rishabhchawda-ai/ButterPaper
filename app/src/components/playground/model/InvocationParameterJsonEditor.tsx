@@ -1,10 +1,10 @@
 import { css } from "@emotion/react";
 import { useCallback, useState } from "react";
 
-import { Label, Text } from "@phoenix/components";
-import { CodeWrap, JSONEditor } from "@phoenix/components/code";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { safelyParseJSON, safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+import { Label, Text } from "@butterpaper/components";
+import { CodeWrap, JSONEditor } from "@butterpaper/components/code";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { safelyParseJSON, safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 /**
  * Editor for message tool calls

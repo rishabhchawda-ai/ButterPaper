@@ -3,9 +3,9 @@ from unittest import mock
 import pytest
 from fastapi import HTTPException, Request
 
-from phoenix.server.authorization import require_admin
-from phoenix.server.bearer_auth import PhoenixSystemUser, PhoenixUser
-from phoenix.server.types import AccessTokenId, UserClaimSet, UserId, UserTokenAttributes
+from butterpaper.server.authorization import require_admin
+from butterpaper.server.bearer_auth import PhoenixSystemUser, PhoenixUser
+from butterpaper.server.types import AccessTokenId, UserClaimSet, UserId, UserTokenAttributes
 
 
 def test_require_admin_allows_admin() -> None:

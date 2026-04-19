@@ -1,6 +1,6 @@
 import type { Meta } from "@storybook/react";
 
-import { Flex, Heading, View } from "@phoenix/components";
+import { Flex, Heading, View } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Content/Heading",

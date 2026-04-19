@@ -9,12 +9,12 @@ import {
 import { useMemo } from "react";
 import { graphql, readInlineData, usePaginationFragment } from "react-relay";
 
-import { Link } from "@phoenix/components";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
-import { useViewerCanManageRetentionPolicy } from "@phoenix/contexts/ViewerContext";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { createPolicyScheduleSummaryText } from "@phoenix/utils/retentionPolicyUtils";
+import { Link } from "@butterpaper/components";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
+import { useViewerCanManageRetentionPolicy } from "@butterpaper/contexts/ViewerContext";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { createPolicyScheduleSummaryText } from "@butterpaper/utils/retentionPolicyUtils";
 
 import type { RetentionPoliciesTable_policies$key } from "./__generated__/RetentionPoliciesTable_policies.graphql";
 import type { RetentionPoliciesTable_retentionPolicy$key } from "./__generated__/RetentionPoliciesTable_retentionPolicy.graphql";

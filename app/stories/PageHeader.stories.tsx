@@ -7,7 +7,7 @@ import {
   Icons,
   PageHeader,
   Token,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Layout/Page Header",

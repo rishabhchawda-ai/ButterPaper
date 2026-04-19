@@ -8,31 +8,31 @@ import { graphql, useLazyLoadQuery } from "react-relay";
 import invariant from "tiny-invariant";
 import { useShallow } from "zustand/react/shallow";
 
-import { Card, Flex, Icon, Icons, Text, View } from "@phoenix/components";
-import { Skeleton } from "@phoenix/components/core/loading/Skeleton";
+import { Card, Flex, Icon, Icons, Text, View } from "@butterpaper/components";
+import { Skeleton } from "@butterpaper/components/core/loading/Skeleton";
 import type {
   ContentPartInput,
   EvaluatorPromptPreviewQuery,
   PromptChatTemplateInput,
   PromptTemplateFormat,
-} from "@phoenix/components/evaluators/__generated__/EvaluatorPromptPreviewQuery.graphql";
-import { ErrorBoundary } from "@phoenix/components/exception";
-import type { ErrorBoundaryFallbackProps } from "@phoenix/components/exception/types";
-import { useEvaluatorStore } from "@phoenix/contexts/EvaluatorContext";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { useChatMessageStyles } from "@phoenix/hooks/useChatMessageStyles";
-import { chatMessageRoleToPromptMessageRole } from "@phoenix/pages/playground/fetchPlaygroundPrompt";
-import { denormalizePlaygroundInstance } from "@phoenix/pages/playground/playgroundUtils";
+} from "@butterpaper/components/evaluators/__generated__/EvaluatorPromptPreviewQuery.graphql";
+import { ErrorBoundary } from "@butterpaper/components/exception";
+import type { ErrorBoundaryFallbackProps } from "@butterpaper/components/exception/types";
+import { useEvaluatorStore } from "@butterpaper/contexts/EvaluatorContext";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { useChatMessageStyles } from "@butterpaper/hooks/useChatMessageStyles";
+import { chatMessageRoleToPromptMessageRole } from "@butterpaper/pages/playground/fetchPlaygroundPrompt";
+import { denormalizePlaygroundInstance } from "@butterpaper/pages/playground/playgroundUtils";
 import {
   findToolCallArguments,
   findToolCallId,
   findToolCallName,
-} from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/toolCallSchemas";
 import type {
   ChatMessage,
   PlaygroundChatTemplate,
-} from "@phoenix/store/playground/types";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/store/playground/types";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 /**
  * Converts a ChatMessage to an array of ContentPartInput.

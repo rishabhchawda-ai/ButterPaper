@@ -4,8 +4,8 @@ import {
   Icons,
   Tooltip,
   TooltipTrigger,
-} from "@phoenix/components";
-import { usePreferencesContext } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { usePreferencesContext } from "@butterpaper/contexts";
 
 export function SideNavToggleButton() {
   const { isSideNavExpanded, setIsSideNavExpanded } = usePreferencesContext(

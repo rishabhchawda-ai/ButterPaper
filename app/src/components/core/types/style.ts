@@ -417,8 +417,8 @@ export interface StyleProps {
   isHidden?: Responsive<boolean>;
 }
 
-// These support more properties than specific arize components
-// but still based on arize global/alias variables.
+// These support more properties than specific ButterPaper components
+// but still based on ButterPaper global/alias variables.
 export interface ViewStyleProps extends StyleProps {
   /** The background color for the element. */
   backgroundColor?: Responsive<BackgroundColorValue>;

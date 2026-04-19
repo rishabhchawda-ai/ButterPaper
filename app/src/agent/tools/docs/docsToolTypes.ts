@@ -1,12 +1,12 @@
 /**
- * Input shape for the search_phoenix tool.
+ * Input shape for the search_ButterPaper tool.
  */
 export type DocsSearchInput = {
   query: string;
 };
 
 /**
- * Input shape for the get_page_phoenix tool.
+ * Input shape for the get_page_ButterPaper tool.
  */
 export type DocsGetPageInput = {
   page: string;
@@ -21,7 +21,7 @@ export type DocsToolOutput = string;
 /**
  * Names of backend docs tools. Used for rendering dispatch.
  */
-export const DOCS_TOOL_NAMES = ["search_phoenix", "get_page_phoenix"] as const;
+export const DOCS_TOOL_NAMES = ["search_ButterPaper", "get_page_ButterPaper"] as const;
 export type DocsToolName = (typeof DOCS_TOOL_NAMES)[number];
 
 export function isDocsToolName(name: string): name is DocsToolName {
@@ -29,7 +29,7 @@ export function isDocsToolName(name: string): name is DocsToolName {
 }
 
 /**
- * Parse the search_phoenix tool input from the raw AI SDK part input.
+ * Parse the search_ButterPaper tool input from the raw AI SDK part input.
  */
 export function parseDocsSearchInput(input: unknown): DocsSearchInput | null {
   if (
@@ -44,7 +44,7 @@ export function parseDocsSearchInput(input: unknown): DocsSearchInput | null {
 }
 
 /**
- * Parse the get_page_phoenix tool input from the raw AI SDK part input.
+ * Parse the get_page_ButterPaper tool input from the raw AI SDK part input.
  */
 export function parseDocsGetPageInput(input: unknown): DocsGetPageInput | null {
   if (

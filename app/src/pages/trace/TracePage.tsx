@@ -8,23 +8,23 @@ import {
   Flex,
   Loading,
   TitleWithID,
-} from "@phoenix/components";
-import { PxiGlyph } from "@phoenix/components/agent/PxiGlyph";
+} from "@butterpaper/components";
+import { PxiGlyph } from "@butterpaper/components/agent/PxiGlyph";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { DRAWER_DEFAULT_MIN_SIZE } from "@phoenix/components/core/overlay/constants";
-import { useDefaultDrawerSize } from "@phoenix/components/core/overlay/useDefaultDrawerSize";
-import { ShareLinkButton } from "@phoenix/components/ShareLinkButton";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { useAgentContext } from "@phoenix/contexts/AgentContext";
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
-import { useProjectRootPath } from "@phoenix/hooks/useProjectRootPath";
-import { TraceDetailsPaginator } from "@phoenix/pages/trace/TraceDetailsPaginator";
+} from "@butterpaper/components/core/dialog";
+import { DRAWER_DEFAULT_MIN_SIZE } from "@butterpaper/components/core/overlay/constants";
+import { useDefaultDrawerSize } from "@butterpaper/components/core/overlay/useDefaultDrawerSize";
+import { ShareLinkButton } from "@butterpaper/components/ShareLinkButton";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { useAgentContext } from "@butterpaper/contexts/AgentContext";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
+import { useProjectRootPath } from "@butterpaper/hooks/useProjectRootPath";
+import { TraceDetailsPaginator } from "@butterpaper/pages/trace/TraceDetailsPaginator";
 
 import { TraceDetails } from "./TraceDetails";
 

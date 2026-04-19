@@ -1,4 +1,4 @@
-import { ONE_DAY_MS, ONE_HOUR_MS } from "@phoenix/constants/timeConstants";
+import { ONE_DAY_MS, ONE_HOUR_MS } from "@butterpaper/constants/timeConstants";
 
 /**
  * Creates a time formatter from a pattern

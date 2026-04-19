@@ -5,11 +5,11 @@ import pandas as pd
 import pytest
 from sqlalchemy import func, select
 
-from phoenix.db import models
-from phoenix.server.api.dataloaders import AnnotationSummaryDataLoader
-from phoenix.server.api.dataloaders.annotation_summaries import Key
-from phoenix.server.api.input_types.TimeRange import TimeRange
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.dataloaders import AnnotationSummaryDataLoader
+from butterpaper.server.api.dataloaders.annotation_summaries import Key
+from butterpaper.server.api.input_types.TimeRange import TimeRange
+from butterpaper.server.types import DbSessionFactory
 
 
 async def test_evaluation_summaries(

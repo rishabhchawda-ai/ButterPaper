@@ -2,13 +2,13 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools, persist } from "zustand/middleware";
 
-import type { LastNTimeRangeKey } from "@phoenix/components/datetime/types";
-import type { PackageManager, ProgrammingLanguage } from "@phoenix/types/code";
+import type { LastNTimeRangeKey } from "@butterpaper/components/datetime/types";
+import type { PackageManager, ProgrammingLanguage } from "@butterpaper/types/code";
 import {
   pythonPackageManagers,
   typescriptPackageManagers,
-} from "@phoenix/types/code";
-import { getSupportedTimezones } from "@phoenix/utils/timeUtils";
+} from "@butterpaper/types/code";
+import { getSupportedTimezones } from "@butterpaper/utils/timeUtils";
 
 import type { ModelConfig } from "./playground";
 
@@ -347,7 +347,7 @@ export const createPreferencesStore = (
   });
   return create<PreferencesState>()(
     persist(devtools(preferencesStore, { name: "preferencesStore" }), {
-      name: "arize-phoenix-preferences",
+      name: "ButterPaper-preferences",
     })
   );
 };

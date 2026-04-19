@@ -1,10 +1,10 @@
-import type { InvocationParameter } from "@phoenix/components/playground/model/InvocationParametersFormFields";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import { DEFAULT_MODEL_PROVIDER } from "@phoenix/constants/generativeConstants";
-import type { LlmProviderToolCall } from "@phoenix/schemas/toolCallSchemas";
-import type { PlaygroundInput, PlaygroundInstance } from "@phoenix/store";
-import { _resetInstanceId, _resetMessageId } from "@phoenix/store";
-import type { CanonicalToolDefinition } from "@phoenix/store/playground";
+import type { InvocationParameter } from "@butterpaper/components/playground/model/InvocationParametersFormFields";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import { DEFAULT_MODEL_PROVIDER } from "@butterpaper/constants/generativeConstants";
+import type { LlmProviderToolCall } from "@butterpaper/schemas/toolCallSchemas";
+import type { PlaygroundInput, PlaygroundInstance } from "@butterpaper/store";
+import { _resetInstanceId, _resetMessageId } from "@butterpaper/store";
+import type { CanonicalToolDefinition } from "@butterpaper/store/playground";
 
 import {
   INPUT_MESSAGES_PARSING_ERROR,

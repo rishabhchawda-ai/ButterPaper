@@ -1,5 +1,5 @@
-import { Icon, Icons } from "@phoenix/components";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
+import { Icon, Icons } from "@butterpaper/components";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
 import {
   AgnoSVG,
   AnthropicSVG,
@@ -31,7 +31,7 @@ import {
   TraceLoopSVG,
   VercelSVG,
   VertexAISVG,
-} from "@phoenix/components/project/IntegrationIcons";
+} from "@butterpaper/components/project/IntegrationIcons";
 import {
   getAgnoCodePython,
   getAnthropicCodePython,
@@ -66,7 +66,7 @@ import {
   getVercelAiSdkCodeTypescript,
   getXaiCodePython,
   getXaiCodeTypescript,
-} from "@phoenix/components/project/integrationSnippets";
+} from "@butterpaper/components/project/integrationSnippets";
 
 import type { EnvVar, OnboardingIntegration } from "./integrationDefinitions";
 
@@ -102,29 +102,29 @@ const CLOUDFLARE_ENV: readonly EnvVar[] = [
   { name: "CLOUDFLARE_ACCOUNT_ID", value: "<your-account-id>" },
 ];
 
-export const DEFAULT_INTEGRATION_ID = "phoenix-otel";
+export const DEFAULT_INTEGRATION_ID = "ButterPaper-otel";
 
 export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
   {
-    id: "phoenix-otel",
+    id: "ButterPaper-otel",
     name: "Trace your app",
     icon: <Icon svg={<Icons.Trace />} />,
     configs: {
       Python: {
-        packages: ["arize-phoenix-otel"],
+        packages: ["ButterPaper-otel"],
         getImplementationCode: getOtelInitCodePython,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-tracing/instrument#python",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-tracing/instrument#python",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/f897cd19ef39a15fea9ee3a8f5a6e929d7a54bf1/python/openinference-instrumentation",
+          "https://github.com/ButterPaper/openinference/tree/f897cd19ef39a15fea9ee3a8f5a6e929d7a54bf1/python/openinference-instrumentation",
       },
       TypeScript: {
-        packages: ["@arizeai/phoenix-otel"],
+        packages: ["@ButterPaperai/ButterPaper-otel"],
         getImplementationCode: getOtelInitCodeTypescript,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-tracing/instrument#typescript",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-tracing/instrument#typescript",
         githubHref:
-          "https://github.com/arize-ai/openinference/tree/main/js/packages/openinference-core",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-core",
       },
     },
   },
@@ -135,7 +135,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-langchain",
           "langgraph",
           "langchain-openai",
@@ -143,13 +143,13 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getLanggraphCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/langchain",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/langchain",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-langchain",
           "@langchain/core",
           "@langchain/langgraph",
@@ -158,9 +158,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getLanggraphCodeTypescript,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/typescript/langchain",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/langchain",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
       },
     },
   },
@@ -171,20 +171,20 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-langchain",
           "langchain-openai",
         ],
         getImplementationCode: getLangchainCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/langchain",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/langchain",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-langchain",
           "@langchain/core",
           "@langchain/openai",
@@ -192,9 +192,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getLangchainCodeTypescript,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/typescript/langchain",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/langchain",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
       },
     },
   },
@@ -205,29 +205,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getOpenaiCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getOpenaiCodeTypescript,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai/openai-node-js-sdk",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai/openai-node-js-sdk",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -238,7 +238,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-llama-index",
           "llama-index",
           "llama-index-llms-openai",
@@ -246,9 +246,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getLlamaIndexCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/llamaindex",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/llamaindex",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-llama-index",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-llama-index",
       },
     },
   },
@@ -259,7 +259,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-agno",
           "agno",
           "openai",
@@ -267,9 +267,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getAgnoCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/agno",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/agno",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-agno",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-agno",
       },
     },
   },
@@ -280,16 +280,16 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai-agents",
           "openai-agents",
         ],
         getImplementationCode: getOpenaiAgentsCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai-agents-sdk",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai-agents-sdk",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai-agents",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai-agents",
       },
     },
   },
@@ -300,16 +300,16 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-strands-agents",
           "strands-agents",
           "openai",
         ],
         getImplementationCode: getStrandsAgentsCodePython,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/python/strands-agents/strands-agents-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/python/strands-agents/strands-agents-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-strands-agents",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-strands-agents",
       },
     },
   },
@@ -320,9 +320,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/haystack",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/haystack",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-haystack",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-haystack",
       },
     },
   },
@@ -333,9 +333,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/google-gen-ai/google-adk-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/google-gen-ai/google-adk-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-adk",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-adk",
       },
     },
   },
@@ -346,9 +346,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/google-genai",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/google-genai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-genai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-genai",
       },
     },
   },
@@ -359,9 +359,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/litellm",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/litellm",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-litellm",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-litellm",
       },
     },
   },
@@ -371,13 +371,13 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     icon: <VercelSVG />,
     configs: {
       TypeScript: {
-        packages: ["@arizeai/phoenix-otel", "ai", "@ai-sdk/openai"],
+        packages: ["@ButterPaperai/ButterPaper-otel", "ai", "@ai-sdk/openai"],
         getImplementationCode: getVercelAiSdkCodeTypescript,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/vercel-ai-sdk",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/vercel-ai-sdk",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-vercel",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-vercel",
       },
     },
   },
@@ -388,29 +388,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-anthropic",
           "anthropic",
         ],
         getImplementationCode: getAnthropicCodePython,
         envVars: ANTHROPIC_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/anthropic",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/anthropic",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-anthropic",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-anthropic",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-anthropic",
           "@anthropic-ai/sdk",
         ],
         getImplementationCode: getAnthropicCodeTypescript,
         envVars: ANTHROPIC_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/anthropic/anthropic-sdk-typescript",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/anthropic/anthropic-sdk-typescript",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-anthropic",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-anthropic",
       },
     },
   },
@@ -421,11 +421,11 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/python/claude-agent-sdk",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/python/claude-agent-sdk",
       },
       TypeScript: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/typescript/claude-agent-sdk",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/claude-agent-sdk",
       },
     },
   },
@@ -436,15 +436,15 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/amazon-bedrock/amazon-bedrock-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/amazon-bedrock/amazon-bedrock-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-bedrock",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-bedrock",
       },
       TypeScript: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/amazon-bedrock/amazon-bedrock-sdk-js",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/amazon-bedrock/amazon-bedrock-sdk-js",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-bedrock",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-bedrock",
       },
     },
   },
@@ -455,9 +455,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/dspy",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/dspy",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-dspy",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-dspy",
       },
     },
   },
@@ -468,9 +468,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/crewai",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/crewai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-crewai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-crewai",
       },
     },
   },
@@ -481,9 +481,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/vertexai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/vertexai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-vertexai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-vertexai",
       },
     },
   },
@@ -493,9 +493,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     icon: <PortkeySVG />,
     configs: {
       Python: {
-        docsHref: "https://arize.com/docs/phoenix/integrations/python/portkey",
+        docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/portkey",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-portkey",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-portkey",
       },
     },
   },
@@ -506,9 +506,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/hfsmolagents",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/hfsmolagents",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-smolagents",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-smolagents",
       },
     },
   },
@@ -518,9 +518,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     icon: <PydanticAISVG />,
     configs: {
       Python: {
-        docsHref: "https://arize.com/docs/phoenix/integrations/python/pydantic",
+        docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/pydantic",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-pydantic-ai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-pydantic-ai",
       },
     },
   },
@@ -530,15 +530,15 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     icon: <BeeAISVG />,
     configs: {
       Python: {
-        docsHref: "https://arize.com/docs/phoenix/integrations/python/beeai",
+        docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/beeai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-beeai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-beeai",
       },
       TypeScript: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/typescript/beeai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/beeai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-beeai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-beeai",
       },
     },
   },
@@ -549,7 +549,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       TypeScript: {
         packages: [
-          "@mastra/arize",
+          "@mastra/ButterPaper",
           "@mastra/observability",
           "@mastra/core",
           "@ai-sdk/openai",
@@ -557,9 +557,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getMastraCodeTypescript,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/typescript/mastra/mastra-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/mastra/mastra-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-mastra",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-mastra",
       },
     },
   },
@@ -570,9 +570,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/mistralai",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/mistralai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-mistralai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-mistralai",
       },
     },
   },
@@ -583,9 +583,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/integrations-tracing/groq",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/groq",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-groq",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-groq",
       },
     },
   },
@@ -595,9 +595,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     icon: <AutogenSVG />,
     configs: {
       Python: {
-        docsHref: "https://arize.com/docs/phoenix/integrations/python/autogen",
+        docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/autogen",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-autogen",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-autogen",
       },
     },
   },
@@ -608,29 +608,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getOpenRouterCodePython,
         envVars: OPENROUTER_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openrouter/openai-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openrouter/openai-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getOpenRouterCodeTypescript,
         envVars: OPENROUTER_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openrouter/openai-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openrouter/openai-tracing",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -641,29 +641,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getCerebrasCodePython,
         envVars: CEREBRAS_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getCerebrasCodeTypescript,
         envVars: CEREBRAS_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -674,29 +674,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getFireworksCodePython,
         envVars: FIREWORKS_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getFireworksCodeTypescript,
         envVars: FIREWORKS_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -707,29 +707,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getPerplexityCodePython,
         envVars: PERPLEXITY_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getPerplexityCodeTypescript,
         envVars: PERPLEXITY_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -740,29 +740,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getTogetherCodePython,
         envVars: TOGETHER_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getTogetherCodeTypescript,
         envVars: TOGETHER_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -773,29 +773,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getXaiCodePython,
         envVars: XAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getXaiCodeTypescript,
         envVars: XAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -806,29 +806,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getBasetenCodePython,
         envVars: BASETEN_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getBasetenCodeTypescript,
         envVars: BASETEN_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -839,29 +839,29 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getCloudflareCodePython,
         envVars: CLOUDFLARE_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
       },
       TypeScript: {
         packages: [
-          "@arizeai/phoenix-otel",
+          "@ButterPaperai/ButterPaper-otel",
           "@arizeai/openinference-instrumentation-openai",
           "openai",
         ],
         getImplementationCode: getCloudflareCodeTypescript,
         envVars: CLOUDFLARE_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/llm-providers/openai",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-openai",
+          "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-openai",
       },
     },
   },
@@ -872,7 +872,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Platform: {
         docsHref:
-          "https://arize.com/docs/phoenix/integrations/platforms/dify/dify-tracing",
+          "https://ButterPaper.com/docs/ButterPaper/integrations/platforms/dify/dify-tracing",
       },
     },
   },
@@ -883,7 +883,7 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
     configs: {
       Python: {
         packages: [
-          "arize-phoenix-otel",
+          "ButterPaper-otel",
           "openinference-instrumentation-openllmetry",
           "opentelemetry-instrumentation-openai",
           "openai",
@@ -891,9 +891,9 @@ export const ONBOARDING_INTEGRATIONS: OnboardingIntegration[] = [
         getImplementationCode: getOpenLLMetryCodePython,
         envVars: OPENAI_ENV,
         docsHref:
-          "https://arize.com/docs/phoenix/tracing/concepts-tracing/translating-conventions",
+          "https://ButterPaper.com/docs/ButterPaper/tracing/concepts-tracing/translating-conventions",
         githubHref:
-          "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openllmetry",
+          "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openllmetry",
       },
     },
   },

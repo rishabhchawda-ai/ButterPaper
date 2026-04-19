@@ -1,4 +1,4 @@
-import type { FrontendToolDefinition } from "@phoenix/agent/tools/types";
+import type { FrontendToolDefinition } from "@butterpaper/agent/tools/types";
 
 import { BASH_TOOL_CAPABILITY_DESCRIPTION } from "./bashToolCapabilities";
 

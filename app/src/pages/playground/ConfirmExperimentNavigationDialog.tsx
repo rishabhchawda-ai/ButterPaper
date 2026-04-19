@@ -9,14 +9,14 @@ import {
   ModalOverlay,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
+} from "@butterpaper/components/core/dialog";
 
 /**
  * Navigation dialog shown when leaving the playground while an experiment is running.

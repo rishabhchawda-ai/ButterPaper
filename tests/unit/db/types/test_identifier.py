@@ -3,7 +3,7 @@ import string
 import pytest
 from pydantic import ValidationError
 
-from phoenix.db.types.identifier import Identifier
+from butterpaper.db.types.identifier import Identifier
 
 
 @pytest.mark.parametrize(

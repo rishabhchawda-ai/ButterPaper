@@ -8,7 +8,7 @@ stratified train/dev/test sets.
 from typing import Any, Dict, List, Tuple
 
 import pandas as pd
-from phoenix.client import Client
+from butterpaper.client import Client
 from sklearn.model_selection import train_test_split
 
 phoenix_client = Client()

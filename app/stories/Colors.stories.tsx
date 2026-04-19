@@ -1,11 +1,11 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { Flex, View } from "@phoenix/components";
+import { Flex, View } from "@butterpaper/components";
 import {
   Tooltip,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components/core/tooltip";
+} from "@butterpaper/components/core/tooltip";
 
 import { GLOBAL_COLORS } from "./constants/colorConstants";
 

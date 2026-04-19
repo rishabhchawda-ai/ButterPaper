@@ -1,4 +1,4 @@
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Button,
   DialogTrigger,
@@ -6,7 +6,7 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import type { RunExperimentCodeDialogProps } from "./RunExperimentCodeDialog";
 import { RunExperimentCodeDialogContent } from "./RunExperimentCodeDialog";

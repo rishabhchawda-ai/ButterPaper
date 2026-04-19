@@ -12,9 +12,9 @@ import {
   Text,
   TextArea,
   TextField,
-} from "@phoenix/components";
-import { CodeEditorFieldWrapper, JSONEditor } from "@phoenix/components/code";
-import { isJSONObjectString } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/components";
+import { CodeEditorFieldWrapper, JSONEditor } from "@butterpaper/components/code";
+import { isJSONObjectString } from "@butterpaper/utils/jsonUtils";
 
 const formCSS = css`
   display: flex;

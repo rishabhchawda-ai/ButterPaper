@@ -6,7 +6,7 @@ import {
   Text,
   Video,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export function DatasetsEmpty() {
   return (
@@ -24,21 +24,21 @@ export function DatasetsEmpty() {
               fine-tuning.
             </Text>
             <Video
-              src="https://storage.googleapis.com/arize-phoenix-assets/assets/videos/datasets.mp4"
+              src="https://storage.googleapis.com/ButterPaper-assets/assets/videos/datasets.mp4"
               autoPlay
               muted
               loop
             />
             <Flex direction="row" gap="size-200">
               <ExternalLinkButton
-                href="https://arize.com/docs/phoenix/datasets-and-experiments/how-to-datasets"
+                href="https://ButterPaper.com/docs/ButterPaper/datasets-and-experiments/how-to-datasets"
                 target="_blank"
                 leadingVisual={<Icon svg={<Icons.BookOutline />} />}
               >
                 Documentation
               </ExternalLinkButton>
               <ExternalLinkButton
-                href="https://arize.com/docs/phoenix/get-started/get-started-datasets-and-experiments"
+                href="https://ButterPaper.com/docs/ButterPaper/get-started/get-started-datasets-and-experiments"
                 target="_blank"
                 leadingVisual={<Icon svg={<Icons.Rocket />} />}
               >

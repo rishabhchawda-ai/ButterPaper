@@ -25,10 +25,10 @@ import {
   Loading,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts";
-import type { Mutable } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { CloneModelButtonMutation } from "./__generated__/CloneModelButtonMutation.graphql";
 import type { CloneModelButtonQuery } from "./__generated__/CloneModelButtonQuery.graphql";

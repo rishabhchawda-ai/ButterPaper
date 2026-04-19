@@ -1,6 +1,6 @@
-import { Flex } from "@phoenix/components";
-import { TokenCosts, TokenCount } from "@phoenix/components/trace";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+import { Flex } from "@butterpaper/components";
+import { TokenCosts, TokenCount } from "@butterpaper/components/trace";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 
 export function ExperimentRunMetadataEmpty() {
   return (

@@ -6,7 +6,7 @@ import {
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export type AIMessageMode = "text" | "toolCalls";
 export type MessageMode = AIMessageMode;

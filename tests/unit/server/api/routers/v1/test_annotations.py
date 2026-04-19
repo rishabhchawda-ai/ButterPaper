@@ -5,8 +5,8 @@ import httpx
 import pytest
 from sqlalchemy import insert
 
-from phoenix.db import models
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.fixture

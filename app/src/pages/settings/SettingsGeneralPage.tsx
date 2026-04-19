@@ -10,16 +10,16 @@ import {
   Label,
   Text,
   View,
-} from "@phoenix/components";
-import { CanManageRetentionPolicy, IsAdmin } from "@phoenix/components/auth";
-import { BASE_URL, VERSION } from "@phoenix/config";
-import type { settingsGeneralPageLoaderQuery } from "@phoenix/pages/settings/__generated__/settingsGeneralPageLoaderQuery.graphql";
-import { APIKeysCard } from "@phoenix/pages/settings/APIKeysCard";
-import { DBUsagePieChart } from "@phoenix/pages/settings/DBUsagePieChart";
-import { GlobalRetentionPolicyCard } from "@phoenix/pages/settings/GlobalRetentionPolicyCard";
-import type { settingsGeneralPageLoaderType } from "@phoenix/pages/settings/settingsGeneralPageLoader";
-import { settingsGeneralPageLoaderGQL } from "@phoenix/pages/settings/settingsGeneralPageLoader";
-import { UsersCard } from "@phoenix/pages/settings/UsersCard";
+} from "@butterpaper/components";
+import { CanManageRetentionPolicy, IsAdmin } from "@butterpaper/components/auth";
+import { BASE_URL, VERSION } from "@butterpaper/config";
+import type { settingsGeneralPageLoaderQuery } from "@butterpaper/pages/settings/__generated__/settingsGeneralPageLoaderQuery.graphql";
+import { APIKeysCard } from "@butterpaper/pages/settings/APIKeysCard";
+import { DBUsagePieChart } from "@butterpaper/pages/settings/DBUsagePieChart";
+import { GlobalRetentionPolicyCard } from "@butterpaper/pages/settings/GlobalRetentionPolicyCard";
+import type { settingsGeneralPageLoaderType } from "@butterpaper/pages/settings/settingsGeneralPageLoader";
+import { settingsGeneralPageLoaderGQL } from "@butterpaper/pages/settings/settingsGeneralPageLoader";
+import { UsersCard } from "@butterpaper/pages/settings/UsersCard";
 
 const gridCSS = css`
   display: grid;
@@ -50,12 +50,12 @@ export function SettingsGeneralPage() {
           <CopyField value={BASE_URL}>
             <Label>Hostname</Label>
             <CopyInput />
-            <Text slot="description">Connect to Phoenix over HTTP</Text>
+            <Text slot="description">Connect to ButterPaper over HTTP</Text>
           </CopyField>
           <CopyField value={VERSION}>
             <Label>Platform Version</Label>
             <CopyInput />
-            <Text slot="description">The version of the Phoenix server</Text>
+            <Text slot="description">The version of the ButterPaper Analytics Engine</Text>
           </CopyField>
         </form>
       </Card>

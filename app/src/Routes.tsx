@@ -7,27 +7,27 @@ import {
 } from "react-router";
 import { RouterProvider } from "react-router/dom";
 
-import type { DatasetEvaluatorDetailsLoaderData } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
-import { datasetEvaluatorDetailsLoader } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
-import { DatasetEvaluatorDetailsPage } from "@phoenix/pages/dataset/evaluators/DatasetEvaluatorDetailsPage";
-import { datasetEvaluatorsLoader } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorsLoader";
-import { DatasetEvaluatorsPage } from "@phoenix/pages/dataset/evaluators/DatasetEvaluatorsPage";
+import type { DatasetEvaluatorDetailsLoaderData } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
+import { datasetEvaluatorDetailsLoader } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
+import { DatasetEvaluatorDetailsPage } from "@butterpaper/pages/dataset/evaluators/DatasetEvaluatorDetailsPage";
+import { datasetEvaluatorsLoader } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorsLoader";
+import { DatasetEvaluatorsPage } from "@butterpaper/pages/dataset/evaluators/DatasetEvaluatorsPage";
 import {
   EVALUATOR_DETAILS_ROUTE_ID,
   EvaluatorTracePage,
-} from "@phoenix/pages/dataset/evaluators/EvaluatorTracePage";
-import { EvaluatorsPage } from "@phoenix/pages/evaluators/EvaluatorsPage";
-import { evaluatorsPageLoader } from "@phoenix/pages/evaluators/evaluatorsPageLoader";
-import { RootLayout } from "@phoenix/pages/RootLayout";
-import { settingsPromptsPageLoader } from "@phoenix/pages/settings/prompts/settingsPromptsPageLoader";
-import { SettingsAIProvidersPage } from "@phoenix/pages/settings/SettingsAIProvidersPage";
-import { settingsAIProvidersPageLoader } from "@phoenix/pages/settings/settingsAIProvidersPageLoader";
-import { SettingsAnnotationsPage } from "@phoenix/pages/settings/SettingsAnnotationsPage";
-import { settingsAnnotationsPageLoader } from "@phoenix/pages/settings/settingsAnnotationsPageLoader";
-import { SettingsDataPage } from "@phoenix/pages/settings/SettingsDataPage";
-import { SettingsGeneralPage } from "@phoenix/pages/settings/SettingsGeneralPage";
-import { settingsModelsLoader } from "@phoenix/pages/settings/settingsModelsLoader";
-import { SettingsModelsPage } from "@phoenix/pages/settings/SettingsModelsPage";
+} from "@butterpaper/pages/dataset/evaluators/EvaluatorTracePage";
+import { EvaluatorsPage } from "@butterpaper/pages/evaluators/EvaluatorsPage";
+import { evaluatorsPageLoader } from "@butterpaper/pages/evaluators/evaluatorsPageLoader";
+import { RootLayout } from "@butterpaper/pages/RootLayout";
+import { settingsPromptsPageLoader } from "@butterpaper/pages/settings/prompts/settingsPromptsPageLoader";
+import { SettingsAIProvidersPage } from "@butterpaper/pages/settings/SettingsAIProvidersPage";
+import { settingsAIProvidersPageLoader } from "@butterpaper/pages/settings/settingsAIProvidersPageLoader";
+import { SettingsAnnotationsPage } from "@butterpaper/pages/settings/SettingsAnnotationsPage";
+import { settingsAnnotationsPageLoader } from "@butterpaper/pages/settings/settingsAnnotationsPageLoader";
+import { SettingsDataPage } from "@butterpaper/pages/settings/SettingsDataPage";
+import { SettingsGeneralPage } from "@butterpaper/pages/settings/SettingsGeneralPage";
+import { settingsModelsLoader } from "@butterpaper/pages/settings/settingsModelsLoader";
+import { SettingsModelsPage } from "@butterpaper/pages/settings/SettingsModelsPage";
 
 import type {
   DatasetLoaderData,
@@ -56,6 +56,7 @@ import {
   LoginPage,
   PlaygroundPage,
   playgroundPageLoader,
+  AgentAnalytics,
   ProfilePage,
   ProjectIndexPage,
   projectLoader,
@@ -125,7 +126,7 @@ const router = createBrowserRouter(
       {/*
         Using /v1/* below redirects all /v1/* routes that don't have a GET method to the root path.
         In particular, this redirects /v1/traces to the root path (/). This route is for the
-        OpenTelemetry trace collector, but users sometimes accidentally try to access Phoenix
+        OpenTelemetry trace collector, but users sometimes accidentally try to access ButterPaper
         through this URL in their browser, leading to confusion. This redirect helps prevent
         those issues by sending them to the main application.
       */}
@@ -203,6 +204,7 @@ const router = createBrowserRouter(
                 </Route>
                 <Route path="config" element={<ProjectConfigPage />} />
                 <Route path="metrics" element={<ProjectMetricsPage />} />
+                <Route path="agent-analytics" element={<AgentAnalytics />} />
               </Route>
             </Route>
           </Route>

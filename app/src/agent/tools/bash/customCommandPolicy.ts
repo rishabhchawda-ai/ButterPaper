@@ -1,5 +1,5 @@
 /**
- * Trusted policy values supplied by the Phoenix bash runtime to custom shell
+ * Trusted policy values supplied by the ButterPaper bash runtime to custom shell
  * commands. The shell cannot mutate this object; only the host runtime updates
  * it immediately before command execution.
  */

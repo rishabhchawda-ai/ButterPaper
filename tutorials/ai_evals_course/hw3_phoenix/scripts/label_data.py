@@ -12,9 +12,9 @@ from typing import Any, Dict
 
 import pandas as pd
 from dotenv import load_dotenv
-from phoenix.client import Client
-from phoenix.client.types.spans import SpanQuery
-from phoenix.evals import OpenAIModel, llm_generate
+from butterpaper.client import Client
+from butterpaper.client.types.spans import SpanQuery
+from butterpaper.evals import OpenAIModel, llm_generate
 
 load_dotenv()
 
@@ -64,7 +64,7 @@ Return your response in this exact format:
 
 
 def load_traces_from_phoenix() -> pd.DataFrame:
-    """Load traces from Phoenix."""
+    """Load traces from butterpaper."""
     try:
         query = SpanQuery().where("span_kind == 'CHAIN'")
 

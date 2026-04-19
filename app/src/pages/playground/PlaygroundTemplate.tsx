@@ -15,16 +15,16 @@ import {
   TooltipArrow,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { AlphabeticIndexIcon } from "@phoenix/components/AlphabeticIndexIcon";
-import { ModelParametersConfigButton } from "@phoenix/components/playground/model/ModelParametersConfigButton";
-import { ModelSupportedParamsFetcher } from "@phoenix/components/playground/model/ModelSupportedParamsFetcher";
-import { PlaygroundModelMenu } from "@phoenix/components/playground/model/PlaygroundModelMenu";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { fetchPlaygroundPromptAsInstance } from "@phoenix/pages/playground/fetchPlaygroundPrompt";
-import { PlaygroundChatTemplate } from "@phoenix/pages/playground/PlaygroundChatTemplate";
-import { PromptMenu } from "@phoenix/pages/playground/PromptMenu";
-import { UpsertPromptFromTemplateDialog } from "@phoenix/pages/playground/UpsertPromptFromTemplateDialog";
+} from "@butterpaper/components";
+import { AlphabeticIndexIcon } from "@butterpaper/components/AlphabeticIndexIcon";
+import { ModelParametersConfigButton } from "@butterpaper/components/playground/model/ModelParametersConfigButton";
+import { ModelSupportedParamsFetcher } from "@butterpaper/components/playground/model/ModelSupportedParamsFetcher";
+import { PlaygroundModelMenu } from "@butterpaper/components/playground/model/PlaygroundModelMenu";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { fetchPlaygroundPromptAsInstance } from "@butterpaper/pages/playground/fetchPlaygroundPrompt";
+import { PlaygroundChatTemplate } from "@butterpaper/pages/playground/PlaygroundChatTemplate";
+import { PromptMenu } from "@butterpaper/pages/playground/PromptMenu";
+import { UpsertPromptFromTemplateDialog } from "@butterpaper/pages/playground/UpsertPromptFromTemplateDialog";
 
 import type { PlaygroundInstanceProps } from "./types";
 

@@ -1,8 +1,8 @@
 import { graphql, loadQuery } from "react-relay";
 import type { LoaderFunction } from "react-router";
 
-import type { newEvaluatorPageLoaderQuery } from "@phoenix/pages/evaluators/__generated__/newEvaluatorPageLoaderQuery.graphql";
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import type { newEvaluatorPageLoaderQuery } from "@butterpaper/pages/evaluators/__generated__/newEvaluatorPageLoaderQuery.graphql";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 const newEvaluatorPageLoaderGQL = graphql`
   query newEvaluatorPageLoaderQuery($datasetId: ID!) {

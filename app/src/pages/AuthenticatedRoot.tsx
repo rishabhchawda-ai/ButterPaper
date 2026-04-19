@@ -2,12 +2,12 @@ import { useEffect } from "react";
 import { Outlet, useLoaderData } from "react-router";
 import invariant from "tiny-invariant";
 
-import { isFullStoryEnabled, setIdentity } from "@phoenix/analytics/fullstory";
-import { AgentChatWidget } from "@phoenix/components/agent";
-import { AgentChatRuntimeProvider } from "@phoenix/contexts/AgentChatRuntimeContext";
-import { AgentProvider } from "@phoenix/contexts/AgentContext";
-import { ViewerProvider } from "@phoenix/contexts/ViewerContext";
-import type { authenticatedRootLoader } from "@phoenix/pages/authenticatedRootLoader";
+import { isFullStoryEnabled, setIdentity } from "@butterpaper/analytics/fullstory";
+import { AgentChatWidget } from "@butterpaper/components/agent";
+import { AgentChatRuntimeProvider } from "@butterpaper/contexts/AgentChatRuntimeContext";
+import { AgentProvider } from "@butterpaper/contexts/AgentContext";
+import { ViewerProvider } from "@butterpaper/contexts/ViewerContext";
+import type { authenticatedRootLoader } from "@butterpaper/pages/authenticatedRootLoader";
 
 import { AppAlerts } from "./AppAlerts";
 

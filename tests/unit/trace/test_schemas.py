@@ -1,7 +1,7 @@
 from datetime import datetime
 from uuid import uuid4
 
-from phoenix.trace.schemas import (
+from butterpaper.trace.schemas import (
     Span,
     SpanContext,
     SpanException,

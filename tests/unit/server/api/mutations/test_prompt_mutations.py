@@ -3,7 +3,7 @@ from typing import Any, Optional
 import pytest
 from strawberry.relay.types import GlobalID
 
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

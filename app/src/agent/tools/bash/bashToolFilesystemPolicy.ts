@@ -34,9 +34,9 @@ export type BashToolFilesystemMutationMethods = Pick<
 >;
 
 /**
- * Virtual root containing generated Phoenix context files for the current page.
+ * Virtual root containing generated ButterPaper context files for the current page.
  */
-export const BASH_TOOL_READONLY_ROOT = "/phoenix";
+export const BASH_TOOL_READONLY_ROOT = "/ButterPaper";
 /**
  * Virtual scratch space where the model is allowed to mutate files.
  */
@@ -75,7 +75,7 @@ function assertWritablePath(fs: IFileSystem, path: string, operation: string) {
   if (isWithinRoot(normalizedPath, BASH_TOOL_READONLY_ROOT)) {
     throw new Error(
       `${operation} is not allowed in ${BASH_TOOL_READONLY_ROOT}. ` +
-        `Phoenix context files are read-only; copy them into ${BASH_TOOL_WORKSPACE_ROOT} first.`
+        `ButterPaper context files are read-only; copy them into ${BASH_TOOL_WORKSPACE_ROOT} first.`
     );
   }
 
@@ -86,12 +86,12 @@ function assertWritablePath(fs: IFileSystem, path: string, operation: string) {
 }
 
 /**
- * Enforces the Phoenix bash sandbox write policy on a just-bash filesystem.
+ * Enforces the ButterPaper bash sandbox write policy on a just-bash filesystem.
  */
 export function applyBashToolFilesystemPolicy(fs: IFileSystem) {
   /**
-   * Wrap filesystem mutation methods with a Phoenix-specific path policy.
-   * Writes are allowed under `/home/user/workspace`, denied under `/phoenix`,
+   * Wrap filesystem mutation methods with a ButterPaper-specific path policy.
+   * Writes are allowed under `/home/user/workspace`, denied under `/ButterPaper`,
    * and rejected everywhere else with a clear error.
    */
   const originalWriteFile = fs.writeFile.bind(fs);
@@ -168,7 +168,7 @@ export function applyBashToolFilesystemPolicy(fs: IFileSystem) {
 }
 
 /**
- * Filesystem instance type after Phoenix write guards have been applied.
+ * Filesystem instance type after ButterPaper write guards have been applied.
  */
 export type BashToolFilesystemPolicy = ReturnType<
   typeof applyBashToolFilesystemPolicy

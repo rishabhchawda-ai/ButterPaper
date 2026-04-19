@@ -1,11 +1,11 @@
 /**
  * For the workflow to add, edit, or remove a frontend tool, see
- * `.agents/skills/phoenix-pxi/rules/extending-frontend-tool-registry.md`.
+ * `.agents/skills/ButterPaper-pxi/rules/extending-frontend-tool-registry.md`.
  */
 import {
   buildAgentCapabilitySystemPrompt,
   type AgentCapabilities,
-} from "@phoenix/agent/extensions/capabilities";
+} from "@butterpaper/agent/extensions/capabilities";
 
 import { agentToolDefinitions } from "./chatTools";
 import type { AgentUIMessage } from "./types";

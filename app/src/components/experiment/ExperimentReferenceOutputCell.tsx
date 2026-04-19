@@ -1,10 +1,10 @@
 import { css } from "@emotion/react";
 
-import { Flex, Text } from "@phoenix/components";
-import { DynamicContent } from "@phoenix/components/DynamicContent";
-import { MarkdownBlock } from "@phoenix/components/markdown";
-import { CellTop, OverflowCell } from "@phoenix/components/table";
-import { useExtractedOutputContent } from "@phoenix/hooks/useExtractedOutputContent";
+import { Flex, Text } from "@butterpaper/components";
+import { DynamicContent } from "@butterpaper/components/DynamicContent";
+import { MarkdownBlock } from "@butterpaper/components/markdown";
+import { CellTop, OverflowCell } from "@butterpaper/components/table";
+import { useExtractedOutputContent } from "@butterpaper/hooks/useExtractedOutputContent";
 
 const contentCSS = css`
   flex: none;

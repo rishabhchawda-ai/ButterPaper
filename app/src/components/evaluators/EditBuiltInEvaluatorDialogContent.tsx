@@ -1,17 +1,17 @@
 import { css } from "@emotion/react";
 import { useState } from "react";
 
-import { Alert } from "@phoenix/components/core/alert";
-import { Button } from "@phoenix/components/core/button";
+import { Alert } from "@butterpaper/components/core/alert";
+import { Button } from "@butterpaper/components/core/button";
 import {
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { EvaluatorForm } from "@phoenix/components/evaluators/EvaluatorForm";
-import { CodeEvaluatorInputVariablesProvider } from "@phoenix/components/evaluators/EvaluatorInputVariablesContext/CodeEvaluatorInputVariablesProvider";
-import { useEvaluatorStoreInstance } from "@phoenix/contexts/EvaluatorContext";
+} from "@butterpaper/components/core/dialog";
+import { EvaluatorForm } from "@butterpaper/components/evaluators/EvaluatorForm";
+import { CodeEvaluatorInputVariablesProvider } from "@butterpaper/components/evaluators/EvaluatorInputVariablesContext/CodeEvaluatorInputVariablesProvider";
+import { useEvaluatorStoreInstance } from "@butterpaper/contexts/EvaluatorContext";
 
 export const EditBuiltInEvaluatorDialogContent = ({
   onSubmit,

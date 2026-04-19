@@ -11,12 +11,12 @@ import {
   DialogHeader,
   DialogTitle,
   TitleWithID,
-} from "@phoenix/components";
-import { DRAWER_DEFAULT_MIN_SIZE } from "@phoenix/components/core/overlay/constants";
-import { useDefaultDrawerSize } from "@phoenix/components/core/overlay/useDefaultDrawerSize";
-import { useProjectRootPath } from "@phoenix/hooks/useProjectRootPath";
-import { SessionDetailsPaginator } from "@phoenix/pages/trace/SessionDetailsPaginator";
-import type { sessionLoader } from "@phoenix/pages/trace/sessionLoader";
+} from "@butterpaper/components";
+import { DRAWER_DEFAULT_MIN_SIZE } from "@butterpaper/components/core/overlay/constants";
+import { useDefaultDrawerSize } from "@butterpaper/components/core/overlay/useDefaultDrawerSize";
+import { useProjectRootPath } from "@butterpaper/hooks/useProjectRootPath";
+import { SessionDetailsPaginator } from "@butterpaper/pages/trace/SessionDetailsPaginator";
+import type { sessionLoader } from "@butterpaper/pages/trace/sessionLoader";
 
 import { SessionDetails } from "./SessionDetails";
 

@@ -1,4 +1,4 @@
-from phoenix.server.telemetry import normalize_http_collector_endpoint
+from butterpaper.server.telemetry import normalize_http_collector_endpoint
 
 
 def test_normalize_http_collector_endpoint() -> None:

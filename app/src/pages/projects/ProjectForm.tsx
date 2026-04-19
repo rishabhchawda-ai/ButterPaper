@@ -11,14 +11,14 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
+} from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
 import {
   GradientCircle,
   GradientCircleRadio,
   GradientCircleRadioGroup,
-} from "@phoenix/components/project";
-import { URI_SAFE_PATTERN } from "@phoenix/constants";
+} from "@butterpaper/components/project";
+import { URI_SAFE_PATTERN } from "@butterpaper/constants";
 
 export type ProjectFormParams = {
   name: string;

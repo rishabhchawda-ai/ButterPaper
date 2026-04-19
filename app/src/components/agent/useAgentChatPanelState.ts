@@ -5,15 +5,15 @@ import {
   refreshAgentSessionContext,
   useCurrentAgentPageContext,
   type AgentPageContext,
-} from "@phoenix/agent/tools/bash";
-import { useAgentContext, useAgentStore } from "@phoenix/contexts/AgentContext";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/agent/tools/bash";
+import { useAgentContext, useAgentStore } from "@butterpaper/contexts/AgentContext";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 import type { ModelMenuValue } from "../generative/ModelMenu";
 
 /**
  * Snapshot of the values that were current the last time the bash tool's
- * `/phoenix` context files were regenerated. Compared against the live
+ * `/ButterPaper` context files were regenerated. Compared against the live
  * page context to decide whether a navigation-triggered refresh is needed.
  */
 type PreviousRefreshSnapshot = {
@@ -39,7 +39,7 @@ function createRefreshSnapshot({
 
 /**
  * Returns `true` if the page context has changed in a way that warrants
- * regenerating the bash tool's `/phoenix` context files, comparing
+ * regenerating the bash tool's `/ButterPaper` context files, comparing
  * the current state against the last refresh snapshot.
  *
  * A new or different session always triggers a refresh. Within the same
@@ -70,7 +70,7 @@ function shouldRefreshContext({
  *
  * Responsibilities:
  * - Creates a session automatically when the panel opens
- * - Refreshes the bash tool's `/phoenix` context files on navigation
+ * - Refreshes the bash tool's `/ButterPaper` context files on navigation
  *   (races are resolved via a monotonic request ID)
  * - Garbage-collects bash runtimes for sessions that are no longer active
  * - Derives the chat API URL and model menu value from the store
@@ -130,7 +130,7 @@ export function useAgentChatPanelState() {
   }, [isOpen, activeSessionId, createSession]);
 
   // Garbage-collect bash runtimes for sessions that are no longer active.
-  // Eagerly evicts inactive runtimes so stale `/phoenix` context files don't
+  // Eagerly evicts inactive runtimes so stale `/ButterPaper` context files don't
   // survive session churn. Capability state keeps this runtime policy distinct
   // from session/chat state and leaves room for future UI surfaces.
   useEffect(() => {
@@ -200,7 +200,7 @@ export function useAgentChatPanelState() {
         sessionId,
         pageContext,
         refreshReason: "navigation",
-        canReplacePhoenixContext: () =>
+        canReplaceButterPaperContext: () =>
           latestRefreshRequestIdRef.current === refreshRequestId,
       });
 

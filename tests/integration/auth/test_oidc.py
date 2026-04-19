@@ -17,8 +17,8 @@ from urllib.parse import parse_qs, urlparse
 import httpx
 import pytest
 
-from phoenix.auth import sanitize_email
-from phoenix.server.api.input_types.UserRoleInput import UserRoleInput
+from butterpaper.auth import sanitize_email
+from butterpaper.server.api.input_types.UserRoleInput import UserRoleInput
 
 from .._helpers import (
     _AppInfo,

@@ -1,12 +1,12 @@
 import { useParams } from "react-router";
 import invariant from "tiny-invariant";
 
-import { DebouncedSearch, Flex, View } from "@phoenix/components";
-import { useDatasetContext } from "@phoenix/contexts/DatasetContext";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
-import { AddDatasetExampleButton } from "@phoenix/pages/dataset/AddDatasetExampleButton";
-import { useExamplesFilterContext } from "@phoenix/pages/examples/ExamplesFilterContext";
-import { ExamplesSplitsMenu } from "@phoenix/pages/examples/ExamplesSplitsMenu";
+import { DebouncedSearch, Flex, View } from "@butterpaper/components";
+import { useDatasetContext } from "@butterpaper/contexts/DatasetContext";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
+import { AddDatasetExampleButton } from "@butterpaper/pages/dataset/AddDatasetExampleButton";
+import { useExamplesFilterContext } from "@butterpaper/pages/examples/ExamplesFilterContext";
+import { ExamplesSplitsMenu } from "@butterpaper/pages/examples/ExamplesSplitsMenu";
 
 export const ExamplesFilterBar = () => {
   const { setFilter, filter, selectedSplitIds, setSelectedSplitIds } =

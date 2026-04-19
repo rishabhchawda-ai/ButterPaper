@@ -16,15 +16,15 @@ from sqlalchemy import select
 from strawberry.relay.types import GlobalID
 from vcr.request import Request as VCRRequest  # type: ignore[import-untyped]
 
-from phoenix.db import models
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.types.annotation_configs import (
     AnnotationType,
     CategoricalAnnotationValue,
     CategoricalOutputConfig,
     OptimizationDirection,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.server.api.types.ChatCompletionSubscriptionPayload import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.server.api.types.ChatCompletionSubscriptionPayload import (
     ChatCompletionSubscriptionError,
     ChatCompletionSubscriptionExperiment,
     ChatCompletionSubscriptionResult,
@@ -32,15 +32,15 @@ from phoenix.server.api.types.ChatCompletionSubscriptionPayload import (
     TextChunk,
     ToolCallChunk,
 )
-from phoenix.server.api.types.Dataset import Dataset
-from phoenix.server.api.types.DatasetExample import DatasetExample
-from phoenix.server.api.types.DatasetVersion import DatasetVersion
-from phoenix.server.api.types.Evaluator import DatasetEvaluator
-from phoenix.server.api.types.Experiment import Experiment
-from phoenix.server.api.types.node import from_global_id
-from phoenix.server.experiments.utils import is_experiment_project_name
-from phoenix.server.types import DbSessionFactory
-from phoenix.trace.attributes import flatten, get_attribute_value
+from butterpaper.server.api.types.Dataset import Dataset
+from butterpaper.server.api.types.DatasetExample import DatasetExample
+from butterpaper.server.api.types.DatasetVersion import DatasetVersion
+from butterpaper.server.api.types.Evaluator import DatasetEvaluator
+from butterpaper.server.api.types.Experiment import Experiment
+from butterpaper.server.api.types.node import from_global_id
+from butterpaper.server.experiments.utils import is_experiment_project_name
+from butterpaper.server.types import DbSessionFactory
+from butterpaper.trace.attributes import flatten, get_attribute_value
 from tests.unit._helpers import verify_experiment_examples_junction_table
 from tests.unit.graphql import AsyncGraphQLClient
 from tests.unit.vcr import CustomVCR

@@ -9,7 +9,7 @@ import {
   Separator,
   ToggleButton,
   Toolbar,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 /**
  * Toolbar

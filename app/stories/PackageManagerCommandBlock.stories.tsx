@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { View } from "@phoenix/components";
-import { PackageManagerCommandBlock } from "@phoenix/components/code";
+import { View } from "@butterpaper/components";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code";
 
 const meta: Meta<typeof PackageManagerCommandBlock> = {
   title: "Code/PackageManagerCommandBlock",

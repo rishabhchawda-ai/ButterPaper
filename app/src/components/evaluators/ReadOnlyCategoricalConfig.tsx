@@ -2,9 +2,9 @@ import { css } from "@emotion/react";
 import type { PropsWithChildren } from "react";
 import { useShallow } from "zustand/react/shallow";
 
-import { Flex, Input, Label, Text, TextField } from "@phoenix/components";
-import { useEvaluatorStore } from "@phoenix/contexts/EvaluatorContext";
-import type { ClassificationEvaluatorAnnotationConfig } from "@phoenix/types";
+import { Flex, Input, Label, Text, TextField } from "@butterpaper/components";
+import { useEvaluatorStore } from "@butterpaper/contexts/EvaluatorContext";
+import type { ClassificationEvaluatorAnnotationConfig } from "@butterpaper/types";
 
 import { OptimizationDirectionField } from "./OptimizationDirectionField";
 

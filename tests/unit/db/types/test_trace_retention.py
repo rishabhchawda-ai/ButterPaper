@@ -11,8 +11,8 @@ from faker import Faker
 from freezegun import freeze_time
 from pydantic import ValidationError
 
-from phoenix.db import models
-from phoenix.db.types.trace_retention import (
+from butterpaper.db import models
+from butterpaper.db.types.trace_retention import (
     MaxCountRule,
     MaxDaysOrCountRule,
     MaxDaysRule,
@@ -21,7 +21,7 @@ from phoenix.db.types.trace_retention import (
     _MaxDays,
     _time_of_next_run,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 fake = Faker()
 

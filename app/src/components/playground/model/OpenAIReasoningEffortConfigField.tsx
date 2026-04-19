@@ -6,10 +6,10 @@ import {
   SelectItem,
   SelectValue,
   Text,
-} from "@phoenix/components";
-import { Button } from "@phoenix/components/core/button";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import { Popover } from "@phoenix/components/core/overlay";
+} from "@butterpaper/components";
+import { Button } from "@butterpaper/components/core/button";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import { Popover } from "@butterpaper/components/core/overlay";
 
 type OpenAIReasoningEffortConfigFieldProps = {
   value: unknown;

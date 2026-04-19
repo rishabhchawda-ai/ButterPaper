@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import { memo } from "react";
 
-import { JSONBlock } from "@phoenix/components/code";
-import { MarkdownBlock } from "@phoenix/components/markdown";
-import { useContentType } from "@phoenix/hooks/useContentType";
+import { JSONBlock } from "@butterpaper/components/code";
+import { MarkdownBlock } from "@butterpaper/components/markdown";
+import { useContentType } from "@butterpaper/hooks/useContentType";
 
 const jsonBlockCSS = css`
   .cm-editor {

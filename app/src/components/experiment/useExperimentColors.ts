@@ -1,6 +1,6 @@
 import { useCallback } from "react";
 
-import { useCategoryChartColors } from "@phoenix/components/chart";
+import { useCategoryChartColors } from "@butterpaper/components/chart";
 
 /**
  * A hook that maps categorical colors to experiment indexes

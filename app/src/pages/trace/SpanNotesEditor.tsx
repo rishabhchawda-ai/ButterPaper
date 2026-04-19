@@ -3,13 +3,13 @@ import { startTransition, useEffect, useRef, useState } from "react";
 import { FocusScope } from "react-aria";
 import { graphql, useLazyLoadQuery, useMutation } from "react-relay";
 
-import { Flex, View } from "@phoenix/components";
+import { Flex, View } from "@butterpaper/components";
 import {
   MessageBar,
   MessageBubble,
   MessageBubbleSkeleton,
-} from "@phoenix/components/chat";
-import { FocusHotkey } from "@phoenix/components/FocusHotkey";
+} from "@butterpaper/components/chat";
+import { FocusHotkey } from "@butterpaper/components/FocusHotkey";
 
 import type { SpanNotesEditorAddNoteMutation } from "./__generated__/SpanNotesEditorAddNoteMutation.graphql";
 import type { SpanNotesEditorQuery } from "./__generated__/SpanNotesEditorQuery.graphql";

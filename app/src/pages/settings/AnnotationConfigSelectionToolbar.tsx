@@ -13,9 +13,9 @@ import {
   ModalOverlay,
   Text,
   View,
-} from "@phoenix/components";
-import { AnnotationConfigDialog } from "@phoenix/components/annotation/AnnotationConfigDialog";
-import type { AnnotationConfig } from "@phoenix/pages/settings/types";
+} from "@butterpaper/components";
+import { AnnotationConfigDialog } from "@butterpaper/components/annotation/AnnotationConfigDialog";
+import type { AnnotationConfig } from "@butterpaper/pages/settings/types";
 
 interface AnnotationConfigSelectionToolbarProps {
   selectedConfig: AnnotationConfig;

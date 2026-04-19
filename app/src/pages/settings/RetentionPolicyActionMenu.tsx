@@ -22,8 +22,8 @@ import {
   Popover,
   Text,
   View,
-} from "@phoenix/components";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
+} from "@butterpaper/components";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
 
 import { EditRetentionPolicy } from "./EditRetentionPolicy";
 

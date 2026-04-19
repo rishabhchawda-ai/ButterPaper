@@ -1,10 +1,10 @@
 import { formatRelative } from "date-fns/formatRelative";
 
-import type { TokenProps, ViewProps } from "@phoenix/components";
-import { Flex, Text, Token, View } from "@phoenix/components";
-import { AnnotatorKindToken } from "@phoenix/components/trace/AnnotatorKindToken";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+import type { TokenProps, ViewProps } from "@butterpaper/components";
+import { Flex, Text, Token, View } from "@butterpaper/components";
+import { AnnotatorKindToken } from "@butterpaper/components/trace/AnnotatorKindToken";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 import { DocumentAnnotationActionMenu } from "./DocumentAnnotationActionMenu";
 import {

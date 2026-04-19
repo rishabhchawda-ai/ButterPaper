@@ -8,7 +8,7 @@ import {
   Token,
   type TokenProps,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Content/Token",

@@ -1,7 +1,7 @@
 import time
 
-from phoenix.client import Client
-from phoenix.client.types.spans import SpanQuery
+from butterpaper.client import Client
+from butterpaper.client.types.spans import SpanQuery
 from sqlalchemy import create_engine, text
 
 stmt = text("""\

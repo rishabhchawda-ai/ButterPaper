@@ -1,4 +1,4 @@
-import { isStringKeyedObject } from "@phoenix/typeUtils";
+import { isStringKeyedObject } from "@butterpaper/typeUtils";
 
 /**
  * Removes null, undefined, empty strings, empty objects, and empty arrays from an object.

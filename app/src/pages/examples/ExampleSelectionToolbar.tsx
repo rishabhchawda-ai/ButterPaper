@@ -16,20 +16,20 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { FloatingToolbarContainer } from "@phoenix/components/core/toolbar/FloatingToolbarContainer";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { useDatasetContext } from "@phoenix/contexts/DatasetContext";
-import { AssignExamplesToSplitMenu } from "@phoenix/pages/examples/AssignExamplesToSplitMenu";
-import type { ExamplesCache } from "@phoenix/pages/examples/ExamplesFilterContext";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { FloatingToolbarContainer } from "@butterpaper/components/core/toolbar/FloatingToolbarContainer";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { useDatasetContext } from "@butterpaper/contexts/DatasetContext";
+import { AssignExamplesToSplitMenu } from "@butterpaper/pages/examples/AssignExamplesToSplitMenu";
+import type { ExamplesCache } from "@butterpaper/pages/examples/ExamplesFilterContext";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 interface SelectedExample {
   id: string;

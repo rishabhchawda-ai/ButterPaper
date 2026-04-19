@@ -1,8 +1,8 @@
 import { graphql, useFragment } from "react-relay";
 
-import { Card } from "@phoenix/components";
-import { NewPromptLabelButton } from "@phoenix/components/prompt/NewPromptLabelButton";
-import { PromptLabelsTable } from "@phoenix/pages/settings/prompts/PromptLabelsTable";
+import { Card } from "@butterpaper/components";
+import { NewPromptLabelButton } from "@butterpaper/components/prompt/NewPromptLabelButton";
+import { PromptLabelsTable } from "@butterpaper/pages/settings/prompts/PromptLabelsTable";
 
 import type { PromptLabelsSettingsCardFragment$key } from "./__generated__/PromptLabelsSettingsCardFragment.graphql";
 

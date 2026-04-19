@@ -10,16 +10,16 @@ import {
   Label,
   Text,
   View,
-} from "@phoenix/components";
-import { CodeWrap, PythonBlockWithCopy } from "@phoenix/components/code";
-import { BashBlockWithCopy } from "@phoenix/components/code/BashBlockWithCopy";
+} from "@butterpaper/components";
+import { CodeWrap, PythonBlockWithCopy } from "@butterpaper/components/code";
+import { BashBlockWithCopy } from "@butterpaper/components/code/BashBlockWithCopy";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
+} from "@butterpaper/components/core/dialog";
 
 /**
  * Displays the key one time for the user to copy.
@@ -51,12 +51,12 @@ export function OneTimeAPIKeyDialog(props: { jwt: string }) {
           </Heading>
           <View paddingBottom="size-100" paddingTop="size-100">
             <Text>
-              When interacting with Phoenix clients and OTEL SDKs, set the
+              When interacting with ButterPaper clients and OTEL SDKs, set the
               environment variable
             </Text>
           </View>
           <CodeWrap>
-            <BashBlockWithCopy value={`PHOENIX_API_KEY=${jwt}`} />
+            <BashBlockWithCopy value={`ButterPaper_API_KEY=${jwt}`} />
           </CodeWrap>
           <View paddingBottom="size-100" paddingTop="size-100">
             <Text>
@@ -70,7 +70,7 @@ export function OneTimeAPIKeyDialog(props: { jwt: string }) {
           </CodeWrap>
           <View paddingBottom="size-100" paddingTop="size-100">
             <Text>
-              When using the Phoenix REST and GraphQL APIs, pass the API key as
+              When using the ButterPaper REST and GraphQL APIs, pass the API key as
               a{" "}
               <ExternalLink href="https://swagger.io/docs/specification/authentication/bearer-authentication/">
                 bearer token

@@ -7,9 +7,9 @@ import {
 import { useMemo } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import { Flex, Token } from "@phoenix/components";
-import { TableEmpty } from "@phoenix/components/table";
-import { tableCSS } from "@phoenix/components/table/styles";
+import { Flex, Token } from "@butterpaper/components";
+import { TableEmpty } from "@butterpaper/components/table";
+import { tableCSS } from "@butterpaper/components/table/styles";
 
 import type { DatasetLabelsTableFragment$key } from "./__generated__/DatasetLabelsTableFragment.graphql";
 import { DeleteDatasetLabelButton } from "./DeleteDatasetLabelButton";

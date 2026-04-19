@@ -3,16 +3,16 @@ import type { PreloadedQuery } from "react-relay";
 import { usePreloadedQuery } from "react-relay";
 import { Outlet } from "react-router";
 
-import { Loading } from "@phoenix/components";
+import { Loading } from "@butterpaper/components";
 import {
   ProjectPageQueriesSessionsQuery,
   useProjectPageQueryReferenceContext,
-} from "@phoenix/pages/project/ProjectPageQueries";
-import { SessionSearchProvider } from "@phoenix/pages/project/SessionSearchContext";
-import { SessionsTable } from "@phoenix/pages/project/SessionsTable";
-import { SpanFilterConditionProvider } from "@phoenix/pages/project/SpanFilterConditionContext";
-import { SessionPaginationProvider } from "@phoenix/pages/trace/SessionPaginationContext";
-import { TracingRoot } from "@phoenix/pages/TracingRoot";
+} from "@butterpaper/pages/project/ProjectPageQueries";
+import { SessionSearchProvider } from "@butterpaper/pages/project/SessionSearchContext";
+import { SessionsTable } from "@butterpaper/pages/project/SessionsTable";
+import { SpanFilterConditionProvider } from "@butterpaper/pages/project/SpanFilterConditionContext";
+import { SessionPaginationProvider } from "@butterpaper/pages/trace/SessionPaginationContext";
+import { TracingRoot } from "@butterpaper/pages/TracingRoot";
 
 import type { ProjectPageQueriesSessionsQuery as ProjectPageSessionsQueryType } from "./__generated__/ProjectPageQueriesSessionsQuery.graphql";
 

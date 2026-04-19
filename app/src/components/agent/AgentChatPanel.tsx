@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 
-import { Loading } from "@phoenix/components/core";
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
+import { Loading } from "@butterpaper/components/core";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
 
 import { AgentChatHeader, DockedAgentChatFrame } from "./AgentChatPanelView";
 import { ChatView } from "./Chat";

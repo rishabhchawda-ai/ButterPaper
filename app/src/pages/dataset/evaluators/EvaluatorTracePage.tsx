@@ -2,18 +2,18 @@ import { Suspense } from "react";
 import { useNavigate, useParams, useRouteLoaderData } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Dialog, Drawer, Flex, Loading } from "@phoenix/components";
+import { Dialog, Drawer, Flex, Loading } from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { DRAWER_DEFAULT_MIN_SIZE } from "@phoenix/components/core/overlay/constants";
-import { useDefaultDrawerSize } from "@phoenix/components/core/overlay/useDefaultDrawerSize";
-import { ShareLinkButton } from "@phoenix/components/ShareLinkButton";
-import { TraceDetails } from "@phoenix/pages/trace/TraceDetails";
+} from "@butterpaper/components/core/dialog";
+import { DRAWER_DEFAULT_MIN_SIZE } from "@butterpaper/components/core/overlay/constants";
+import { useDefaultDrawerSize } from "@butterpaper/components/core/overlay/useDefaultDrawerSize";
+import { ShareLinkButton } from "@butterpaper/components/ShareLinkButton";
+import { TraceDetails } from "@butterpaper/pages/trace/TraceDetails";
 
 import type { datasetEvaluatorDetailsLoader } from "./datasetEvaluatorDetailsLoader";
 

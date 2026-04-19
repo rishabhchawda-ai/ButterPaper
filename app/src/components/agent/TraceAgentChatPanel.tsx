@@ -1,4 +1,4 @@
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
 
 import { AgentChatHeader, TraceAgentChatFrame } from "./AgentChatPanelView";
 import { ChatView } from "./Chat";

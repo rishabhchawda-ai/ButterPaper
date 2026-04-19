@@ -21,14 +21,14 @@ import {
   TooltipArrow,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { TraceAgentChatPanel } from "@phoenix/components/agent/TraceAgentChatPanel";
-import { compactResizeHandleCSS } from "@phoenix/components/resize";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SpanStatusCodeIcon } from "@phoenix/components/trace/SpanStatusCodeIcon";
-import { useSpanStatusCodeColor } from "@phoenix/components/trace/useSpanStatusCodeColor";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { costFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components";
+import { TraceAgentChatPanel } from "@butterpaper/components/agent/TraceAgentChatPanel";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SpanStatusCodeIcon } from "@butterpaper/components/trace/SpanStatusCodeIcon";
+import { useSpanStatusCodeColor } from "@butterpaper/components/trace/useSpanStatusCodeColor";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { costFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import { RichTokenBreakdown } from "../../components/RichTokenCostBreakdown";
 import type {

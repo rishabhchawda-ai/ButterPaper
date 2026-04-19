@@ -8,7 +8,7 @@ from unittest import mock
 
 import pytest
 
-from phoenix.server.rate_limiters import (
+from butterpaper.server.rate_limiters import (
     AdaptiveTokenBucket,
     RateLimiter,
     RateLimitError,
@@ -532,7 +532,7 @@ def test_rate_limiter_caches_token_buckets() -> None:
 
 
 def test_brute_force_allows_login_under_threshold() -> None:
-    from phoenix.server.rate_limiters import BruteForceLoginRateLimiter
+    from butterpaper.server.rate_limiters import BruteForceLoginRateLimiter
 
     start = time.time()
     with freeze_time(start):
@@ -544,7 +544,7 @@ def test_brute_force_allows_login_under_threshold() -> None:
 
 
 def test_brute_force_blocks_after_max_attempts() -> None:
-    from phoenix.server.rate_limiters import (
+    from butterpaper.server.rate_limiters import (
         BruteForceLoginLimitExceeded,
         BruteForceLoginRateLimiter,
     )
@@ -560,7 +560,7 @@ def test_brute_force_blocks_after_max_attempts() -> None:
 
 
 def test_brute_force_resets_on_success() -> None:
-    from phoenix.server.rate_limiters import BruteForceLoginRateLimiter
+    from butterpaper.server.rate_limiters import BruteForceLoginRateLimiter
 
     start = time.time()
     with freeze_time(start):
@@ -575,7 +575,7 @@ def test_brute_force_resets_on_success() -> None:
 
 
 def test_brute_force_unblocks_after_window() -> None:
-    from phoenix.server.rate_limiters import (
+    from butterpaper.server.rate_limiters import (
         BruteForceLoginLimitExceeded,
         BruteForceLoginRateLimiter,
     )
@@ -595,7 +595,7 @@ def test_brute_force_unblocks_after_window() -> None:
 
 
 def test_brute_force_resets_failed_count_after_lockout_expires() -> None:
-    from phoenix.server.rate_limiters import (
+    from butterpaper.server.rate_limiters import (
         BruteForceLoginLimitExceeded,
         BruteForceLoginRateLimiter,
     )
@@ -622,7 +622,7 @@ def test_brute_force_resets_failed_count_after_lockout_expires() -> None:
 
 
 def test_brute_force_normalizes_key() -> None:
-    from phoenix.server.rate_limiters import (
+    from butterpaper.server.rate_limiters import (
         BruteForceLoginLimitExceeded,
         BruteForceLoginRateLimiter,
     )
@@ -637,7 +637,7 @@ def test_brute_force_normalizes_key() -> None:
 
 
 def test_brute_force_partition_cleanup() -> None:
-    from phoenix.server.rate_limiters import (
+    from butterpaper.server.rate_limiters import (
         BruteForceLoginLimitExceeded,
         BruteForceLoginRateLimiter,
     )
@@ -843,7 +843,7 @@ async def test_rate_limiter_alimit_event_gate_blocks_concurrent_requests() -> No
 
 
 def test_rate_limit_error_is_phoenix_exception() -> None:
-    from phoenix.exceptions import PhoenixException
+    from butterpaper.exceptions import PhoenixException
 
     err = RateLimitError("too many requests")
     assert isinstance(err, PhoenixException)

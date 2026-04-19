@@ -4,8 +4,8 @@ import uuid
 from typing import Any
 
 import pandas as pd
-from phoenix.client import Client
-from phoenix.client.experiments import create_evaluator
+from butterpaper.client import Client
+from butterpaper.client.experiments import create_evaluator
 
 phoenix_client = Client()
 

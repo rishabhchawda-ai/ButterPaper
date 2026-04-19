@@ -4,7 +4,7 @@
  * truth for capability metadata, default values, and model-facing summaries.
  *
  * For frontend tool-extension workflow guidance, see
- * `.agents/skills/phoenix-pxi/rules/extending-frontend-tool-registry.md`.
+ * `.agents/skills/ButterPaper-pxi/rules/extending-frontend-tool-registry.md`.
  */
 export type AgentCapabilityKey =
   | "bash.retainInactiveSessions"
@@ -47,15 +47,15 @@ export const AGENT_CAPABILITY_DEFINITIONS: AgentCapabilityDefinition[] = [
     key: "graphql.mutations",
     label: "Dangerously enable mutations",
     description:
-      "Allows the phoenix-gql bash command to execute GraphQL mutations in addition to queries.",
+      "Allows the ButterPaper-gql bash command to execute GraphQL mutations in addition to queries.",
     defaultValue: false,
     scope: "global",
     controlSurface: "debug-menu",
     systemPromptState: {
       enabled:
-        "GraphQL mutations are enabled for phoenix-gql. Mutation operations may be executed when they are necessary and appropriate.",
+        "GraphQL mutations are enabled for ButterPaper-gql. Mutation operations may be executed when they are necessary and appropriate.",
       disabled:
-        "GraphQL mutations are disabled for phoenix-gql. Only read-only GraphQL queries are permitted.",
+        "GraphQL mutations are disabled for ButterPaper-gql. Only read-only GraphQL queries are permitted.",
     },
   },
 ];

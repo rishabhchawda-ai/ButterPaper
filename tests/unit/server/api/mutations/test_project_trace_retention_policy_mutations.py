@@ -5,13 +5,13 @@ import pytest
 import sqlalchemy as sa
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.db.constants import DEFAULT_PROJECT_TRACE_RETENTION_POLICY_ID
-from phoenix.db.types.trace_retention import MaxDaysRule
-from phoenix.server.api.types.node import from_global_id_with_expected_type
-from phoenix.server.api.types.Project import Project
-from phoenix.server.api.types.ProjectTraceRetentionPolicy import ProjectTraceRetentionPolicy
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.db.constants import DEFAULT_PROJECT_TRACE_RETENTION_POLICY_ID
+from butterpaper.db.types.trace_retention import MaxDaysRule
+from butterpaper.server.api.types.node import from_global_id_with_expected_type
+from butterpaper.server.api.types.Project import Project
+from butterpaper.server.api.types.ProjectTraceRetentionPolicy import ProjectTraceRetentionPolicy
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

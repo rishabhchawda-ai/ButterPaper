@@ -2,7 +2,7 @@ import os
 
 import pytest
 
-from phoenix.utilities.env_vars import without_env_vars
+from butterpaper.utilities.env_vars import without_env_vars
 
 
 class TestWithoutEnvVars:

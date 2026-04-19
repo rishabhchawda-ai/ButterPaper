@@ -8,14 +8,14 @@ from faker import Faker
 from sqlalchemy import insert, select
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.routers.v1.spans import (
+from butterpaper.db import models
+from butterpaper.server.api.routers.v1.spans import (
     OtlpAnyValue,
     OtlpSpan,
     OtlpStatus,
     Span,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.mark.parametrize("sync", [False, True])

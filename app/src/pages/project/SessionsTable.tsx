@@ -31,19 +31,19 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
-import { MeanScore } from "@phoenix/components/annotation/MeanScore";
-import { SessionAnnotationSummaryGroupTokens } from "@phoenix/components/annotation/SessionAnnotationSummaryGroup";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SessionTokenCosts } from "@phoenix/components/trace/SessionTokenCosts";
-import { SessionTokenCount } from "@phoenix/components/trace/SessionTokenCount";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
-import { SummaryValueLabels } from "@phoenix/pages/project/AnnotationSummary";
-import { useSessionPagination } from "@phoenix/pages/trace/SessionPaginationContext";
+} from "@butterpaper/components";
+import { MeanScore } from "@butterpaper/components/annotation/MeanScore";
+import { SessionAnnotationSummaryGroupTokens } from "@butterpaper/components/annotation/SessionAnnotationSummaryGroup";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SessionTokenCosts } from "@butterpaper/components/trace/SessionTokenCosts";
+import { SessionTokenCount } from "@butterpaper/components/trace/SessionTokenCount";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
+import { SummaryValueLabels } from "@butterpaper/pages/project/AnnotationSummary";
+import { useSessionPagination } from "@butterpaper/pages/trace/SessionPaginationContext";
 
 import {
   CellWithControlsWrap,

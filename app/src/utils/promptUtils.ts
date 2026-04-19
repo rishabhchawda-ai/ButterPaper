@@ -1,24 +1,24 @@
 import { graphql, readInlineData } from "react-relay";
 
-import { getChatRole } from "@phoenix/pages/playground/playgroundUtils";
+import { getChatRole } from "@butterpaper/pages/playground/playgroundUtils";
 import {
   findToolCallArguments,
   findToolCallId,
   findToolCallName,
-} from "@phoenix/schemas";
+} from "@butterpaper/schemas";
 import type {
   TextPart,
   ToolCallPart,
   ToolResultPart,
-} from "@phoenix/schemas/promptSchemas";
+} from "@butterpaper/schemas/promptSchemas";
 import {
   textPartSchema,
   toolCallPartSchema,
   toolResultPartSchema,
-} from "@phoenix/schemas/promptSchemas";
-import { generateMessageId } from "@phoenix/store";
-import type { promptUtils_promptMessages$key } from "@phoenix/utils/__generated__/promptUtils_promptMessages.graphql";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/schemas/promptSchemas";
+import { generateMessageId } from "@butterpaper/store";
+import type { promptUtils_promptMessages$key } from "@butterpaper/utils/__generated__/promptUtils_promptMessages.graphql";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 export const asTextPart = (maybePart: unknown): TextPart | null => {
   const parsed = textPartSchema.safeParse(maybePart);

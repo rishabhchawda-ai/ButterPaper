@@ -11,8 +11,8 @@ import {
   YAxis,
 } from "recharts";
 
-import { Card, Flex, Text, View } from "@phoenix/components";
-import type { SequentialChartColors } from "@phoenix/components/chart";
+import { Card, Flex, Text, View } from "@butterpaper/components";
+import type { SequentialChartColors } from "@butterpaper/components/chart";
 import {
   ChartTooltip,
   ChartTooltipItem,
@@ -24,11 +24,11 @@ import {
   SEQUENTIAL_CHART_COLORS,
   useSequentialChartColors,
   useTimeTickFormatter,
-} from "@phoenix/components/chart";
-import { PreferencesProvider } from "@phoenix/contexts";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { ViewerPreferences } from "@phoenix/pages/profile/ViewerPreferences";
-import { calculateGranularity } from "@phoenix/utils/timeSeriesUtils";
+} from "@butterpaper/components/chart";
+import { PreferencesProvider } from "@butterpaper/contexts";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { ViewerPreferences } from "@butterpaper/pages/profile/ViewerPreferences";
+import { calculateGranularity } from "@butterpaper/utils/timeSeriesUtils";
 
 const numberFormatter = new Intl.NumberFormat([], {
   maximumFractionDigits: 2,

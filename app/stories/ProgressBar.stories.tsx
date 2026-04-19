@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { ProgressBar } from "@phoenix/components";
+import { ProgressBar } from "@butterpaper/components";
 
 const meta: Meta<typeof ProgressBar> = {
   title: "Core/Feedback/Progress Bar",

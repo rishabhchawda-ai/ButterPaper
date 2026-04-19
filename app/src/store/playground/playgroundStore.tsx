@@ -2,19 +2,19 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools, persist } from "zustand/middleware";
 
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
 import {
   DEFAULT_CHAT_ROLE,
   DEFAULT_MODEL_NAME,
   DEFAULT_MODEL_PROVIDER,
-} from "@phoenix/constants/generativeConstants";
+} from "@butterpaper/constants/generativeConstants";
 import {
   areInvocationParamsEqual,
   constrainInvocationParameterInputsToDefinition,
   mergeInvocationParametersWithDefaults,
-} from "@phoenix/pages/playground/invocationParameterUtils";
-import type { PartialOutputToolCall } from "@phoenix/pages/playground/PlaygroundToolCall";
+} from "@butterpaper/pages/playground/invocationParameterUtils";
+import type { PartialOutputToolCall } from "@butterpaper/pages/playground/PlaygroundToolCall";
 
 import { convertMessageToolCallsToProvider } from "./playgroundStoreUtils";
 import {
@@ -1478,7 +1478,7 @@ export const createPlaygroundStore = (props: InitialPlaygroundState) => {
 
   return create(
     persist(devtools(playgroundStore, { name: "playgroundStore" }), {
-      name: "arize-phoenix-playground",
+      name: "ButterPaper-playground",
       partialize: (state) => {
         // Exclude availablePaths from persistence - it's computed at runtime
         const filteredState: typeof state.stateByDatasetId = {};

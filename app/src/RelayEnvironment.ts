@@ -9,8 +9,8 @@ import {
 } from "relay-runtime";
 import invariant from "tiny-invariant";
 
-import { authFetch } from "@phoenix/authFetch";
-import { BASE_URL } from "@phoenix/config";
+import { authFetch } from "@butterpaper/authFetch";
+import { BASE_URL } from "@butterpaper/config";
 
 import { isObject } from "./typeUtils";
 

@@ -6,9 +6,9 @@ import pytest
 from sqlalchemy import insert, select
 from starlette.types import ASGIApp
 
-from phoenix.config import AssignableUserRoleName
-from phoenix.db import models
-from phoenix.server.api.routers.oauth2 import (
+from butterpaper.config import AssignableUserRoleName
+from butterpaper.db import models
+from butterpaper.server.api.routers.oauth2 import (
     InvalidUserInfo,
     MissingEmailScope,
     SignInNotAllowed,
@@ -16,7 +16,7 @@ from phoenix.server.api.routers.oauth2 import (
     _parse_user_info,
     _sign_in_existing_oauth2_user,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 class TestSignInExistingOAuth2User:

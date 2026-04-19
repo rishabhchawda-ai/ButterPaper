@@ -10,23 +10,23 @@ import {
   Flex,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   TemplateEditor,
   TemplateEditorWrap,
-} from "@phoenix/components/templateEditor";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
-import { useChatMessageStyles } from "@phoenix/hooks/useChatMessageStyles";
+} from "@butterpaper/components/templateEditor";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
+import { useChatMessageStyles } from "@butterpaper/hooks/useChatMessageStyles";
 import type {
   ToolCallPart,
   ToolResultPart,
-} from "@phoenix/schemas/promptSchemas";
-import { fromPromptToolCallPart } from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/promptSchemas";
+import { fromPromptToolCallPart } from "@butterpaper/schemas/toolCallSchemas";
 import {
   formatContentAsString,
   safelyStringifyJSON,
-} from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/utils/jsonUtils";
 
 const PART_TYPE_TITLE = {
   text: "Text",

@@ -2,11 +2,11 @@ import { useMemo, useState } from "react";
 import { useLoaderData, useNavigate } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Alert, Button, Flex, Icon, Icons } from "@phoenix/components";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import type { spanPlaygroundPageLoaderQuery$data } from "@phoenix/pages/playground/__generated__/spanPlaygroundPageLoaderQuery.graphql";
-import { Playground } from "@phoenix/pages/playground/Playground";
-import type { spanPlaygroundPageLoader } from "@phoenix/pages/playground/spanPlaygroundPageLoader";
+import { Alert, Button, Flex, Icon, Icons } from "@butterpaper/components";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import type { spanPlaygroundPageLoaderQuery$data } from "@butterpaper/pages/playground/__generated__/spanPlaygroundPageLoaderQuery.graphql";
+import { Playground } from "@butterpaper/pages/playground/Playground";
+import type { spanPlaygroundPageLoader } from "@butterpaper/pages/playground/spanPlaygroundPageLoader";
 
 import { transformSpanAttributesToPlaygroundInstance } from "./playgroundUtils";
 

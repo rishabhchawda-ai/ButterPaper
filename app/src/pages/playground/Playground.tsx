@@ -22,21 +22,21 @@ import {
   Loading,
   PageHeader,
   View,
-} from "@phoenix/components";
-import { ConfirmNavigationDialog } from "@phoenix/components/ConfirmNavigation";
-import { compactResizeHandleCSS } from "@phoenix/components/resize";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
+} from "@butterpaper/components";
+import { ConfirmNavigationDialog } from "@butterpaper/components/ConfirmNavigation";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
 import {
   PlaygroundProvider,
   usePlaygroundContext,
-} from "@phoenix/contexts/PlaygroundContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
-import { ConfirmExperimentNavigationDialog } from "@phoenix/pages/playground/ConfirmExperimentNavigationDialog";
-import { PlaygroundExamplePage } from "@phoenix/pages/playground/PlaygroundExamplePage";
-import type { PromptParam } from "@phoenix/pages/playground/playgroundURLSearchParamsUtils";
-import { setPromptParams } from "@phoenix/pages/playground/playgroundURLSearchParamsUtils";
-import type { PlaygroundProps } from "@phoenix/store";
+} from "@butterpaper/contexts/PlaygroundContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
+import { ConfirmExperimentNavigationDialog } from "@butterpaper/pages/playground/ConfirmExperimentNavigationDialog";
+import { PlaygroundExamplePage } from "@butterpaper/pages/playground/PlaygroundExamplePage";
+import type { PromptParam } from "@butterpaper/pages/playground/playgroundURLSearchParamsUtils";
+import { setPromptParams } from "@butterpaper/pages/playground/playgroundURLSearchParamsUtils";
+import type { PlaygroundProps } from "@butterpaper/store";
 
 import type { PlaygroundQuery } from "./__generated__/PlaygroundQuery.graphql";
 import { NUM_MAX_PLAYGROUND_INSTANCES } from "./constants";

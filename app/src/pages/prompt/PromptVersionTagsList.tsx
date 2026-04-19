@@ -1,8 +1,8 @@
 import { useMemo } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import type { TokenProps } from "@phoenix/components";
-import { Flex, Token } from "@phoenix/components";
+import type { TokenProps } from "@butterpaper/components";
+import { Flex, Token } from "@butterpaper/components";
 
 import type { PromptVersionTagsList_data$key } from "./__generated__/PromptVersionTagsList_data.graphql";
 

@@ -1,9 +1,9 @@
 import { Suspense, useCallback, useState } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 
-import { DebouncedSearch, Flex, Loading, View } from "@phoenix/components";
-import { CanModify } from "@phoenix/components/auth";
-import { DatasetLabelFilterButton } from "@phoenix/components/dataset/DatasetLabelFilterButton";
+import { DebouncedSearch, Flex, Loading, View } from "@butterpaper/components";
+import { CanModify } from "@butterpaper/components/auth";
+import { DatasetLabelFilterButton } from "@butterpaper/components/dataset/DatasetLabelFilterButton";
 
 import type { DatasetsPageQuery } from "./__generated__/DatasetsPageQuery.graphql";
 import { CreateDatasetButton } from "./CreateDatasetButton";

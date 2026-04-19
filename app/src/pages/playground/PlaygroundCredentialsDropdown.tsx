@@ -21,15 +21,15 @@ import {
   ToggleButton,
   ToggleButtonGroup,
   View,
-} from "@phoenix/components";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
-import { ProviderToCredentialsConfigMap } from "@phoenix/constants/generativeConstants";
-import { useCredentialsContext } from "@phoenix/contexts/CredentialsContext";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/components";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
+import { ProviderToCredentialsConfigMap } from "@butterpaper/constants/generativeConstants";
+import { useCredentialsContext } from "@butterpaper/contexts/CredentialsContext";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 import {
   getProviderName,
   isModelProvider,
-} from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/utils/generativeUtils";
 
 import type { PlaygroundCredentialsDropdownQuery } from "./__generated__/PlaygroundCredentialsDropdownQuery.graphql";
 

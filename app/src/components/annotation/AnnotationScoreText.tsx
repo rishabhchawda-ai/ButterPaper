@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { ReactNode } from "react";
 
-import type { TextProps } from "@phoenix/components";
-import { Text } from "@phoenix/components";
+import type { TextProps } from "@butterpaper/components";
+import { Text } from "@butterpaper/components";
 
 type AnnotationScoreTextProps = Omit<TextProps, "children" | "color"> & {
   /**

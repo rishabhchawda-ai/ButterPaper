@@ -12,8 +12,8 @@ import {
   type TabsProps as AriaTabsProps,
 } from "react-aria-components";
 
-import type { StylableProps } from "@phoenix/components/core/types";
-import { classNames } from "@phoenix/utils/classNames";
+import type { StylableProps } from "@butterpaper/components/core/types";
+import { classNames } from "@butterpaper/utils/classNames";
 
 const tabsCSS = css`
   display: flex;

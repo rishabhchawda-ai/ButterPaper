@@ -17,15 +17,15 @@ import {
   YAxis,
 } from "recharts";
 
-import { Flex, Text } from "@phoenix/components";
+import { Flex, Text } from "@butterpaper/components";
 import {
   ChartTooltip,
   ChartTooltipItem,
   useSequentialChartColors,
-} from "@phoenix/components/chart";
-import { SequenceNumberToken } from "@phoenix/components/experiment/SequenceNumberToken";
-import { useTheme } from "@phoenix/contexts";
-import { getWordColor } from "@phoenix/utils/colorUtils";
+} from "@butterpaper/components/chart";
+import { SequenceNumberToken } from "@butterpaper/components/experiment/SequenceNumberToken";
+import { useTheme } from "@butterpaper/contexts";
+import { getWordColor } from "@butterpaper/utils/colorUtils";
 
 import type { ExperimentsLineChartQuery } from "./__generated__/ExperimentsLineChartQuery.graphql";
 

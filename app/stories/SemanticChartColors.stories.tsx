@@ -1,15 +1,15 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { Flex } from "@phoenix/components";
+import { Flex } from "@butterpaper/components";
 import {
   SEMANTIC_CHART_COLORS,
   useSemanticChartColors,
-} from "@phoenix/components/chart/colors";
+} from "@butterpaper/components/chart/colors";
 import {
   Tooltip,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components/core/tooltip";
+} from "@butterpaper/components/core/tooltip";
 
 const meta: Meta = {
   title: "Charting/Semantic Chart Colors",

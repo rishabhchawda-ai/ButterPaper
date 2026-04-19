@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 
-import { assertUnreachable } from "@phoenix/typeUtils";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 /**
  * A react hook that returns the interval between ticks for a time series chart

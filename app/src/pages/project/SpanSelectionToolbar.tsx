@@ -19,19 +19,19 @@ import {
   Text,
   Toolbar,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { FloatingToolbarContainer } from "@phoenix/components/core/toolbar/FloatingToolbarContainer";
-import { CreateDatasetForm } from "@phoenix/components/dataset/CreateDatasetForm";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { FloatingToolbarContainer } from "@butterpaper/components/core/toolbar/FloatingToolbarContainer";
+import { CreateDatasetForm } from "@butterpaper/components/dataset/CreateDatasetForm";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import { DatasetSelectorPopoverContent } from "./DatasetSelectorPopoverContent";
 import { TransferTracesButton } from "./TransferTracesButton";

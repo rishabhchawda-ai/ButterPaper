@@ -6,7 +6,7 @@ import {
   subMinutes,
 } from "date-fns";
 
-import { assertUnreachable } from "@phoenix/typeUtils";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import { LAST_N_TIME_RANGES } from "./constants";
 import type { LastNTimeRangeKey, TimeRangeKey } from "./types";

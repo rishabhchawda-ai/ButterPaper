@@ -10,10 +10,10 @@ import {
   MenuTrigger,
   Popover,
   Text,
-} from "@phoenix/components";
-import { EditBuiltInDatasetEvaluatorSlideover } from "@phoenix/components/dataset/EditBuiltInDatasetEvaluatorSlideover";
-import { EditLLMDatasetEvaluatorSlideover } from "@phoenix/components/dataset/EditLLMDatasetEvaluatorSlideover";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
+} from "@butterpaper/components";
+import { EditBuiltInDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/EditBuiltInDatasetEvaluatorSlideover";
+import { EditLLMDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/EditLLMDatasetEvaluatorSlideover";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
 
 import { DeleteDatasetEvaluatorDialog } from "./DeleteDatasetEvaluatorDialog";
 

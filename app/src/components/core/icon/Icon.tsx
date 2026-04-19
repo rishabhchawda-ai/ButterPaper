@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import type { HTMLAttributes, ReactNode } from "react";
 
-import type { ColorValue, StylableProps } from "@phoenix/components/core/types";
-import { colorValue } from "@phoenix/components/core/utils";
-import { classNames } from "@phoenix/utils/classNames";
+import type { ColorValue, StylableProps } from "@butterpaper/components/core/types";
+import { colorValue } from "@butterpaper/components/core/utils";
+import { classNames } from "@butterpaper/utils/classNames";
 
 import * as Icons from "./Icons";
 

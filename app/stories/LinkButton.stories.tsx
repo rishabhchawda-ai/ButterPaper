@@ -1,6 +1,6 @@
 import type { Meta } from "@storybook/react";
 
-import { LinkButton } from "@phoenix/components";
+import { LinkButton } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Actions/Link Button",

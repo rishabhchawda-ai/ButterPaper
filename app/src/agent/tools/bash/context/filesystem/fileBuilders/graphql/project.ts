@@ -1,7 +1,7 @@
 import { graphql } from "relay-runtime";
 
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
-import type { AgentPageContext } from "@phoenix/agent/tools/bash/context/pageContextTypes";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
+import type { AgentPageContext } from "@butterpaper/agent/tools/bash/context/pageContextTypes";
 
 import type { GeneratedContextFile } from "../types";
 import { createGraphqlContextFile, createJsonContextFile } from "./shared";
@@ -119,12 +119,12 @@ export function buildProjectStarterFiles(
 ): GeneratedContextFile[] {
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/project-by-id.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/examples/project-by-id.graphql`,
       request: projectByIdQuery,
       requestName: "projectPageContextProjectByIdQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/project-by-id.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/examples/project-by-id.variables.json`,
       value: { id: projectId },
     }),
   ];
@@ -145,22 +145,22 @@ export function buildProjectRecipeFiles(
 
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/project-recent-traces.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/project-recent-traces.graphql`,
       request: projectRecentTracesQuery,
       requestName: "projectPageContextRecentTracesQuery",
     }),
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/project-recent-spans.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/project-recent-spans.graphql`,
       request: projectRecentSpansQuery,
       requestName: "projectPageContextRecentSpansQuery",
     }),
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/project-recent-sessions.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/project-recent-sessions.graphql`,
       request: projectRecentSessionsQuery,
       requestName: "projectPageContextRecentSessionsQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/project-recipes.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/project-recipes.variables.json`,
       value: sharedVariables,
     }),
   ];

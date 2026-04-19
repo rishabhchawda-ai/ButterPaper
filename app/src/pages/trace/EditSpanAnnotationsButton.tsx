@@ -1,4 +1,4 @@
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Button,
   DialogTrigger,
@@ -6,8 +6,8 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import { EditSpanAnnotationsDialog } from "@phoenix/components/trace/EditSpanAnnotationsDialog";
+} from "@butterpaper/components";
+import { EditSpanAnnotationsDialog } from "@butterpaper/components/trace/EditSpanAnnotationsDialog";
 
 export function EditSpanAnnotationsButton({
   spanNodeId,

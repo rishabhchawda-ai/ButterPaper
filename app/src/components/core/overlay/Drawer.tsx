@@ -10,8 +10,8 @@ import { useId, useRef, useState } from "react";
 import { OverlayTriggerStateContext } from "react-aria-components";
 import { useHotkeys } from "react-hotkeys-hook";
 
-import { DrawerContext } from "@phoenix/components/core/overlay/DrawerContext";
-import type { SizeValue } from "@phoenix/types/sizing";
+import { DrawerContext } from "@butterpaper/components/core/overlay/DrawerContext";
+import type { SizeValue } from "@butterpaper/types/sizing";
 
 import {
   DRAWER_DEFAULT_MAX_SIZE,

@@ -36,30 +36,30 @@ import {
   Link,
   Text,
   View,
-} from "@phoenix/components";
-import { AnnotationSummaryGroupTokens } from "@phoenix/components/annotation/AnnotationSummaryGroup";
-import { MeanScore } from "@phoenix/components/annotation/MeanScore";
-import { ContextualHelp } from "@phoenix/components/core/tooltip/ContextualHelp";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { CellWithControlsWrap, TextCell } from "@phoenix/components/table";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TableExpandButton } from "@phoenix/components/table/TableExpandButton";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SpanKindToken } from "@phoenix/components/trace/SpanKindToken";
-import { SpanStatusCodeIcon } from "@phoenix/components/trace/SpanStatusCodeIcon";
-import { TraceTokenCosts } from "@phoenix/components/trace/TraceTokenCosts";
-import { TraceTokenCount } from "@phoenix/components/trace/TraceTokenCount";
-import type { ISpanItem } from "@phoenix/components/trace/types";
-import type { SpanTreeNode } from "@phoenix/components/trace/utils";
-import { createSpanTree } from "@phoenix/components/trace/utils";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
-import { SummaryValueLabels } from "@phoenix/pages/project/AnnotationSummary";
-import { MetadataTableCell } from "@phoenix/pages/project/MetadataTableCell";
-import { useTracePagination } from "@phoenix/pages/trace/TracePaginationContext";
+} from "@butterpaper/components";
+import { AnnotationSummaryGroupTokens } from "@butterpaper/components/annotation/AnnotationSummaryGroup";
+import { MeanScore } from "@butterpaper/components/annotation/MeanScore";
+import { ContextualHelp } from "@butterpaper/components/core/tooltip/ContextualHelp";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { CellWithControlsWrap, TextCell } from "@butterpaper/components/table";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TableExpandButton } from "@butterpaper/components/table/TableExpandButton";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SpanKindToken } from "@butterpaper/components/trace/SpanKindToken";
+import { SpanStatusCodeIcon } from "@butterpaper/components/trace/SpanStatusCodeIcon";
+import { TraceTokenCosts } from "@butterpaper/components/trace/TraceTokenCosts";
+import { TraceTokenCount } from "@butterpaper/components/trace/TraceTokenCount";
+import type { ISpanItem } from "@butterpaper/components/trace/types";
+import type { SpanTreeNode } from "@butterpaper/components/trace/utils";
+import { createSpanTree } from "@butterpaper/components/trace/utils";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
+import { SummaryValueLabels } from "@butterpaper/pages/project/AnnotationSummary";
+import { MetadataTableCell } from "@butterpaper/pages/project/MetadataTableCell";
+import { useTracePagination } from "@butterpaper/pages/trace/TracePaginationContext";
 
 import type {
   SpanStatusCode,

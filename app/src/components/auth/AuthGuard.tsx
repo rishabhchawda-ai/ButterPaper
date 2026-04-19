@@ -4,7 +4,7 @@ import {
   useViewer,
   useViewerCanManageRetentionPolicy,
   useViewerCanModify,
-} from "@phoenix/contexts";
+} from "@butterpaper/contexts";
 
 type AuthGuardProps = {
   fallback?: ReactNode;

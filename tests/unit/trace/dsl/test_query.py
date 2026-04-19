@@ -6,8 +6,8 @@ import pytest
 from pandas.testing import assert_frame_equal
 from sqlalchemy.engine.base import Engine
 
-from phoenix.server.types import DbSessionFactory
-from phoenix.trace.dsl import SpanQuery
+from butterpaper.server.types import DbSessionFactory
+from butterpaper.trace.dsl import SpanQuery
 
 
 async def test_select_all(

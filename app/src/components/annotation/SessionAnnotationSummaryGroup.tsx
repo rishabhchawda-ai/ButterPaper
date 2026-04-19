@@ -2,16 +2,16 @@ import { css } from "@emotion/react";
 import React, { useMemo } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import { Flex } from "@phoenix/components";
-import type { SessionAnnotationSummaryGroup$key } from "@phoenix/components/annotation/__generated__/SessionAnnotationSummaryGroup.graphql";
-import { AnnotationLabel } from "@phoenix/components/annotation/AnnotationLabel";
-import { AnnotationSummaryPopover } from "@phoenix/components/annotation/AnnotationSummaryPopover";
+import { Flex } from "@butterpaper/components";
+import type { SessionAnnotationSummaryGroup$key } from "@butterpaper/components/annotation/__generated__/SessionAnnotationSummaryGroup.graphql";
+import { AnnotationLabel } from "@butterpaper/components/annotation/AnnotationLabel";
+import { AnnotationSummaryPopover } from "@butterpaper/components/annotation/AnnotationSummaryPopover";
 import {
   Summary,
   SummaryValue,
   SummaryValuePreview,
-} from "@phoenix/pages/project/AnnotationSummary";
-import type { AnnotationConfigCategorical } from "@phoenix/pages/settings/types";
+} from "@butterpaper/pages/project/AnnotationSummary";
+import type { AnnotationConfigCategorical } from "@butterpaper/pages/settings/types";
 
 const useSessionAnnotationSummaryGroup = (
   session: SessionAnnotationSummaryGroup$key

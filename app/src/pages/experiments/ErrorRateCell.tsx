@@ -1,8 +1,8 @@
 import type { CellContext } from "@tanstack/react-table";
 import { useMemo } from "react";
 
-import { Text } from "@phoenix/components";
-import { percentFormatter } from "@phoenix/utils/numberFormatUtils";
+import { Text } from "@butterpaper/components";
+import { percentFormatter } from "@butterpaper/utils/numberFormatUtils";
 /**
  * A table cell that nicely formats the error rate,
  * highlighting issues when the number gets high

@@ -2,15 +2,15 @@ import { css } from "@emotion/react";
 import type { Meta, StoryFn } from "@storybook/react";
 import { useState } from "react";
 
-import { Button, Dialog, Drawer, Flex, Text, View } from "@phoenix/components";
-import { Heading } from "@phoenix/components/core/content";
+import { Button, Dialog, Drawer, Flex, Text, View } from "@butterpaper/components";
+import { Heading } from "@butterpaper/components/core/content";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
-} from "@phoenix/components/core/dialog";
-import { useDefaultDrawerSize } from "@phoenix/components/core/overlay/useDefaultDrawerSize";
+} from "@butterpaper/components/core/dialog";
+import { useDefaultDrawerSize } from "@butterpaper/components/core/overlay/useDefaultDrawerSize";
 
 const meta: Meta = {
   title: "Core/Overlays/Drawer",

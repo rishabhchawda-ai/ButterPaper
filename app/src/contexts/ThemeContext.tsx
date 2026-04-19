@@ -32,7 +32,7 @@ export type ThemeContextType = {
   setThemeMode: (themeMode: ProviderThemeMode) => void;
 };
 
-export const LOCAL_STORAGE_THEME_KEY = "arize-phoenix-theme";
+export const LOCAL_STORAGE_THEME_KEY = "ButterPaper-theme";
 const DEFAULT_THEME: ProviderTheme = "dark";
 const IS_DARK_SYSTEM_THEME_MEDIA_QUERY_STRING = "(prefers-color-scheme: dark)";
 

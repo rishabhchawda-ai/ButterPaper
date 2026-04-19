@@ -17,14 +17,14 @@ import {
   Popover,
   SelectChevronUpDownIcon,
   Text,
-} from "@phoenix/components";
-import { ColorSwatch } from "@phoenix/components/color/ColorSwatch";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { selectCSS } from "@phoenix/components/core/select/styles";
-import { useExperimentColors } from "@phoenix/components/experiment";
-import { SequenceNumberToken } from "@phoenix/components/experiment/SequenceNumberToken";
-import type { ExperimentComparePageQueriesMultiSelectorQuery as ExperimentComparePageQueriesMultiSelectorQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesMultiSelectorQuery.graphql";
-import { ExperimentComparePageQueriesMultiSelectorQuery } from "@phoenix/pages/experiment/ExperimentComparePageQueries";
+} from "@butterpaper/components";
+import { ColorSwatch } from "@butterpaper/components/color/ColorSwatch";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { selectCSS } from "@butterpaper/components/core/select/styles";
+import { useExperimentColors } from "@butterpaper/components/experiment";
+import { SequenceNumberToken } from "@butterpaper/components/experiment/SequenceNumberToken";
+import type { ExperimentComparePageQueriesMultiSelectorQuery as ExperimentComparePageQueriesMultiSelectorQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesMultiSelectorQuery.graphql";
+import { ExperimentComparePageQueriesMultiSelectorQuery } from "@butterpaper/pages/experiment/ExperimentComparePageQueries";
 
 import type {
   ExperimentMultiSelector__data$data,

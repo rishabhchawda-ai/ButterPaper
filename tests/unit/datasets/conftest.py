@@ -3,9 +3,9 @@ from typing import Any
 
 import pytest
 
-from phoenix.db import models
-from phoenix.db.models import ExperimentRunOutput
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.db.models import ExperimentRunOutput
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.fixture

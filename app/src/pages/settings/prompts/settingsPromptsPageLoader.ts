@@ -1,7 +1,7 @@
 import { graphql, loadQuery } from "react-relay";
 
-import type { settingsPromptsPageLoaderQuery } from "@phoenix/pages/settings/prompts/__generated__/settingsPromptsPageLoaderQuery.graphql";
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import type { settingsPromptsPageLoaderQuery } from "@butterpaper/pages/settings/prompts/__generated__/settingsPromptsPageLoaderQuery.graphql";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 export const settingsPromptsPageLoaderGql = graphql`
   query settingsPromptsPageLoaderQuery {

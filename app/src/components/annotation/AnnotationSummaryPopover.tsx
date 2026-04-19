@@ -15,15 +15,15 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { AnnotationColorSwatch } from "@phoenix/components/annotation/AnnotationColorSwatch";
-import { MeanScore } from "@phoenix/components/annotation/MeanScore";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { AnnotationTooltipFilterActions } from "@phoenix/pages/project/AnnotationTooltipFilterActions";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components";
+import { AnnotationColorSwatch } from "@butterpaper/components/annotation/AnnotationColorSwatch";
+import { MeanScore } from "@butterpaper/components/annotation/MeanScore";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { AnnotationTooltipFilterActions } from "@butterpaper/pages/project/AnnotationTooltipFilterActions";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 import type { Annotation } from "./types";
 

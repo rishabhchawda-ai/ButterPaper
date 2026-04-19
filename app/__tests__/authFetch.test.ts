@@ -1,5 +1,5 @@
-import { authFetch } from "@phoenix/authFetch";
-vi.mock("@phoenix/config");
+import { authFetch } from "@butterpaper/authFetch";
+vi.mock("@butterpaper/config");
 
 describe("authFetch", () => {
   const _fetch = global.fetch;

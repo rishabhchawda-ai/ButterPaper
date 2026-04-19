@@ -5,7 +5,7 @@ import base64
 import pytest
 from starlette.datastructures import Secret
 
-from phoenix.server.encryption import EncryptionService, is_encrypted
+from butterpaper.server.encryption import EncryptionService, is_encrypted
 
 
 class TestEncryptionService:

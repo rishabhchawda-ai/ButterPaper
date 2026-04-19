@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import type { StoryObj, Meta, StoryFn } from "@storybook/react";
 
-import type { GridListProps } from "@phoenix/components";
+import type { GridListProps } from "@butterpaper/components";
 import {
   GridList,
   GridListItem,
@@ -12,9 +12,9 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
-import { AnnotationNameAndValue } from "@phoenix/components/annotation/AnnotationNameAndValue";
-import type { Annotation } from "@phoenix/components/annotation/types";
+} from "@butterpaper/components";
+import { AnnotationNameAndValue } from "@butterpaper/components/annotation/AnnotationNameAndValue";
+import type { Annotation } from "@butterpaper/components/annotation/types";
 
 const meta: Meta = {
   title: "Core/Navigation/Grid List",

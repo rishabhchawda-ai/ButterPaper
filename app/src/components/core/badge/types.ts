@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import type {
   ComponentSize,
   StylableProps,
-} from "@phoenix/components/core/types";
+} from "@butterpaper/components/core/types";
 
 export type BadgeVariant =
   | "default"

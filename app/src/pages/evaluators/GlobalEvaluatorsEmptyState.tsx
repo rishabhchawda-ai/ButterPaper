@@ -9,7 +9,7 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const evaluatorTypeCardCSS = css`
   display: flex;
@@ -472,7 +472,7 @@ export const GlobalEvaluatorsEmptyState = ({
             View Datasets
           </Button>
           <ExternalLinkButton
-            href="https://arize.com/docs/phoenix/evaluation/server-evals/overview"
+            href="https://ButterPaper.com/docs/ButterPaper/evaluation/server-evals/overview"
             target="_blank"
             leadingVisual={<Icon svg={<Icons.BookOutline />} />}
           >

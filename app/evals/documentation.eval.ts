@@ -12,7 +12,7 @@ import { createOrGetDataset } from "@arizeai/phoenix-client/datasets";
 import { runExperiment } from "@arizeai/phoenix-client/experiments";
 import { generateText, stepCountIs, type ToolSet } from "ai";
 
-import { AGENT_SYSTEM_PROMPT } from "@phoenix/agent/chat/systemPrompt";
+import { AGENT_SYSTEM_PROMPT } from "@butterpaper/agent/chat/systemPrompt";
 
 import { linkQualityEvaluator } from "./evaluators/linkQualityEvaluator";
 

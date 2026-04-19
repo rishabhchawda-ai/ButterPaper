@@ -23,10 +23,10 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { Toolbar } from "@phoenix/components/core/toolbar";
-import { FloatingToolbarContainer } from "@phoenix/components/core/toolbar/FloatingToolbarContainer";
-import { FloatCell, IntCell, TextCell } from "@phoenix/components/table";
+} from "@butterpaper/components";
+import { Toolbar } from "@butterpaper/components/core/toolbar";
+import { FloatingToolbarContainer } from "@butterpaper/components/core/toolbar/FloatingToolbarContainer";
+import { FloatCell, IntCell, TextCell } from "@butterpaper/components/table";
 
 import { IndeterminateCheckboxCell } from "../src/components/table/IndeterminateCheckboxCell";
 import { selectableTableCSS } from "../src/components/table/styles";

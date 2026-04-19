@@ -7,13 +7,13 @@ from typing import Any
 import httpx
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.routers.v1.sessions import _parse_session_global_id
-from phoenix.server.api.types.node import from_global_id_with_expected_type
-from phoenix.server.api.types.Project import Project as ProjectNodeType
-from phoenix.server.api.types.ProjectSession import ProjectSession as ProjectSessionNodeType
-from phoenix.server.api.types.Trace import Trace as TraceNodeType
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.routers.v1.sessions import _parse_session_global_id
+from butterpaper.server.api.types.node import from_global_id_with_expected_type
+from butterpaper.server.api.types.Project import Project as ProjectNodeType
+from butterpaper.server.api.types.ProjectSession import ProjectSession as ProjectSessionNodeType
+from butterpaper.server.api.types.Trace import Trace as TraceNodeType
+from butterpaper.server.types import DbSessionFactory
 
 
 class TestParseSessionGlobalId:

@@ -1,4 +1,4 @@
-import { useTheme } from "@phoenix/contexts";
+import { useTheme } from "@butterpaper/contexts";
 
 /**
  * A function that returns the appropriate color for a span kind

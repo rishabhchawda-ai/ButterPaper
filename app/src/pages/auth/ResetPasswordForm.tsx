@@ -14,8 +14,8 @@ import {
   Text,
   TextField,
   VisuallyHidden,
-} from "@phoenix/components";
-import { createRedirectUrlWithReturn } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { createRedirectUrlWithReturn } from "@butterpaper/utils/routingUtils";
 
 import type { ResetPasswordFormMutation } from "./__generated__/ResetPasswordFormMutation.graphql";
 import type { ResetPasswordFormQuery$key } from "./__generated__/ResetPasswordFormQuery.graphql";

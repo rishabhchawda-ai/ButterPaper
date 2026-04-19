@@ -1,11 +1,11 @@
 import { useCallback } from "react";
 import { ConnectionHandler, graphql, useMutation } from "react-relay";
 
-import type { useDatasetSplitMutationsCreateSplitMutation } from "@phoenix/components/datasetSplit/__generated__/useDatasetSplitMutationsCreateSplitMutation.graphql";
-import type { useDatasetSplitMutationsCreateSplitWithExamplesMutation } from "@phoenix/components/datasetSplit/__generated__/useDatasetSplitMutationsCreateSplitWithExamplesMutation.graphql";
-import type { DatasetSplitParams } from "@phoenix/components/datasetSplit/NewDatasetSplitForm";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+import type { useDatasetSplitMutationsCreateSplitMutation } from "@butterpaper/components/datasetSplit/__generated__/useDatasetSplitMutationsCreateSplitMutation.graphql";
+import type { useDatasetSplitMutationsCreateSplitWithExamplesMutation } from "@butterpaper/components/datasetSplit/__generated__/useDatasetSplitMutationsCreateSplitWithExamplesMutation.graphql";
+import type { DatasetSplitParams } from "@butterpaper/components/datasetSplit/NewDatasetSplitForm";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 export const useDatasetSplitMutations = ({
   onCompleted,

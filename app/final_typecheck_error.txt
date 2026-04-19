@@ -1,0 +1,21 @@
+npm warn Unknown project config "manage-package-manager-versions". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+src/agent/tools/bash/bashToolRuntime.ts(20,45): error TS2307: Cannot find module './ButterPaperGqlCommand' or its corresponding type declarations.
+src/components/project/integrationSnippets/index.ts(36,8): error TS2307: Cannot find module './ButterPaperOtel' or its corresponding type declarations.
+src/pages/playground/playgroundUtils.ts(21,48): error TS2307: Cannot find module '@butterpaper/schemas/ButterPaperToolTypeSchemas' or its corresponding type declarations.
+src/pages/project/AgentAnalytics.tsx(164,29): error TS2367: This comparison appears to be unintentional because the types 'SpanStatusCode' and '"STATUS_CODE_ERROR"' have no overlap.
+src/pages/trace/DocumentItem.tsx(15,40): error TS2307: Cannot find module '@arizeai/openinference/tracing/types' or its corresponding type declarations.
+src/pages/trace/SpanDetails.tsx(79,8): error TS2307: Cannot find module '@arizeai/openinference/tracing/types' or its corresponding type declarations.
+src/pages/trace/SpanDetails.tsx(80,37): error TS2307: Cannot find module '@arizeai/openinference/tracing/types' or its corresponding type declarations.
+src/pages/trace/SpanDetails.tsx(605,14): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(644,13): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(882,14): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1028,14): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1036,14): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1130,14): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1305,12): error TS7006: Parameter 'obj' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1313,28): error TS7006: Parameter '_' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1313,31): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1400,33): error TS7006: Parameter 'toolCall' implicitly has an 'any' type.
+src/pages/trace/SpanDetails.tsx(1400,43): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/store/playground/types.ts(7,48): error TS2307: Cannot find module '@butterpaper/schemas/ButterPaperToolTypeSchemas' or its corresponding type declarations.
+tests/auth-refresh.spec.ts(94,12): error TS2551: Property '__PHOENIX_AUTH_REFRESH_TIMEOUT_MS__' does not exist on type 'Window & typeof globalThis'. Did you mean '__ButterPaper_AUTH_REFRESH_TIMEOUT_MS__'?

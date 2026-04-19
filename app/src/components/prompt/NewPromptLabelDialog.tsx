@@ -8,10 +8,10 @@ import {
   DialogContent,
   DialogHeader,
   DialogTitle,
-} from "@phoenix/components";
-import type { LabelParams } from "@phoenix/components/label";
-import { NewLabelForm } from "@phoenix/components/label";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components";
+import type { LabelParams } from "@butterpaper/components/label";
+import { NewLabelForm } from "@butterpaper/components/label";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { NewPromptLabelDialogMutation } from "./__generated__/NewPromptLabelDialogMutation.graphql";
 

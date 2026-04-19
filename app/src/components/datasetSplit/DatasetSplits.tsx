@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 
-import { Token } from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+import { Token } from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 
 const ulCSS = css`
   display: flex;

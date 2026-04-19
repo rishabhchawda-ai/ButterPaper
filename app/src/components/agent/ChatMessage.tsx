@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import { isTextUIPart } from "ai";
 
-import type { AgentUIMessage } from "@phoenix/agent/chat/types";
-import { Message, MessageContent } from "@phoenix/components/ai/message";
-import { MarkdownBlock } from "@phoenix/components/markdown";
+import type { AgentUIMessage } from "@butterpaper/agent/chat/types";
+import { Message, MessageContent } from "@butterpaper/components/ai/message";
+import { MarkdownBlock } from "@butterpaper/components/markdown";
 
 import { AssistantMessageActions } from "./AssistantMessageActions";
 import { groupMessageParts } from "./groupMessageParts";

@@ -9,9 +9,9 @@ import {
   SelectItem,
   SelectValue,
   Text,
-} from "@phoenix/components";
-import { DEFAULT_OPENAI_API_TYPE } from "@phoenix/constants/generativeConstants";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/components";
+import { DEFAULT_OPENAI_API_TYPE } from "@butterpaper/constants/generativeConstants";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 const API_TYPE_OPTIONS: { id: OpenAIApiType; label: string }[] = [
   { id: "CHAT_COMPLETIONS", label: "Chat Completions" },

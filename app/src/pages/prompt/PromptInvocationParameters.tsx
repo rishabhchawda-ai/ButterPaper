@@ -2,8 +2,8 @@ import isObject from "lodash/isObject";
 import { useMemo } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import { Flex, List, ListItem, Text, View } from "@phoenix/components";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+import { Flex, List, ListItem, Text, View } from "@butterpaper/components";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 import type { PromptInvocationParameters__main$key } from "./__generated__/PromptInvocationParameters__main.graphql";
 

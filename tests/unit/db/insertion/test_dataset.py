@@ -3,15 +3,15 @@ from datetime import datetime, timezone
 import pytest
 from sqlalchemy import insert, select
 
-from phoenix.db import models
-from phoenix.db.insertion.dataset import (
+from butterpaper.db import models
+from butterpaper.db.insertion.dataset import (
     ExampleContent,
     add_dataset_examples,
     bulk_assign_examples_to_splits,
     bulk_create_dataset_splits,
     resolve_span_ids_to_rowids,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 async def test_create_dataset(

@@ -31,12 +31,12 @@ import {
   SearchField,
   type Selection,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import { NewPromptLabelDialog } from "@phoenix/components/prompt/NewPromptLabelDialog";
-import type { PromptLabelConfigButton_allLabels$key } from "@phoenix/pages/prompt/__generated__/PromptLabelConfigButton_allLabels.graphql";
-import type { PromptLabelConfigButton_promptLabels$key } from "@phoenix/pages/prompt/__generated__/PromptLabelConfigButton_promptLabels.graphql";
-import type { PromptLabelConfigButtonUnsetLabelsMutation } from "@phoenix/pages/prompt/__generated__/PromptLabelConfigButtonUnsetLabelsMutation.graphql";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import { NewPromptLabelDialog } from "@butterpaper/components/prompt/NewPromptLabelDialog";
+import type { PromptLabelConfigButton_allLabels$key } from "@butterpaper/pages/prompt/__generated__/PromptLabelConfigButton_allLabels.graphql";
+import type { PromptLabelConfigButton_promptLabels$key } from "@butterpaper/pages/prompt/__generated__/PromptLabelConfigButton_promptLabels.graphql";
+import type { PromptLabelConfigButtonUnsetLabelsMutation } from "@butterpaper/pages/prompt/__generated__/PromptLabelConfigButtonUnsetLabelsMutation.graphql";
 
 import type { PromptLabelConfigButtonQuery } from "./__generated__/PromptLabelConfigButtonQuery.graphql";
 import type { PromptLabelConfigButtonSetLabelsMutation } from "./__generated__/PromptLabelConfigButtonSetLabelsMutation.graphql";

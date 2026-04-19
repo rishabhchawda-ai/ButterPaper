@@ -6,15 +6,15 @@ import pytest
 from asgi_lifespan import LifespanManager
 from sqlalchemy import select
 
-from phoenix.db import models
-from phoenix.db.insertion.types import Precursors
-from phoenix.server.app import create_app
-from phoenix.server.types import DbSessionFactory
-from phoenix.trace.fixtures import (
+from butterpaper.db import models
+from butterpaper.db.insertion.types import Precursors
+from butterpaper.server.app import create_app
+from butterpaper.server.types import DbSessionFactory
+from butterpaper.trace.fixtures import (
     evaluations_to_precursors,
 )
-from phoenix.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
-from phoenix.trace.span_evaluations import (
+from butterpaper.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
+from butterpaper.trace.span_evaluations import (
     DocumentEvaluations,
     SpanEvaluations,
     TraceEvaluations,
@@ -237,7 +237,7 @@ def test_evaluations_to_precursors_trace() -> None:
 def test_evaluations_to_precursors_raises_for_unknown_type() -> None:
     from unittest.mock import MagicMock
 
-    from phoenix.trace.span_evaluations import Evaluations
+    from butterpaper.trace.span_evaluations import Evaluations
 
     fake = MagicMock(spec=Evaluations)
     fake.eval_name = "x"
@@ -284,7 +284,7 @@ def _bad_df() -> pd.DataFrame:
 
 
 def test_annotation_precursors_span(monkeypatch: pytest.MonkeyPatch) -> None:
-    from phoenix.trace.fixtures import (
+    from butterpaper.trace.fixtures import (
         EvaluationFixture,
         TracesFixture,
         get_annotation_precursors_from_fixture,
@@ -322,7 +322,7 @@ def test_annotation_precursors_span(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_annotation_precursors_trace(monkeypatch: pytest.MonkeyPatch) -> None:
-    from phoenix.trace.fixtures import (
+    from butterpaper.trace.fixtures import (
         EvaluationFixture,
         TracesFixture,
         get_annotation_precursors_from_fixture,
@@ -358,7 +358,7 @@ def test_annotation_precursors_trace(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_annotation_precursors_document(monkeypatch: pytest.MonkeyPatch) -> None:
-    from phoenix.trace.fixtures import (
+    from butterpaper.trace.fixtures import (
         DocumentEvaluationFixture,
         TracesFixture,
         get_annotation_precursors_from_fixture,
@@ -400,7 +400,7 @@ def test_annotation_precursors_document(monkeypatch: pytest.MonkeyPatch) -> None
 def test_annotation_precursors_raises_for_unrecognized_index(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    from phoenix.trace.fixtures import (
+    from butterpaper.trace.fixtures import (
         EvaluationFixture,
         TracesFixture,
         get_annotation_precursors_from_fixture,

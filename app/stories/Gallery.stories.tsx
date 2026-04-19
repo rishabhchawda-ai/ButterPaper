@@ -33,7 +33,7 @@ import {
   ToggleButton,
   ToggleButtonGroup,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Reference/Gallery",

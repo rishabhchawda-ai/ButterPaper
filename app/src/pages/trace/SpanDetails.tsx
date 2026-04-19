@@ -20,7 +20,7 @@ import {
 } from "react-resizable-panels";
 import { useNavigate } from "react-router";
 
-import type { CardProps } from "@phoenix/components";
+import type { CardProps } from "@butterpaper/components";
 import {
   Alert,
   Button,
@@ -51,19 +51,19 @@ import {
   Text,
   ToggleButton,
   View,
-} from "@phoenix/components";
-import { AttributesJSONBlock } from "@phoenix/components/code";
-import { GenerativeProviderIcon } from "@phoenix/components/generative";
+} from "@butterpaper/components";
+import { AttributesJSONBlock } from "@butterpaper/components/code";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative";
 import {
   ConnectedMarkdownBlock,
   ConnectedMarkdownModeSelect,
   MarkdownDisplayProvider,
-} from "@phoenix/components/markdown";
-import { compactResizeHandleCSS } from "@phoenix/components/resize";
-import { SpanKindIcon } from "@phoenix/components/trace";
-import { useNotifySuccess, usePreferencesContext } from "@phoenix/contexts";
-import { useDimensions } from "@phoenix/hooks";
-import { useChatMessageStyles } from "@phoenix/hooks/useChatMessageStyles";
+} from "@butterpaper/components/markdown";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize";
+import { SpanKindIcon } from "@butterpaper/components/trace";
+import { useNotifySuccess, usePreferencesContext } from "@butterpaper/contexts";
+import { useDimensions } from "@butterpaper/hooks";
+import { useChatMessageStyles } from "@butterpaper/hooks/useChatMessageStyles";
 import type {
   AttributeDocument,
   AttributeEmbedding,
@@ -76,14 +76,14 @@ import type {
   AttributeReranker,
   AttributeRetrieval,
   AttributeTool,
-} from "@phoenix/openInference/tracing/types";
-import { isAttributeMessages } from "@phoenix/openInference/tracing/types";
-import { assertUnreachable, isStringArray } from "@phoenix/typeUtils";
-import { isModelProvider } from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/openInference/tracing/types";
+import { isAttributeMessages } from "@butterpaper/openInference/tracing/types";
+import { assertUnreachable, isStringArray } from "@butterpaper/typeUtils";
+import { isModelProvider } from "@butterpaper/utils/generativeUtils";
 import {
   formatContentAsString,
   safelyParseJSON,
-} from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/utils/jsonUtils";
 
 import { RetrievalEvaluationLabel } from "../project/RetrievalEvaluationLabel";
 import { SpanHeader } from "../SpanHeader";
@@ -1762,7 +1762,7 @@ const attributesContextualHelp = (
       semantic conventions section of the OpenInference tracing specification.
     </Text>
     <footer>
-      <ExternalLink href="https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md">
+      <ExternalLink href="https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md">
         Semantic Conventions
       </ExternalLink>
     </footer>

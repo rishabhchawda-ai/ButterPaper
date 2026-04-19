@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
 
-import { TimeRangeProvider } from "@phoenix/components/datetime";
+import { TimeRangeProvider } from "@butterpaper/components/datetime";
 
 export function DashboardsRoot() {
   return (

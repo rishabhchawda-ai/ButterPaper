@@ -2,16 +2,16 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { FocusScope } from "react-aria";
 import { Form } from "react-aria-components";
 
-import { Flex } from "@phoenix/components";
-import { AnnotationSaveButton } from "@phoenix/components/annotation/AnnotationSaveButton";
-import { CategoricalAnnotationInput } from "@phoenix/components/annotation/CategoricalAnnotationInput";
-import { ContinuousAnnotationInput } from "@phoenix/components/annotation/ContinuousAnnotationInput";
-import { FreeformAnnotationInput } from "@phoenix/components/annotation/FreeformAnnotationInput";
+import { Flex } from "@butterpaper/components";
+import { AnnotationSaveButton } from "@butterpaper/components/annotation/AnnotationSaveButton";
+import { CategoricalAnnotationInput } from "@butterpaper/components/annotation/CategoricalAnnotationInput";
+import { ContinuousAnnotationInput } from "@butterpaper/components/annotation/ContinuousAnnotationInput";
+import { FreeformAnnotationInput } from "@butterpaper/components/annotation/FreeformAnnotationInput";
 import type {
   AnnotationConfigCategorical,
   AnnotationConfigContinuous,
   AnnotationConfigFreeform,
-} from "@phoenix/pages/settings/types";
+} from "@butterpaper/pages/settings/types";
 /**
  * Stories showcasing the annotation input components in a form
  * to test keyboard navigation between different input types.

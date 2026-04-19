@@ -8,7 +8,7 @@ import {
   TabPanel,
   Tabs,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Navigation/Tabs",

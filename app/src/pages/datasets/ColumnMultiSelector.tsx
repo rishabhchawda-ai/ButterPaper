@@ -10,7 +10,7 @@ import {
   SelectChevronUpDownIcon,
   SelectValue,
   Text,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export function ColumnMultiSelector(props: {
   description?: string;

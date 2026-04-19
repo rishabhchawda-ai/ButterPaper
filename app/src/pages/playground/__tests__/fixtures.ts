@@ -1,12 +1,12 @@
 import type {
   AnthropicToolDefinition,
   OpenAIToolDefinition,
-} from "@phoenix/schemas";
+} from "@butterpaper/schemas";
 import type {
   AnthropicToolCall,
   OpenAIToolCall,
-} from "@phoenix/schemas/toolCallSchemas";
-import type { CanonicalToolDefinition } from "@phoenix/store/playground";
+} from "@butterpaper/schemas/toolCallSchemas";
+import type { CanonicalToolDefinition } from "@butterpaper/store/playground";
 
 import type { PlaygroundSpan } from "../spanPlaygroundPageLoader";
 

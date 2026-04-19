@@ -28,13 +28,13 @@ jobs:
         with:
           filters: |
             phoenix-client:
-              - 'js/packages/phoenix-client/**'
+              - 'js/packages/butterpaper-client/**'
             phoenix-mcp:
               - 'js/packages/phoenix-mcp/**'
             phoenix-evals:
-              - 'js/packages/phoenix-evals/**'
+              - 'js/packages/butterpaper-evals/**'
             phoenix-otel:
-              - 'js/packages/phoenix-otel/**'
+              - 'js/packages/butterpaper-otel/**'
             phoenix-config:
               - 'js/packages/phoenix-config/**'
             phoenix-cli:
@@ -70,4 +70,4 @@ jobs:
 
       - name: Publish
         working-directory: ./js
-        run: pnpx pkg-pr-new publish ./packages/phoenix-client ./packages/phoenix-mcp ./packages/phoenix-evals ./packages/phoenix-otel ./packages/phoenix-cli
+        run: pnpx pkg-pr-new publish ./packages/butterpaper-client ./packages/phoenix-mcp ./packages/butterpaper-evals ./packages/butterpaper-otel ./packages/phoenix-cli

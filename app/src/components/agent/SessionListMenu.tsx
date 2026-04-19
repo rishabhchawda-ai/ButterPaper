@@ -14,10 +14,10 @@ import {
   Text,
   Tooltip,
   TooltipTrigger,
-} from "@phoenix/components";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import type { AgentSession } from "@phoenix/store/agentStore";
-import { formatRelativeShort } from "@phoenix/utils/timeFormatUtils";
+} from "@butterpaper/components";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import type { AgentSession } from "@butterpaper/store/agentStore";
+import { formatRelativeShort } from "@butterpaper/utils/timeFormatUtils";
 
 import { getSessionDisplayName } from "./sessionSummaryUtils";
 

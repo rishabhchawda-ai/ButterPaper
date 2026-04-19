@@ -3,7 +3,7 @@ import {
   Icons,
   ToggleButton,
   ToggleButtonGroup,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export type ExperimentCompareViewMode = "grid" | "list" | "metrics";
 

@@ -1,15 +1,15 @@
 import { useState } from "react";
 
-import { Alert, Dialog, Modal } from "@phoenix/components";
+import { Alert, Dialog, Modal } from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { NewDatasetSplitForm } from "@phoenix/components/datasetSplit/NewDatasetSplitForm";
-import { useDatasetSplitMutations } from "@phoenix/components/datasetSplit/useDatasetSplitMutations";
+} from "@butterpaper/components/core/dialog";
+import { NewDatasetSplitForm } from "@butterpaper/components/datasetSplit/NewDatasetSplitForm";
+import { useDatasetSplitMutations } from "@butterpaper/components/datasetSplit/useDatasetSplitMutations";
 
 type NewDatasetSplitDialogProps = {
   onCompleted?: () => void;

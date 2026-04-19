@@ -11,13 +11,13 @@ import {
   TextField,
   Token,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   ColorSwatch,
   ColorSwatchPicker,
   ColorSwatchPickerItem,
-} from "@phoenix/components/color";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
+} from "@butterpaper/components/color";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
 
 export type LabelParams = {
   name: string;

@@ -2,7 +2,7 @@ import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { useState } from "react";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 import {
   Message,
   MessageAction,
@@ -16,7 +16,7 @@ import {
   MessageContent,
   MessageResponse,
   MessageToolbar,
-} from "@phoenix/components/ai/message";
+} from "@butterpaper/components/ai/message";
 
 const containerCSS = css`
   width: 700px;

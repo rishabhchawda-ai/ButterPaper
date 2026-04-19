@@ -13,19 +13,19 @@ os.environ["PHOENIX_COLLECTOR_ENDPOINT"] = "http://localhost:6006"
 
 from urllib.request import urlopen
 
-from phoenix.client import AsyncClient, Client
-from phoenix.client.helpers.spans import get_input_output_context, get_retrieved_documents
-from phoenix.evals import async_evaluate_dataframe
-from phoenix.evals.llm import LLM
-from phoenix.evals.metrics import (  # type: ignore[attr-defined]
+from butterpaper.client import AsyncClient, Client
+from butterpaper.client.helpers.spans import get_input_output_context, get_retrieved_documents
+from butterpaper.evals import async_evaluate_dataframe
+from butterpaper.evals.llm import LLM
+from butterpaper.evals.metrics import (  # type: ignore[attr-defined]
     CorrectnessEvaluator,
     DocumentRelevanceEvaluator,
     FaithfulnessEvaluator,
 )
-from phoenix.evals.utils import to_annotation_dataframe
+from butterpaper.evals.utils import to_annotation_dataframe
 
-from phoenix.trace.trace_dataset import TraceDataset
-from phoenix.trace.utils import json_lines_to_df
+from butterpaper.trace.trace_dataset import TraceDataset
+from butterpaper.trace.utils import json_lines_to_df
 
 # ── Cell 2: Download pre-existing trace data ──
 print("=== Cell 2: Downloading trace data ===")

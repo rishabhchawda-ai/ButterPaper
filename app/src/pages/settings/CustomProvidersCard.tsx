@@ -19,19 +19,19 @@ import {
   Tooltip,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components";
-import { ErrorBoundary } from "@phoenix/components/exception";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
+} from "@butterpaper/components";
+import { ErrorBoundary } from "@butterpaper/components/exception";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
 import {
   type GenerativeModelSDK,
   SDK_TO_PROVIDER_MAP,
   STRING_TO_PROVIDER_MAP,
-} from "@phoenix/constants/generativeConstants";
-import { useFunctionality } from "@phoenix/contexts/FunctionalityContext";
-import { getProviderName } from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/constants/generativeConstants";
+import { useFunctionality } from "@butterpaper/contexts/FunctionalityContext";
+import { getProviderName } from "@butterpaper/utils/generativeUtils";
 
 import type {
   CustomProvidersCard_data$data,

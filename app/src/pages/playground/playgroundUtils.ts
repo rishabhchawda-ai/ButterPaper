@@ -1,44 +1,44 @@
 import { z } from "zod";
 
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import { getTemplateFormatUtils } from "@phoenix/components/templateEditor/templateEditorUtils";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import { getTemplateFormatUtils } from "@butterpaper/components/templateEditor/templateEditorUtils";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
 import {
   ChatRoleMap,
   DEFAULT_CHAT_ROLE,
   DEFAULT_MODEL_PROVIDER,
   DEFAULT_OPENAI_API_TYPE,
   ProviderToCredentialsConfigMap,
-} from "@phoenix/constants/generativeConstants";
+} from "@butterpaper/constants/generativeConstants";
 import {
   anthropicToolDefinitionSchema,
   awsToolDefinitionSchema,
   geminiToolDefinitionSchema,
   openAIResponsesToolDefinitionSchema,
   openAIToolDefinitionSchema,
-} from "@phoenix/schemas";
-import type { JSONLiteral } from "@phoenix/schemas/jsonLiteralSchema";
-import type { PhoenixToolEditorType } from "@phoenix/schemas/phoenixToolTypeSchemas";
+} from "@butterpaper/schemas";
+import type { JSONLiteral } from "@butterpaper/schemas/jsonLiteralSchema";
+import type { ButterPaperToolEditorType } from "@butterpaper/schemas/ButterPaperToolTypeSchemas";
 import type {
   AnthropicToolCall,
   LlmProviderToolCall,
   OpenAIToolCall,
-} from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/toolCallSchemas";
 import {
   createAnthropicToolCall,
   createOpenAIToolCall,
   findToolCallArguments,
   findToolCallId,
   findToolCallName,
-} from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/toolCallSchemas";
 import {
   anthropicToolChoiceSchema,
   awsToolChoiceSchema,
   googleToolChoiceSchema,
   openAIToolChoiceSchema,
   rawToolChoiceFromInvocationParametersSchema,
-} from "@phoenix/schemas/toolChoiceSchemas";
-import type { CredentialsState } from "@phoenix/store/credentialsStore";
+} from "@butterpaper/schemas/toolChoiceSchemas";
+import type { CredentialsState } from "@butterpaper/store/credentialsStore";
 import type {
   CanonicalResponseFormat,
   CanonicalToolChoice,
@@ -51,18 +51,18 @@ import type {
   PlaygroundNormalizedInstance,
   PlaygroundStore,
   Tool,
-} from "@phoenix/store/playground";
+} from "@butterpaper/store/playground";
 import {
   createNormalizedPlaygroundInstance,
   generateMessageId,
   generateToolId,
-} from "@phoenix/store/playground";
-import type { Mutable } from "@phoenix/typeUtils";
-import { assertUnreachable, isStringKeyedObject } from "@phoenix/typeUtils";
+} from "@butterpaper/store/playground";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { assertUnreachable, isStringKeyedObject } from "@butterpaper/typeUtils";
 import {
   formatContentAsString,
   safelyParseJSON,
-} from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/utils/jsonUtils";
 
 import type { InvocationParameter } from "../../components/playground/model/InvocationParametersFormFields";
 import type {
@@ -224,7 +224,7 @@ export function processAttributeToolCalls({
 
 /**
  * Takes a list of messages from span attributes and transforms them into a list of {@link ChatMessage|ChatMessages} and the model provider of the message
- * @param messages messages from attributes either input or output @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}}
+ * @param messages messages from attributes either input or output @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}}
  * returns a list of {@link ChatMessage|ChatMessages}
  */
 function processAttributeMessagesToChatMessage({
@@ -355,11 +355,11 @@ export function getOutputFromAttributes({
 }
 
 /**
- * Converts an OpenInference model provider to a Phoenix model provider.
+ * Converts an OpenInference model provider to a ButterPaper model provider.
  * @param provider the OpenInference model provider
- * @returns the Phoenix model provider or null if the provider is not supported / defined
+ * @returns the ButterPaper model provider or null if the provider is not supported / defined
  */
-export function openInferenceModelProviderToPhoenixModelProvider(
+export function openInferenceModelProviderToButterPaperModelProvider(
   provider: string | undefined | null
 ): ModelProvider | null {
   if (provider == null) {
@@ -415,7 +415,7 @@ export function getBaseModelConfigFromAttributes(parsedAttributes: unknown): {
   const { success, data } = modelConfigSchema.safeParse(parsedAttributes);
   if (success) {
     const provider =
-      openInferenceModelProviderToPhoenixModelProvider(data.llm.provider) ||
+      openInferenceModelProviderToButterPaperModelProvider(data.llm.provider) ||
       getModelProviderFromModelName(data.llm.model_name);
     const { baseUrl } = getUrlInfoFromAttributes(parsedAttributes);
     const azureConfig =
@@ -450,7 +450,7 @@ export function getBaseModelConfigFromAttributes(parsedAttributes: unknown): {
  * from span attributes until vendor-specific OpenInference conventions exist.
  *
  * Important: This currently only works for two types of spans:
- * - Phoenix playground spans (URL present → parsed for deployment/endpoint)
+ * - ButterPaper playground spans (URL present → parsed for deployment/endpoint)
  * - LangChain spans (metadata.ls_model_name)
  *
  * Note: For Azure, `llm.model_name` is NOT the deployment name.
@@ -465,7 +465,7 @@ export function getBaseModelConfigFromAttributes(parsedAttributes: unknown): {
  *    the deploymentName.
  *
  * Notes:
- * - URL is typically only included for spans emitted by the Phoenix playground;
+ * - URL is typically only included for spans emitted by the ButterPaper playground;
  *   external OpenTelemetry spans may not include it, so we rely on metadata
  *   when necessary.
  * - This is a temporary stopgap until vendor-specific OpenInference conventions
@@ -1082,7 +1082,7 @@ export function transformSpanAttributesToPlaygroundInstance(
   });
 
   // TODO(parker): add support for prompt template variables
-  // https://github.com/Arize-ai/phoenix/issues/4886
+  // https://github.com/ButterPaper/ButterPaper/issues/4886
   return {
     playgroundInstance: {
       ...basePlaygroundInstance,
@@ -1318,7 +1318,7 @@ export const createTool = ({
   definition,
 }: {
   toolNumber: number;
-  type?: PhoenixToolEditorType;
+  type?: ButterPaperToolEditorType;
   definition?: CanonicalToolDefinition;
 }): Tool => {
   const defaultDefinition: CanonicalToolDefinition =

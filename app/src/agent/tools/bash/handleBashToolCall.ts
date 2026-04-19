@@ -1,7 +1,7 @@
 import type { Chat } from "@ai-sdk/react";
 import type { UIMessage } from "ai";
 
-import type { AgentCapabilities } from "@phoenix/agent/extensions/capabilities";
+import type { AgentCapabilities } from "@butterpaper/agent/extensions/capabilities";
 
 import type { BashToolInput } from "./bashToolSchema";
 import { getOrCreateBashToolRuntime } from "./bashToolSessionRegistry";

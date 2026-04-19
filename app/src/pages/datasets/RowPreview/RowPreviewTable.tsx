@@ -7,7 +7,7 @@ import {
 } from "@tanstack/react-table";
 import { useMemo } from "react";
 
-import { borderedTableCSS, tableCSS } from "@phoenix/components/table/styles";
+import { borderedTableCSS, tableCSS } from "@butterpaper/components/table/styles";
 
 const containerCSS = css`
   min-height: 0;

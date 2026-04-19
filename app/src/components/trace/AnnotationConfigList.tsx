@@ -18,14 +18,14 @@ import {
   Text,
   Token,
   useFilter,
-} from "@phoenix/components";
-import { AnnotationColorSwatch } from "@phoenix/components/annotation";
-import { SearchIcon } from "@phoenix/components/core/field";
-import type { AnnotationConfigListAssociateAnnotationConfigWithProjectMutation } from "@phoenix/components/trace/__generated__/AnnotationConfigListAssociateAnnotationConfigWithProjectMutation.graphql";
-import type { AnnotationConfigListProjectAnnotationConfigFragment$key } from "@phoenix/components/trace/__generated__/AnnotationConfigListProjectAnnotationConfigFragment.graphql";
-import type { AnnotationConfigListQuery } from "@phoenix/components/trace/__generated__/AnnotationConfigListQuery.graphql";
-import type { AnnotationConfigListRemoveAnnotationConfigFromProjectMutation } from "@phoenix/components/trace/__generated__/AnnotationConfigListRemoveAnnotationConfigFromProjectMutation.graphql";
-import { useViewer } from "@phoenix/contexts/ViewerContext";
+} from "@butterpaper/components";
+import { AnnotationColorSwatch } from "@butterpaper/components/annotation";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import type { AnnotationConfigListAssociateAnnotationConfigWithProjectMutation } from "@butterpaper/components/trace/__generated__/AnnotationConfigListAssociateAnnotationConfigWithProjectMutation.graphql";
+import type { AnnotationConfigListProjectAnnotationConfigFragment$key } from "@butterpaper/components/trace/__generated__/AnnotationConfigListProjectAnnotationConfigFragment.graphql";
+import type { AnnotationConfigListQuery } from "@butterpaper/components/trace/__generated__/AnnotationConfigListQuery.graphql";
+import type { AnnotationConfigListRemoveAnnotationConfigFromProjectMutation } from "@butterpaper/components/trace/__generated__/AnnotationConfigListRemoveAnnotationConfigFromProjectMutation.graphql";
+import { useViewer } from "@butterpaper/contexts/ViewerContext";
 
 export function AnnotationConfigList(props: {
   projectId: string;

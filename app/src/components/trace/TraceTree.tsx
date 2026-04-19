@@ -10,13 +10,13 @@ import {
   Icons,
   Tooltip,
   TooltipTrigger,
-} from "@phoenix/components";
-import type { TimelineBarProps } from "@phoenix/components/timeline/TimelineBar";
-import { TimelineBar } from "@phoenix/components/timeline/TimelineBar";
-import { SpanTokenCount } from "@phoenix/components/trace/SpanTokenCount";
-import { useSpanKindColor } from "@phoenix/components/trace/useSpanKindColor";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
-import { classNames } from "@phoenix/utils/classNames";
+} from "@butterpaper/components";
+import type { TimelineBarProps } from "@butterpaper/components/timeline/TimelineBar";
+import { TimelineBar } from "@butterpaper/components/timeline/TimelineBar";
+import { SpanTokenCount } from "@butterpaper/components/trace/SpanTokenCount";
+import { useSpanKindColor } from "@butterpaper/components/trace/useSpanKindColor";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
+import { classNames } from "@butterpaper/utils/classNames";
 
 import { LatencyText } from "./LatencyText";
 import { SpanKindIcon } from "./SpanKindIcon";

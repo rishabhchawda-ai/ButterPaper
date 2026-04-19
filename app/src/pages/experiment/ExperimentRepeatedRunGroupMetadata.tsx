@@ -1,9 +1,9 @@
 import { graphql, useFragment } from "react-relay";
 
-import { Flex } from "@phoenix/components";
-import { ExperimentRepeatedRunGroupTokenCosts } from "@phoenix/components/experiment/ExperimentRepeatedRunGroupTokenCosts";
-import { ExperimentRepeatedRunGroupTokenCount } from "@phoenix/components/experiment/ExperimentRepeatedRunGroupTokenCount";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+import { Flex } from "@butterpaper/components";
+import { ExperimentRepeatedRunGroupTokenCosts } from "@butterpaper/components/experiment/ExperimentRepeatedRunGroupTokenCosts";
+import { ExperimentRepeatedRunGroupTokenCount } from "@butterpaper/components/experiment/ExperimentRepeatedRunGroupTokenCount";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 
 import type { ExperimentRepeatedRunGroupMetadataFragment$key } from "./__generated__/ExperimentRepeatedRunGroupMetadataFragment.graphql";
 

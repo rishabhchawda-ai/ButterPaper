@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 import { Group, Panel, Separator } from "react-resizable-panels";
 
-import type { CardProps } from "@phoenix/components";
+import type { CardProps } from "@butterpaper/components";
 import {
   Card,
   CopyToClipboardButton,
@@ -16,17 +16,17 @@ import {
   TitleWithID,
   View,
   ViewSummaryAside,
-} from "@phoenix/components";
-import { AnnotationLabel } from "@phoenix/components/annotation";
-import { JSONBlock } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import { AnnotationLabel } from "@butterpaper/components/annotation";
+import { JSONBlock } from "@butterpaper/components/code";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { resizeHandleCSS } from "@phoenix/components/resize";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+} from "@butterpaper/components/core/dialog";
+import { resizeHandleCSS } from "@butterpaper/components/resize";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 
 import type { PlaygroundExperimentRunDetailsDialogQuery } from "./__generated__/PlaygroundExperimentRunDetailsDialogQuery.graphql";
 

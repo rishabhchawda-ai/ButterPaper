@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 
-import type { ToolPartType } from "@phoenix/components/agent/ToolPart";
-import { ToolPartGroup } from "@phoenix/components/agent/ToolPartGroup";
+import type { ToolPartType } from "@butterpaper/components/agent/ToolPart";
+import { ToolPartGroup } from "@butterpaper/components/agent/ToolPartGroup";
 
 const containerCSS = css`
   max-width: 780px;
@@ -97,7 +97,7 @@ const allCompletedParts: ToolPartType[] = [
 const mixedStatusParts: ToolPartType[] = [
   bashCompleted("git status", "On branch main\nnothing to commit"),
   readCompleted("/workspace/package.json"),
-  bashFailed("npm run build", "Module not found: @phoenix/missing"),
+  bashFailed("npm run build", "Module not found: @butterpaper/missing"),
   editCompleted("/workspace/src/config.ts"),
   bashCompleted("npm test", "Tests passed"),
 ];

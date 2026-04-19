@@ -9,19 +9,19 @@ import {
   TabList,
   TabPanel,
   Tabs,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
-} from "@phoenix/components/core/dialog";
-import type { LDAPUserFormParams } from "@phoenix/components/settings/LDAPUserForm";
-import { LDAPUserForm } from "@phoenix/components/settings/LDAPUserForm";
-import type { OAuthUserFormParams } from "@phoenix/components/settings/OAuthUserForm";
-import { OAuthUserForm } from "@phoenix/components/settings/OAuthUserForm";
-import type { UserFormParams } from "@phoenix/components/settings/UserForm";
-import { UserForm } from "@phoenix/components/settings/UserForm";
+} from "@butterpaper/components/core/dialog";
+import type { LDAPUserFormParams } from "@butterpaper/components/settings/LDAPUserForm";
+import { LDAPUserForm } from "@butterpaper/components/settings/LDAPUserForm";
+import type { OAuthUserFormParams } from "@butterpaper/components/settings/OAuthUserForm";
+import { OAuthUserForm } from "@butterpaper/components/settings/OAuthUserForm";
+import type { UserFormParams } from "@butterpaper/components/settings/UserForm";
+import { UserForm } from "@butterpaper/components/settings/UserForm";
 
 import type { NewUserDialogMutation } from "./__generated__/NewUserDialogMutation.graphql";
 

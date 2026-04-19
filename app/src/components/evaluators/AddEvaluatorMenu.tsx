@@ -7,26 +7,26 @@ import { MenuSection, SubmenuTrigger } from "react-aria-components";
 import { graphql, useFragment } from "react-relay";
 import z from "zod";
 
-import type { ButtonProps } from "@phoenix/components/core/button";
-import { Button } from "@phoenix/components/core/button";
-import { Text } from "@phoenix/components/core/content";
-import { Icon, Icons } from "@phoenix/components/core/icon";
-import { Flex } from "@phoenix/components/core/layout";
+import type { ButtonProps } from "@butterpaper/components/core/button";
+import { Button } from "@butterpaper/components/core/button";
+import { Text } from "@butterpaper/components/core/content";
+import { Icon, Icons } from "@butterpaper/components/core/icon";
+import { Flex } from "@butterpaper/components/core/layout";
 import {
   Menu,
   MenuContainer,
   MenuItem,
   MenuSectionTitle,
   MenuTrigger,
-} from "@phoenix/components/core/menu";
-import { CreateBuiltInDatasetEvaluatorSlideover } from "@phoenix/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
+} from "@butterpaper/components/core/menu";
+import { CreateBuiltInDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
 import {
   type CreateLLMDatasetEvaluatorInitialState,
   CreateLLMDatasetEvaluatorSlideover,
-} from "@phoenix/components/dataset/CreateLLMDatasetEvaluatorSlideover";
-import type { AddEvaluatorMenu_codeEvaluatorTemplates$key } from "@phoenix/components/evaluators/__generated__/AddEvaluatorMenu_codeEvaluatorTemplates.graphql";
-import type { AddEvaluatorMenu_llmEvaluatorTemplates$key } from "@phoenix/components/evaluators/__generated__/AddEvaluatorMenu_llmEvaluatorTemplates.graphql";
-import type { AddEvaluatorMenu_query$key } from "@phoenix/components/evaluators/__generated__/AddEvaluatorMenu_query.graphql";
+} from "@butterpaper/components/dataset/CreateLLMDatasetEvaluatorSlideover";
+import type { AddEvaluatorMenu_codeEvaluatorTemplates$key } from "@butterpaper/components/evaluators/__generated__/AddEvaluatorMenu_codeEvaluatorTemplates.graphql";
+import type { AddEvaluatorMenu_llmEvaluatorTemplates$key } from "@butterpaper/components/evaluators/__generated__/AddEvaluatorMenu_llmEvaluatorTemplates.graphql";
+import type { AddEvaluatorMenu_query$key } from "@butterpaper/components/evaluators/__generated__/AddEvaluatorMenu_query.graphql";
 
 export const AddEvaluatorMenu = ({
   size,

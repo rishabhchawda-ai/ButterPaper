@@ -8,7 +8,7 @@ import {
   ToggleButtonGroup,
   type ToggleButtonGroupProps,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Actions/Toggle Button Group",

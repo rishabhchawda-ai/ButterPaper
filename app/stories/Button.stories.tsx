@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { Meta } from "@storybook/react";
 
-import { Button } from "@phoenix/components";
-import { Keyboard, VisuallyHidden } from "@phoenix/components/core/content";
+import { Button } from "@butterpaper/components";
+import { Keyboard, VisuallyHidden } from "@butterpaper/components/core/content";
 const meta: Meta = {
   title: "Core/Actions/Button",
   component: Button,

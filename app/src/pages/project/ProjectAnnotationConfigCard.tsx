@@ -27,11 +27,11 @@ import {
   Link,
   Text,
   View,
-} from "@phoenix/components";
-import { AnnotationLabel } from "@phoenix/components/annotation";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { useNotifySuccess } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { AnnotationLabel } from "@butterpaper/components/annotation";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import type { ProjectAnnotationConfigCardContent_project_annotations$key } from "./__generated__/ProjectAnnotationConfigCardContent_project_annotations.graphql";
 import type { ProjectAnnotationConfigCardContentAddAnnotationConfigToProjectMutation } from "./__generated__/ProjectAnnotationConfigCardContentAddAnnotationConfigToProjectMutation.graphql";

@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
-import { useAgentContext } from "@phoenix/contexts/AgentContext";
-import type { AgentPanelLocation } from "@phoenix/store/agentStore";
+import { useAgentContext } from "@butterpaper/contexts/AgentContext";
+import type { AgentPanelLocation } from "@butterpaper/store/agentStore";
 
 /**
  * Claims the given panel location in the agent store for the lifetime of the

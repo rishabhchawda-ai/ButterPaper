@@ -6,9 +6,9 @@ import httpx
 import pytest
 import sqlalchemy as sa
 
-from phoenix.db import models
-from phoenix.server.api.openapi.schema import get_openapi_schema
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.openapi.schema import get_openapi_schema
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 SECRETS_QUERY = """

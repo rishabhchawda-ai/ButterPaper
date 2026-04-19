@@ -32,24 +32,24 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   AnnotationColorSwatch,
   type AnnotationConfig,
   AnnotationScoreText,
   getPositiveOptimizationFromConfig,
-} from "@phoenix/components/annotation";
-import { AnnotationDetailsContent } from "@phoenix/components/annotation/AnnotationDetailsContent";
-import { JSONBlock } from "@phoenix/components/code";
-import { LineClamp } from "@phoenix/components/core/utility/LineClamp";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { useExperimentColors } from "@phoenix/components/experiment";
-import { ExperimentOutputContent } from "@phoenix/components/experiment/ExperimentOutputContent";
-import { ExperimentRunMetadataEmpty } from "@phoenix/components/experiment/ExperimentRunMetadataEmpty";
+} from "@butterpaper/components/annotation";
+import { AnnotationDetailsContent } from "@butterpaper/components/annotation/AnnotationDetailsContent";
+import { JSONBlock } from "@butterpaper/components/code";
+import { LineClamp } from "@butterpaper/components/core/utility/LineClamp";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { useExperimentColors } from "@butterpaper/components/experiment";
+import { ExperimentOutputContent } from "@butterpaper/components/experiment/ExperimentOutputContent";
+import { ExperimentRunMetadataEmpty } from "@butterpaper/components/experiment/ExperimentRunMetadataEmpty";
 import {
   compactResizeHandleCSS,
   resizeHandleCSS,
-} from "@phoenix/components/resize";
+} from "@butterpaper/components/resize";
 import {
   type AnnotationSummaries,
   areAllExperimentRunsSelected,
@@ -60,11 +60,11 @@ import {
   type ExperimentRun,
   getAnnotationValue,
   useExperimentCompareDetailsContext,
-} from "@phoenix/contexts/ExperimentCompareContext";
-import { useWordColor } from "@phoenix/hooks";
-import { calculateAnnotationScorePercentile } from "@phoenix/pages/experiment/utils";
-import { datasetEvaluatorsToAnnotationConfigs } from "@phoenix/utils/datasetEvaluatorUtils";
-import { floatFormatter, formatFloat } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/contexts/ExperimentCompareContext";
+import { useWordColor } from "@butterpaper/hooks";
+import { calculateAnnotationScorePercentile } from "@butterpaper/pages/experiment/utils";
+import { datasetEvaluatorsToAnnotationConfigs } from "@butterpaper/utils/datasetEvaluatorUtils";
+import { floatFormatter, formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 import type { ExperimentCompareDetailsQuery } from "./__generated__/ExperimentCompareDetailsQuery.graphql";
 import { ExperimentRunMetadata } from "./ExperimentRunMetadata";

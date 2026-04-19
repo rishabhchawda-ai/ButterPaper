@@ -1,10 +1,10 @@
 import { z } from "zod";
 
-import type { InvocationParameter } from "@phoenix/components/playground/model/InvocationParametersFormFields";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
-import type { InvocationParameterInput } from "@phoenix/pages/playground/invocationParameterUtils";
-import type { chatMessageSchema } from "@phoenix/pages/playground/schemas";
-import type { PhoenixToolEditorType } from "@phoenix/schemas/phoenixToolTypeSchemas";
+import type { InvocationParameter } from "@butterpaper/components/playground/model/InvocationParametersFormFields";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
+import type { InvocationParameterInput } from "@butterpaper/pages/playground/invocationParameterUtils";
+import type { chatMessageSchema } from "@butterpaper/pages/playground/schemas";
+import type { ButterPaperToolEditorType } from "@butterpaper/schemas/ButterPaperToolTypeSchemas";
 /**
  * Provider-agnostic canonical tool choice stored on PlaygroundInstance.
  * Mirrors the DB PromptToolChoice enum plus an optional function name.
@@ -42,7 +42,7 @@ export type CanonicalToolDefinition = {
 
 import type { ModelConfigByProvider } from "../preferencesStore";
 export type GenAIOperationType = "chat" | "text_completion";
-import type { PartialOutputToolCall } from "@phoenix/pages/playground/PlaygroundToolCall";
+import type { PartialOutputToolCall } from "@butterpaper/pages/playground/PlaygroundToolCall";
 
 /**
  * A chat message with a role and content
@@ -140,7 +140,7 @@ export type ModelInvocationParameterInput =
  */
 export type Tool = {
   id: number;
-  editorType: PhoenixToolEditorType;
+  editorType: ButterPaperToolEditorType;
   definition: CanonicalToolDefinition;
 };
 

@@ -6,8 +6,8 @@ import type {
   PreferencesProps,
   PreferencesState,
   PreferencesStore,
-} from "@phoenix/store/preferencesStore";
-import { createPreferencesStore } from "@phoenix/store/preferencesStore";
+} from "@butterpaper/store/preferencesStore";
+import { createPreferencesStore } from "@butterpaper/store/preferencesStore";
 
 export const PreferencesContext = createContext<PreferencesStore | null>(null);
 

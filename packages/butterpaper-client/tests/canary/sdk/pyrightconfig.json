@@ -1,0 +1,4 @@
+{
+  "extends": "../../../src/ButterPaper/client/helpers/sdk/pyrightconfig.json",
+  "reportPrivateUsage": false
+}

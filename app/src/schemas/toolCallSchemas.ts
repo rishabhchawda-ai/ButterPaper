@@ -1,8 +1,8 @@
 import { z } from "zod";
 
-import type { ToolCallPart } from "@phoenix/schemas/promptSchemas";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { safelyParseJSON } from "@phoenix/utils/jsonUtils";
+import type { ToolCallPart } from "@butterpaper/schemas/promptSchemas";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { safelyParseJSON } from "@butterpaper/utils/jsonUtils";
 
 import type { JSONLiteral } from "./jsonLiteralSchema";
 import { jsonLiteralSchema } from "./jsonLiteralSchema";
@@ -23,7 +23,7 @@ export const openAIToolCallSchema = z.object({
   function: z
     .looseObject({
       name: z.string().describe("The name of the function"),
-      // TODO(Parker): The arguments here should not actually be a string, however this is a relic from the current way we stream tool calls where the chunks will come in as strings of partial json objects fix this here: https://github.com/Arize-ai/phoenix/issues/5269
+      // TODO(Parker): The arguments here should not actually be a string, however this is a relic from the current way we stream tool calls where the chunks will come in as strings of partial json objects fix this here: https://github.com/ButterPaper/ButterPaper/issues/5269
       arguments: z
         // TODO(apowell): This is dishonest. OpenAI and our backend expects a string, but we stringify it behind the scenes.
         .record(z.string(), z.unknown())
@@ -148,7 +148,7 @@ export const openAIToolCallToAnthropic = openAIToolCallSchema.transform(
     id: openai.id,
     type: "tool_use",
     name: openai.function.name,
-    // TODO(parker): see comment in openai schema above, fix this here https://github.com/Arize-ai/phoenix/issues/5269
+    // TODO(parker): see comment in openai schema above, fix this here https://github.com/ButterPaper/ButterPaper/issues/5269
     input:
       typeof openai.function.arguments === "string"
         ? { [openai.function.arguments]: openai.function.arguments }

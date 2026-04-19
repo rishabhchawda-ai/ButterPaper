@@ -15,11 +15,11 @@ import {
   Modal,
   ModalOverlay,
   View,
-} from "@phoenix/components";
-import { CodeLanguageRadioGroup } from "@phoenix/components/code";
-import { PythonProjectGuide } from "@phoenix/components/project/PythonProjectGuide";
-import { TypeScriptProjectGuide } from "@phoenix/components/project/TypeScriptProjectGuide";
-import { usePreferencesContext } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { CodeLanguageRadioGroup } from "@butterpaper/components/code";
+import { PythonProjectGuide } from "@butterpaper/components/project/PythonProjectGuide";
+import { TypeScriptProjectGuide } from "@butterpaper/components/project/TypeScriptProjectGuide";
+import { usePreferencesContext } from "@butterpaper/contexts";
 
 function SetupProjectDialog({ projectName }: { projectName: string }) {
   const { programmingLanguage, setProgrammingLanguage } = usePreferencesContext(

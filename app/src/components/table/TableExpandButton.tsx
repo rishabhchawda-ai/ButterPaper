@@ -1,6 +1,6 @@
 import { css } from "@emotion/react";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 
 type TableExpandButtonProps = {
   onClick: (event: unknown) => void;

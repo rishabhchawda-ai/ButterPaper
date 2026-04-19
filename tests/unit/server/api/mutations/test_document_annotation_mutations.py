@@ -3,10 +3,10 @@ import datetime
 import pytest
 from strawberry.relay.types import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.types.AnnotationSource import AnnotationSource
-from phoenix.server.api.types.AnnotatorKind import AnnotatorKind
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.types.AnnotationSource import AnnotationSource
+from butterpaper.server.api.types.AnnotatorKind import AnnotatorKind
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

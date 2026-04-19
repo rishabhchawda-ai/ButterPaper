@@ -1,6 +1,6 @@
-import type { usePlaygroundStore } from "@phoenix/contexts/PlaygroundContext";
-import { instanceToPromptVersion } from "@phoenix/pages/playground/fetchPlaygroundPrompt";
-import { denormalizePlaygroundInstance } from "@phoenix/pages/playground/playgroundUtils";
+import type { usePlaygroundStore } from "@butterpaper/contexts/PlaygroundContext";
+import { instanceToPromptVersion } from "@butterpaper/pages/playground/fetchPlaygroundPrompt";
+import { denormalizePlaygroundInstance } from "@butterpaper/pages/playground/playgroundUtils";
 
 /**
  * Converts a playground instance to a prompt version.

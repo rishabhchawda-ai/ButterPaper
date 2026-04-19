@@ -30,7 +30,7 @@ import {
 import { useNavigate } from "react-router";
 import type { Subscription } from "relay-runtime";
 
-import type { FlexProps } from "@phoenix/components";
+import type { FlexProps } from "@butterpaper/components";
 import {
   DebouncedSearch,
   Flex,
@@ -42,32 +42,32 @@ import {
   Skeleton,
   Text,
   View,
-} from "@phoenix/components";
-import { CanModify } from "@phoenix/components/auth";
-import { LoadMoreButton } from "@phoenix/components/core/LoadMoreButton";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+} from "@butterpaper/components";
+import { CanModify } from "@butterpaper/components/auth";
+import { LoadMoreButton } from "@butterpaper/components/core/LoadMoreButton";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 import {
   ConnectedTimeRangeSelector,
   useTimeRange,
-} from "@phoenix/components/datetime";
-import { GradientCircle } from "@phoenix/components/project/GradientCircle";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+} from "@butterpaper/components/datetime";
+import { GradientCircle } from "@butterpaper/components/project/GradientCircle";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 import {
   useNotifySuccess,
   usePreferencesContext,
   useViewerCanModify,
-} from "@phoenix/contexts";
-import { useInterval } from "@phoenix/hooks";
+} from "@butterpaper/contexts";
+import { useInterval } from "@butterpaper/hooks";
 import type {
   ProjectsPageProjectMetricsQuery,
   ProjectsPageProjectMetricsQuery$data,
-} from "@phoenix/pages/projects/__generated__/ProjectsPageProjectMetricsQuery.graphql";
-import { ProjectViewModeToggle } from "@phoenix/pages/projects/ProjectViewModeToggle";
-import type { ProjectSortOrder } from "@phoenix/store/preferencesStore";
-import { intFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/pages/projects/__generated__/ProjectsPageProjectMetricsQuery.graphql";
+import { ProjectViewModeToggle } from "@butterpaper/pages/projects/ProjectViewModeToggle";
+import type { ProjectSortOrder } from "@butterpaper/store/preferencesStore";
+import { intFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import type {
   ProjectsPageProjectsFragment$data,

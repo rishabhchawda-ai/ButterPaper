@@ -13,9 +13,9 @@ import {
   Switch,
   Text,
   View,
-} from "@phoenix/components";
-import { AgentSettingsForm } from "@phoenix/components/agent";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
+} from "@butterpaper/components";
+import { AgentSettingsForm } from "@butterpaper/components/agent";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
 
 import type { SettingsAgentsPageQuery } from "./__generated__/SettingsAgentsPageQuery.graphql";
 

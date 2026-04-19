@@ -1,6 +1,6 @@
 import { graphql, loadQuery } from "react-relay";
 
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 import type { dashboardsLoaderQuery as DashboardsLoaderQuery } from "./__generated__/dashboardsLoaderQuery.graphql";
 

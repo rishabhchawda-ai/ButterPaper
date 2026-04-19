@@ -1,7 +1,7 @@
-import { ExternalLink, Heading, Text, View } from "@phoenix/components";
-import { CodeWrap } from "@phoenix/components/code";
-import { PackageManagerCommandBlock } from "@phoenix/components/code/PackageManagerCommandBlock";
-import { TypeScriptBlockWithCopy } from "@phoenix/components/code/TypeScriptBlockWithCopy";
+import { ExternalLink, Heading, Text, View } from "@butterpaper/components";
+import { CodeWrap } from "@butterpaper/components/code";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code/PackageManagerCommandBlock";
+import { TypeScriptBlockWithCopy } from "@butterpaper/components/code/TypeScriptBlockWithCopy";
 
 const ADD_SESSION_ID_TYPESCRIPT = `import { trace } from "@opentelemetry/api";
 import { SemanticConventions } from "@arizeai/openinference-semantic-conventions";
@@ -101,7 +101,7 @@ export function TypeScriptSessionsGuide() {
       <View paddingBottom="size-100">
         <Text>
           For more information on how to use sessions, consult the{" "}
-          <ExternalLink href="https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-sessions">
+          <ExternalLink href="https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-sessions">
             documentation
           </ExternalLink>
         </Text>

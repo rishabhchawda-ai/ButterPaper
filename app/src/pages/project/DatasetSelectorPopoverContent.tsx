@@ -14,8 +14,8 @@ import {
   MenuItem,
   SearchField,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
 
 import type { DatasetSelectorPopoverContent_datasets$key } from "./__generated__/DatasetSelectorPopoverContent_datasets.graphql";
 import type { DatasetSelectorPopoverContentDatasetsQuery } from "./__generated__/DatasetSelectorPopoverContentDatasetsQuery.graphql";

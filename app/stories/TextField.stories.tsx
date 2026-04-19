@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { TextFieldProps } from "@phoenix/components";
+import type { TextFieldProps } from "@butterpaper/components";
 import {
   FieldError,
   Flex,
@@ -8,11 +8,11 @@ import {
   Label,
   Text,
   TextField,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   FieldDangerIcon,
   FieldSuccessIcon,
-} from "@phoenix/components/core/field";
+} from "@butterpaper/components/core/field";
 
 const meta: Meta = {
   title: "Core/Forms/Text Field",

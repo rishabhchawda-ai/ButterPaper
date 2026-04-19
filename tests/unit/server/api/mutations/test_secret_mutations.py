@@ -3,8 +3,8 @@ from typing import Any
 
 from strawberry.relay.types import GlobalID
 
-from phoenix.db import models
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

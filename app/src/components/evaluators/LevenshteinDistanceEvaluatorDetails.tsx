@@ -1,5 +1,5 @@
-import { Flex, Text } from "@phoenix/components";
-import type { EvaluatorInputMapping } from "@phoenix/types";
+import { Flex, Text } from "@butterpaper/components";
+import type { EvaluatorInputMapping } from "@butterpaper/types";
 
 export function LevenshteinDistanceEvaluatorDetails({
   inputMapping,

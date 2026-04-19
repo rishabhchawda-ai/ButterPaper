@@ -8,7 +8,7 @@ import {
   RadioGroup,
   type RadioGroupProps,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Radio Group",

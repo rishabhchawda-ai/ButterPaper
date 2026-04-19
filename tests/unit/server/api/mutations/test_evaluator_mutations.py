@@ -7,18 +7,18 @@ from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 from strawberry.relay.types import GlobalID
 
-from phoenix.db import models
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.types.annotation_configs import (
     CategoricalAnnotationConfig,
     CategoricalAnnotationValue,
     CategoricalOutputConfig,
     FreeformAnnotationConfig,
     OptimizationDirection,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier as IdentifierModel
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier as IdentifierModel
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptChatTemplate,
     PromptMessage,
     PromptOpenAIInvocationParameters,
@@ -34,8 +34,8 @@ from phoenix.db.types.prompts import (
     TextContentPart,
     get_raw_invocation_parameters,
 )
-from phoenix.server.api.input_types.PlaygroundEvaluatorInput import EvaluatorInputMappingInput
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.api.input_types.PlaygroundEvaluatorInput import EvaluatorInputMappingInput
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 
@@ -62,7 +62,7 @@ def _canonical_tools(
 
 def _prompt_tools_to_canonical_input(tools: Any) -> dict[str, Any]:
     """Convert a PromptTools DB model to canonical PromptToolsInput dict."""
-    from phoenix.db.types.prompts import (
+    from butterpaper.db.types.prompts import (
         PromptToolChoiceZeroOrMore,
     )
 

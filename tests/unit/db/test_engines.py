@@ -1,4 +1,4 @@
-from phoenix.db.engines import get_async_db_url
+from butterpaper.db.engines import get_async_db_url
 
 
 def test_get_async_sqlite_db_url() -> None:

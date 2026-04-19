@@ -1,16 +1,16 @@
-import { DEFAULT_EVALUATOR_TEMPLATE } from "@phoenix/components/evaluators/templates/defaultEvaluatorTemplate";
+import { DEFAULT_EVALUATOR_TEMPLATE } from "@butterpaper/components/evaluators/templates/defaultEvaluatorTemplate";
 import {
   DEFAULT_MODEL_NAME,
   DEFAULT_MODEL_PROVIDER,
-} from "@phoenix/constants/generativeConstants";
-import type { InitialPlaygroundState } from "@phoenix/store";
+} from "@butterpaper/constants/generativeConstants";
+import type { InitialPlaygroundState } from "@butterpaper/store";
 import {
   DEFAULT_INSTANCE_PARAMS,
   generateInstanceId,
   generateMessageId,
   type PlaygroundChatTemplate,
-} from "@phoenix/store";
-import type { ModelConfigByProvider } from "@phoenix/store/preferencesStore";
+} from "@butterpaper/store";
+import type { ModelConfigByProvider } from "@butterpaper/store/preferencesStore";
 
 const getDefaultMessages: () => PlaygroundChatTemplate["messages"] = () => [
   {

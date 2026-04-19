@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import { getToolName } from "ai";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 
 import {
   AskUserToolDetails,

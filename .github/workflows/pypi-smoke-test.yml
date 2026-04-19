@@ -61,25 +61,25 @@ jobs:
           if [ "${{ matrix.mode }}" = "pip-install" ]; then
             python -m venv .pypi-smoke
             .pypi-smoke/bin/python -m pip install --upgrade pip
-            .pypi-smoke/bin/python -m pip install arize-phoenix
-            SERVER_CMD=".pypi-smoke/bin/arize-phoenix serve"
+            .pypi-smoke/bin/python -m pip install butterpaper
+            SERVER_CMD=".pypi-smoke/bin/butterpaper serve"
           elif [ "${{ matrix.mode }}" = "uv-pip-install" ]; then
             python -m venv .pypi-smoke
-            uv pip install --python .pypi-smoke/bin/python arize-phoenix
-            SERVER_CMD=".pypi-smoke/bin/arize-phoenix serve"
+            uv pip install --python .pypi-smoke/bin/python butterpaper
+            SERVER_CMD=".pypi-smoke/bin/butterpaper serve"
           else
-            SERVER_CMD="uv tool run arize-phoenix serve"
+            SERVER_CMD="uv tool run butterpaper serve"
           fi
 
           FAIL=0
 
           if [ "${{ matrix.verify_latest }}" = "true" ]; then
-            INDEX_OUTPUT=$(python -m pip index versions arize-phoenix 2>&1)
-            LATEST_VERSION=$(INDEX_OUTPUT="${INDEX_OUTPUT}" python -c 'import os, re; output = os.environ["INDEX_OUTPUT"]; match = re.search(r"arize-phoenix \(([^)]+)\)", output); print(match.group(1)) if match else (_ for _ in ()).throw(SystemExit("Could not determine latest version from `pip index versions` output:\n" + output))')
+            INDEX_OUTPUT=$(python -m pip index versions butterpaper 2>&1)
+            LATEST_VERSION=$(INDEX_OUTPUT="${INDEX_OUTPUT}" python -c 'import os, re; output = os.environ["INDEX_OUTPUT"]; match = re.search(r"butterpaper \(([^)]+)\)", output); print(match.group(1)) if match else (_ for _ in ()).throw(SystemExit("Could not determine latest version from `pip index versions` output:\n" + output))')
 
             echo "Latest installer-visible version: ${LATEST_VERSION}"
 
-            INSTALLED_VERSION=$(.pypi-smoke/bin/python -c 'from importlib.metadata import version; print(version("arize-phoenix"))')
+            INSTALLED_VERSION=$(.pypi-smoke/bin/python -c 'from importlib.metadata import version; print(version("butterpaper"))')
 
             echo "Installed version: ${INSTALLED_VERSION}"
 

@@ -41,16 +41,16 @@ import {
   ProgressCircle,
   Text,
   View,
-} from "@phoenix/components";
-import { AlphabeticIndexIcon } from "@phoenix/components/AlphabeticIndexIcon";
-import type { AnnotationConfig } from "@phoenix/components/annotation";
+} from "@butterpaper/components";
+import { AlphabeticIndexIcon } from "@butterpaper/components/AlphabeticIndexIcon";
+import type { AnnotationConfig } from "@butterpaper/components/annotation";
 import {
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components/core/tooltip";
-import type { ExecutionState } from "@phoenix/components/core/types";
-import { DynamicContent } from "@phoenix/components/DynamicContent";
+} from "@butterpaper/components/core/tooltip";
+import type { ExecutionState } from "@butterpaper/components/core/types";
+import { DynamicContent } from "@butterpaper/components/DynamicContent";
 import {
   type AnnotationError,
   type AnnotationWithTrace,
@@ -63,30 +63,30 @@ import {
   ExperimentInputCell,
   ExperimentReferenceOutputCell,
   ExperimentRunCellAnnotationsList,
-} from "@phoenix/components/experiment";
-import type { AnnotationSummary } from "@phoenix/components/experiment/ExperimentAnnotationAggregates";
-import { CellTop, OverflowCell } from "@phoenix/components/table";
-import { borderedTableCSS, tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { SpanTokenCosts } from "@phoenix/components/trace";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SpanTokenCount } from "@phoenix/components/trace/SpanTokenCount";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { useCredentialsContext } from "@phoenix/contexts/CredentialsContext";
+} from "@butterpaper/components/experiment";
+import type { AnnotationSummary } from "@butterpaper/components/experiment/ExperimentAnnotationAggregates";
+import { CellTop, OverflowCell } from "@butterpaper/components/table";
+import { borderedTableCSS, tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { SpanTokenCosts } from "@butterpaper/components/trace";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SpanTokenCount } from "@butterpaper/components/trace/SpanTokenCount";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { useCredentialsContext } from "@butterpaper/contexts/CredentialsContext";
 import {
   usePlaygroundContext,
   usePlaygroundStore,
-} from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/contexts/PlaygroundContext";
 import {
   assertUnreachable,
   isStringArray,
   isStringKeyedObject,
-} from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelaySubscriptionError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelaySubscriptionError } from "@butterpaper/utils/errorUtils";
 import {
   extractPathsFromDatasetExamples,
   getValueAtPath,
-} from "@phoenix/utils/objectUtils";
+} from "@butterpaper/utils/objectUtils";
 
 import { ExperimentCompareDetailsDialog } from "../experiment/ExperimentCompareDetailsDialog";
 import { ExperimentRepetitionSelector } from "../experiment/ExperimentRepetitionSelector";

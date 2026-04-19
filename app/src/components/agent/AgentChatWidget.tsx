@@ -2,8 +2,8 @@ import { css, keyframes } from "@emotion/react";
 import { AnimatePresence, motion } from "motion/react";
 import { createPortal } from "react-dom";
 
-import { useAgentContext } from "@phoenix/contexts/AgentContext";
-import { useHasOpenModal } from "@phoenix/hooks/useHasOpenModal";
+import { useAgentContext } from "@butterpaper/contexts/AgentContext";
+import { useHasOpenModal } from "@butterpaper/hooks/useHasOpenModal";
 
 import { PxiGlyph } from "./PxiGlyph";
 import { useAssistantAgentEnabled } from "./useAssistantAgentEnabled";

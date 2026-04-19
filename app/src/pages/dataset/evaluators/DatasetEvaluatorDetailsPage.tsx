@@ -17,14 +17,14 @@ import {
   TabList,
   Tabs,
   View,
-} from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import type { datasetEvaluatorDetailsLoaderQuery } from "@phoenix/pages/dataset/evaluators/__generated__/datasetEvaluatorDetailsLoaderQuery.graphql";
-import { BuiltInDatasetEvaluatorDetails } from "@phoenix/pages/dataset/evaluators/BuiltInDatasetEvaluatorDetails";
-import type { datasetEvaluatorDetailsLoader } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
-import { datasetEvaluatorDetailsLoaderGQL } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
-import { DatasetEvaluatorSpans } from "@phoenix/pages/dataset/evaluators/DatasetEvaluatorSpans";
-import { LLMDatasetEvaluatorDetails } from "@phoenix/pages/dataset/evaluators/LLMDatasetEvaluatorDetails";
+} from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import type { datasetEvaluatorDetailsLoaderQuery } from "@butterpaper/pages/dataset/evaluators/__generated__/datasetEvaluatorDetailsLoaderQuery.graphql";
+import { BuiltInDatasetEvaluatorDetails } from "@butterpaper/pages/dataset/evaluators/BuiltInDatasetEvaluatorDetails";
+import type { datasetEvaluatorDetailsLoader } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
+import { datasetEvaluatorDetailsLoaderGQL } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorDetailsLoader";
+import { DatasetEvaluatorSpans } from "@butterpaper/pages/dataset/evaluators/DatasetEvaluatorSpans";
+import { LLMDatasetEvaluatorDetails } from "@butterpaper/pages/dataset/evaluators/LLMDatasetEvaluatorDetails";
 
 const mainCSS = css`
   display: flex;

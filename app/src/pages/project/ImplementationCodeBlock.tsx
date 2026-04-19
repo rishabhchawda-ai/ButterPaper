@@ -1,6 +1,6 @@
-import { PythonBlockWithCopy } from "@phoenix/components/code/PythonBlockWithCopy";
-import { TypeScriptBlockWithCopy } from "@phoenix/components/code/TypeScriptBlockWithCopy";
-import type { ProgrammingLanguage } from "@phoenix/types/code";
+import { PythonBlockWithCopy } from "@butterpaper/components/code/PythonBlockWithCopy";
+import { TypeScriptBlockWithCopy } from "@butterpaper/components/code/TypeScriptBlockWithCopy";
+import type { ProgrammingLanguage } from "@butterpaper/types/code";
 
 export function ImplementationCodeBlock({
   language,

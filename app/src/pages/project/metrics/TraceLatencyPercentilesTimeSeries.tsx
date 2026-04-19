@@ -12,25 +12,25 @@ import {
   YAxis,
 } from "recharts";
 
-import { Text } from "@phoenix/components";
+import { Text } from "@butterpaper/components";
 import {
   ChartTooltip,
   ChartTooltipItem,
   useBinInterval,
   useBinTimeTickFormatter,
   useSequentialChartColors,
-} from "@phoenix/components/chart";
+} from "@butterpaper/components/chart";
 import {
   defaultCartesianGridProps,
   defaultLegendProps,
   defaultXAxisProps,
   defaultYAxisProps,
-} from "@phoenix/components/chart/defaults";
-import { useTimeBinScale } from "@phoenix/hooks/useTimeBin";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { useUTCOffsetMinutes } from "@phoenix/hooks/useUTCOffsetMinutes";
-import type { ProjectMetricViewProps } from "@phoenix/pages/project/metrics/types";
-import { formatFloat, intFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components/chart/defaults";
+import { useTimeBinScale } from "@butterpaper/hooks/useTimeBin";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { useUTCOffsetMinutes } from "@butterpaper/hooks/useUTCOffsetMinutes";
+import type { ProjectMetricViewProps } from "@butterpaper/pages/project/metrics/types";
+import { formatFloat, intFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import type { TraceLatencyPercentilesTimeSeriesQuery } from "./__generated__/TraceLatencyPercentilesTimeSeriesQuery.graphql";
 

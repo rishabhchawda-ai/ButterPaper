@@ -4,7 +4,7 @@ permissions:
 on:
   push:
     tags:
-      - "arize-phoenix-v*"
+      - "butterpaper-v*"
 
 jobs:
   push_to_registry:
@@ -28,10 +28,10 @@ jobs:
       - name: Extract version from tag
         id: extract_version
         run: |
-          echo "VERSION=${GITHUB_REF#refs/tags/arize-phoenix-v}" >> $GITHUB_ENV
-          echo "VERSION=${GITHUB_REF#refs/tags/arize-phoenix-v}" >> $GITHUB_OUTPUT
-          echo "MAJOR_VERSION=$(echo ${GITHUB_REF#refs/tags/arize-phoenix-v} | cut -d. -f1)" >> $GITHUB_ENV
-          echo "MINOR_VERSION=$(echo ${GITHUB_REF#refs/tags/arize-phoenix-v} | cut -d. -f2)" >> $GITHUB_ENV
+          echo "VERSION=${GITHUB_REF#refs/tags/butterpaper-v}" >> $GITHUB_ENV
+          echo "VERSION=${GITHUB_REF#refs/tags/butterpaper-v}" >> $GITHUB_OUTPUT
+          echo "MAJOR_VERSION=$(echo ${GITHUB_REF#refs/tags/butterpaper-v} | cut -d. -f1)" >> $GITHUB_ENV
+          echo "MINOR_VERSION=$(echo ${GITHUB_REF#refs/tags/butterpaper-v} | cut -d. -f2)" >> $GITHUB_ENV
 
       - name: Set BASE_IMAGE environment variable
         id: set-base-image

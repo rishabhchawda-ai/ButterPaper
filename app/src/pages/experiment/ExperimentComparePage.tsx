@@ -16,29 +16,29 @@ import {
 import { useNavigate, useParams, useSearchParams } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Alert, Flex, Loading, View } from "@phoenix/components";
+import { Alert, Flex, Loading, View } from "@butterpaper/components";
 import {
   ExperimentNameWithColorSwatch,
   useExperimentColors,
-} from "@phoenix/components/experiment";
-import type { ExperimentCompareViewMode } from "@phoenix/components/experiment/ExperimentCompareViewModeToggle";
+} from "@butterpaper/components/experiment";
+import type { ExperimentCompareViewMode } from "@butterpaper/components/experiment/ExperimentCompareViewModeToggle";
 import {
   ExperimentCompareViewModeToggle,
   isExperimentCompareViewMode,
-} from "@phoenix/components/experiment/ExperimentCompareViewModeToggle";
-import type { ExperimentComparePageQueriesCompareGridQuery as ExperimentComparePageQueriesCompareGridQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesCompareGridQuery.graphql";
-import type { ExperimentComparePageQueriesCompareListQuery as ExperimentComparePageQueriesCompareListQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesCompareListQuery.graphql";
-import type { ExperimentComparePageQueriesCompareMetricsQuery as ExperimentComparePageQueriesCompareMetricsQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesCompareMetricsQuery.graphql";
-import type { ExperimentComparePageQueriesMultiSelectorQuery as ExperimentComparePageQueriesMultiSelectorQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesMultiSelectorQuery.graphql";
-import type { ExperimentComparePageQueriesSelectedCompareExperimentsQuery as ExperimentComparePageQueriesSelectedCompareExperimentsQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesSelectedCompareExperimentsQuery.graphql";
+} from "@butterpaper/components/experiment/ExperimentCompareViewModeToggle";
+import type { ExperimentComparePageQueriesCompareGridQuery as ExperimentComparePageQueriesCompareGridQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesCompareGridQuery.graphql";
+import type { ExperimentComparePageQueriesCompareListQuery as ExperimentComparePageQueriesCompareListQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesCompareListQuery.graphql";
+import type { ExperimentComparePageQueriesCompareMetricsQuery as ExperimentComparePageQueriesCompareMetricsQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesCompareMetricsQuery.graphql";
+import type { ExperimentComparePageQueriesMultiSelectorQuery as ExperimentComparePageQueriesMultiSelectorQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesMultiSelectorQuery.graphql";
+import type { ExperimentComparePageQueriesSelectedCompareExperimentsQuery as ExperimentComparePageQueriesSelectedCompareExperimentsQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesSelectedCompareExperimentsQuery.graphql";
 import {
   ExperimentComparePageQueriesCompareGridQuery,
   ExperimentComparePageQueriesCompareListQuery,
   ExperimentComparePageQueriesCompareMetricsQuery,
   ExperimentComparePageQueriesMultiSelectorQuery,
   ExperimentComparePageQueriesSelectedCompareExperimentsQuery,
-} from "@phoenix/pages/experiment/ExperimentComparePageQueries";
-import { assertUnreachable } from "@phoenix/typeUtils";
+} from "@butterpaper/pages/experiment/ExperimentComparePageQueries";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import type {
   ExperimentComparePage_selectedCompareExperiments$data,

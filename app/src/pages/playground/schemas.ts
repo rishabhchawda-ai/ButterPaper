@@ -9,20 +9,20 @@ import { z } from "zod";
 import {
   jsonSchemaZodSchema,
   llmProviderToolDefinitionSchema,
-} from "@phoenix/schemas";
-import type { JSONLiteral } from "@phoenix/schemas/jsonLiteralSchema";
-import { jsonLiteralSchema } from "@phoenix/schemas/jsonLiteralSchema";
-import { llmProviderToolCallSchema } from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas";
+import type { JSONLiteral } from "@butterpaper/schemas/jsonLiteralSchema";
+import { jsonLiteralSchema } from "@butterpaper/schemas/jsonLiteralSchema";
+import { llmProviderToolCallSchema } from "@butterpaper/schemas/toolCallSchemas";
 import {
   isObject,
   isStringKeyedObject,
   schemaForType,
-} from "@phoenix/typeUtils";
-import { safelyParseJSON, safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/typeUtils";
+import { safelyParseJSON, safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 /**
  * The zod schema for llm tool calls in an input message
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 const toolCallSchema = z
   .object({
@@ -42,7 +42,7 @@ const toolCallSchema = z
 
 /**
  * The zod schema for llm messages
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 const messageSchema = z.object({
   [SemanticAttributePrefixes.message]: z.object({
@@ -66,7 +66,7 @@ export type MessageSchema = z.infer<typeof messageSchema>;
 
 /**
  * The zod schema for llm.input_messages attributes
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 export const llmInputMessageSchema = z.object({
   [SemanticAttributePrefixes.llm]: z.object({
@@ -76,7 +76,7 @@ export const llmInputMessageSchema = z.object({
 
 /**
  * The zod schema for llm.output_messages attributes
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 export const llmOutputMessageSchema = z.object({
   [SemanticAttributePrefixes.llm]: z.object({
@@ -86,7 +86,7 @@ export const llmOutputMessageSchema = z.object({
 
 /**
  * The zod schema for output attributes
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 export const outputSchema = z.object({
   [SemanticAttributePrefixes.output]: z.object({
@@ -164,7 +164,7 @@ const stringToInvocationParametersSchema = z
   .prefault("{}");
 /**
  * The zod schema for llm model config
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 export const modelConfigSchema = z.object({
   [SemanticAttributePrefixes.llm]: z.object({
@@ -175,7 +175,7 @@ export const modelConfigSchema = z.object({
 
 /**
  * The zod schema for llm.invocation_parameters attributes
- * @see {@link https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  */
 export const modelConfigWithInvocationParametersSchema = z.object({
   [SemanticAttributePrefixes.llm]: z.object({
@@ -307,7 +307,7 @@ export const toolJSONSchemaSchema = z
 
 /**
  * The zod schema for llm.tools
- * @see {@link  https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
+ * @see {@link  https://github.com/ButterPaper/openinference/blob/main/spec/semantic_conventions.md|Semantic Conventions}
  * Note there are other attributes that can be on llm.tools.{i}.tool, namely description, name, and parameters
  * however, these are encompassed by the json schema in some cases and calls to api's using destructured tools is not supported in the playground yet
  */

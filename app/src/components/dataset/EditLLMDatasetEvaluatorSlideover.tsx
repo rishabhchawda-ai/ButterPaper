@@ -8,33 +8,33 @@ import {
 } from "react-relay";
 import invariant from "tiny-invariant";
 
-import { Dialog } from "@phoenix/components/core/dialog";
-import { Loading } from "@phoenix/components/core/loading";
-import { Modal, ModalOverlay } from "@phoenix/components/core/overlay/Modal";
-import type { EditLLMDatasetEvaluatorSlideover_evaluator$key } from "@phoenix/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_evaluator.graphql";
-import type { EditLLMDatasetEvaluatorSlideover_evaluatorQuery } from "@phoenix/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_evaluatorQuery.graphql";
-import type { EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation } from "@phoenix/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation.graphql";
-import { EditLLMEvaluatorDialogContent } from "@phoenix/components/evaluators/EditLLMEvaluatorDialogContent";
-import { EvaluatorPlaygroundProvider } from "@phoenix/components/evaluators/EvaluatorPlaygroundProvider";
+import { Dialog } from "@butterpaper/components/core/dialog";
+import { Loading } from "@butterpaper/components/core/loading";
+import { Modal, ModalOverlay } from "@butterpaper/components/core/overlay/Modal";
+import type { EditLLMDatasetEvaluatorSlideover_evaluator$key } from "@butterpaper/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_evaluator.graphql";
+import type { EditLLMDatasetEvaluatorSlideover_evaluatorQuery } from "@butterpaper/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_evaluatorQuery.graphql";
+import type { EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation } from "@butterpaper/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation.graphql";
+import { EditLLMEvaluatorDialogContent } from "@butterpaper/components/evaluators/EditLLMEvaluatorDialogContent";
+import { EvaluatorPlaygroundProvider } from "@butterpaper/components/evaluators/EvaluatorPlaygroundProvider";
 import {
   getOutputConfigValidationErrors,
   inferIncludeExplanationFromPrompt,
   updateLLMEvaluatorPayload,
-} from "@phoenix/components/evaluators/utils";
-import { EvaluatorStoreProvider } from "@phoenix/contexts/EvaluatorContext";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
+} from "@butterpaper/components/evaluators/utils";
+import { EvaluatorStoreProvider } from "@butterpaper/contexts/EvaluatorContext";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
 import {
   usePlaygroundContext,
   usePlaygroundStore,
-} from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/contexts/PlaygroundContext";
 import {
   DEFAULT_LLM_EVALUATOR_STORE_VALUES,
   type EvaluatorStoreInstance,
   type EvaluatorStoreProps,
-} from "@phoenix/store/evaluatorStore";
-import type { ClassificationEvaluatorAnnotationConfig } from "@phoenix/types";
-import type { Mutable } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/store/evaluatorStore";
+import type { ClassificationEvaluatorAnnotationConfig } from "@butterpaper/types";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 type EditLLMDatasetEvaluatorSlideoverProps = {
   datasetEvaluatorId?: string;

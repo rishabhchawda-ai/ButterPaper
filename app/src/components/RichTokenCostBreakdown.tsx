@@ -1,10 +1,10 @@
 import {
   getChartColor,
   useSequentialChartColors,
-} from "@phoenix/components/chart/colors";
-import { SegmentChart } from "@phoenix/components/chart/SegmentChart";
-import { Text } from "@phoenix/components/core/content";
-import { Flex } from "@phoenix/components/core/layout";
+} from "@butterpaper/components/chart/colors";
+import { SegmentChart } from "@butterpaper/components/chart/SegmentChart";
+import { Text } from "@butterpaper/components/core/content";
+import { Flex } from "@butterpaper/components/core/layout";
 
 type RichTokenCostBreakdownProps = {
   valueLabel: string;

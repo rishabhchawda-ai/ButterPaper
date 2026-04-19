@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { useState } from "react";
 
-import type { OpenTimeRangeWithKey } from "@phoenix/components";
+import type { OpenTimeRangeWithKey } from "@butterpaper/components";
 import {
   Card,
   Flex,
@@ -9,10 +9,10 @@ import {
   Text,
   TimeRangeSelector,
   View,
-} from "@phoenix/components";
-import { PreferencesProvider } from "@phoenix/contexts";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { ViewerPreferences } from "@phoenix/pages/profile/ViewerPreferences";
+} from "@butterpaper/components";
+import { PreferencesProvider } from "@butterpaper/contexts";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { ViewerPreferences } from "@butterpaper/pages/profile/ViewerPreferences";
 
 const meta: Meta = {
   title: "DateTime/Timezone Preferences",

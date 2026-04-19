@@ -9,12 +9,12 @@ import {
   Text,
   useTimeRange,
   View,
-} from "@phoenix/components";
-import { ErrorBoundary } from "@phoenix/components/exception";
-import { ONE_MONTH_MS } from "@phoenix/constants/timeConstants";
-import { TopModelsByCost } from "@phoenix/pages/project/metrics/TopModelsByCost";
-import { TopModelsByToken } from "@phoenix/pages/project/metrics/TopModelsByToken";
-import { TraceErrorsTimeSeries } from "@phoenix/pages/project/metrics/TraceErrorsTimeSeries";
+} from "@butterpaper/components";
+import { ErrorBoundary } from "@butterpaper/components/exception";
+import { ONE_MONTH_MS } from "@butterpaper/constants/timeConstants";
+import { TopModelsByCost } from "@butterpaper/pages/project/metrics/TopModelsByCost";
+import { TopModelsByToken } from "@butterpaper/pages/project/metrics/TopModelsByToken";
+import { TraceErrorsTimeSeries } from "@butterpaper/pages/project/metrics/TraceErrorsTimeSeries";
 
 import { LLMSpanCountTimeSeries } from "./LLMSpanCountTimeSeries";
 import { LLMSpanErrorsTimeSeries } from "./LLMSpanErrorsTimeSeries";

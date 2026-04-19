@@ -1,8 +1,8 @@
 import { z } from "zod";
 
-import type { ModelProviders } from "@phoenix/constants/generativeConstants";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { formatContentAsString } from "@phoenix/utils/jsonUtils";
+import type { ModelProviders } from "@butterpaper/constants/generativeConstants";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { formatContentAsString } from "@butterpaper/utils/jsonUtils";
 import {
   asTextPart,
   asToolCallPart,
@@ -10,7 +10,7 @@ import {
   makeTextPart,
   makeToolCallPart,
   makeToolResultPart,
-} from "@phoenix/utils/promptUtils";
+} from "@butterpaper/utils/promptUtils";
 
 import type { JSONLiteral } from "./jsonLiteralSchema";
 import { jsonLiteralSchema } from "./jsonLiteralSchema";

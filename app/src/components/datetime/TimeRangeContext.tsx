@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useState } from "react";
 
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
 
 import type { OpenTimeRangeWithKey } from "./types";
 import {

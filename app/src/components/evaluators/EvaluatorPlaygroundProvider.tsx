@@ -2,18 +2,18 @@ import type { PropsWithChildren } from "react";
 import { useMemo } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 
-import type { EvaluatorPlaygroundProviderQuery } from "@phoenix/components/evaluators/__generated__/EvaluatorPlaygroundProviderQuery.graphql";
-import { makeLLMEvaluatorInstance } from "@phoenix/components/evaluators/EvaluatorChatTemplate/utils";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
-import { usePreferencesContext } from "@phoenix/contexts";
-import { PlaygroundProvider } from "@phoenix/contexts/PlaygroundContext";
-import type { fetchPlaygroundPrompt_promptVersionToInstance_promptVersion$key } from "@phoenix/pages/playground/__generated__/fetchPlaygroundPrompt_promptVersionToInstance_promptVersion.graphql";
-import { promptVersionToInstance } from "@phoenix/pages/playground/fetchPlaygroundPrompt";
-import { NoInstalledProvider } from "@phoenix/pages/playground/NoInstalledProvider";
+import type { EvaluatorPlaygroundProviderQuery } from "@butterpaper/components/evaluators/__generated__/EvaluatorPlaygroundProviderQuery.graphql";
+import { makeLLMEvaluatorInstance } from "@butterpaper/components/evaluators/EvaluatorChatTemplate/utils";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import { PlaygroundProvider } from "@butterpaper/contexts/PlaygroundContext";
+import type { fetchPlaygroundPrompt_promptVersionToInstance_promptVersion$key } from "@butterpaper/pages/playground/__generated__/fetchPlaygroundPrompt_promptVersionToInstance_promptVersion.graphql";
+import { promptVersionToInstance } from "@butterpaper/pages/playground/fetchPlaygroundPrompt";
+import { NoInstalledProvider } from "@butterpaper/pages/playground/NoInstalledProvider";
 import {
   generateInstanceId,
   type PlaygroundChatTemplate,
-} from "@phoenix/store";
+} from "@butterpaper/store";
 
 import { TemplateFormats } from "../templateEditor/constants";
 

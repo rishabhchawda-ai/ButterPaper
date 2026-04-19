@@ -4,25 +4,25 @@ from typing import Any, AsyncIterator
 import pytest
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.types.annotation_configs import (
     CategoricalAnnotationValue,
     CategoricalOutputConfig,
     ContinuousOutputConfig,
     OptimizationDirection,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptOpenAIInvocationParameters,
     PromptOpenAIInvocationParametersContent,
     PromptStringTemplate,
     PromptTemplateFormat,
     PromptTemplateType,
 )
-from phoenix.server.api.types.Evaluator import BuiltInEvaluator, DatasetEvaluator, LLMEvaluator
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.api.types.Evaluator import BuiltInEvaluator, DatasetEvaluator, LLMEvaluator
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 
@@ -775,7 +775,7 @@ class TestBuiltInEvaluatorMultiOutput:
         """Verify GraphQL outputConfigs returns a list for builtin evaluators."""
         from sqlalchemy import select
 
-        from phoenix.server.api.types.Evaluator import BuiltInEvaluator
+        from butterpaper.server.api.types.Evaluator import BuiltInEvaluator
 
         # Look up the Contains evaluator (categorical) from the database
         async with db() as session:

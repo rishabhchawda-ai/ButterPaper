@@ -3,7 +3,7 @@ from unittest.mock import Mock, patch
 
 import pytest
 
-from phoenix.server.cost_tracking.helpers import get_aggregated_tokens
+from butterpaper.server.cost_tracking.helpers import get_aggregated_tokens
 
 
 class TestGetAggregatedTokens:

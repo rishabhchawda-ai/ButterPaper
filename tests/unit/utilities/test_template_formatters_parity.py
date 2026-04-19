@@ -15,7 +15,7 @@ Both implementations should:
 
 import pytest
 
-from phoenix.utilities.template_formatters import MustacheTemplateFormatter
+from butterpaper.utilities.template_formatters import MustacheTemplateFormatter
 
 
 class TestMustacheParserParity:
@@ -238,7 +238,7 @@ class TestMustacheParserDepthTracking:
 
     def test_malformed_template_raises_error(self) -> None:
         """Verify that malformed templates (unclosed sections, orphan closers) raise errors."""
-        from phoenix.utilities.template_formatters import TemplateFormatterError
+        from butterpaper.utilities.template_formatters import TemplateFormatterError
 
         formatter = MustacheTemplateFormatter()
 

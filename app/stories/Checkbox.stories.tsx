@@ -1,6 +1,6 @@
 import type { Meta } from "@storybook/react";
 
-import { Checkbox } from "@phoenix/components";
+import { Checkbox } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Checkbox",

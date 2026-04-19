@@ -6,8 +6,8 @@ import type {
   InitialPlaygroundState,
   PlaygroundState,
   PlaygroundStore,
-} from "@phoenix/store";
-import { createPlaygroundStore } from "@phoenix/store";
+} from "@butterpaper/store";
+import { createPlaygroundStore } from "@butterpaper/store";
 
 export const PlaygroundContext = createContext<PlaygroundStore | null>(null);
 

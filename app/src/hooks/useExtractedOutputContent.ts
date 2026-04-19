@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import {
   extractAssistantContent,
   parseChatMessageOutput,
-} from "@phoenix/schemas/experimentOutputSchemas";
+} from "@butterpaper/schemas/experimentOutputSchemas";
 
 import { useUnnestedValue } from "./useUnnestedValue";
 

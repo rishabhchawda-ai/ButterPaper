@@ -1,6 +1,6 @@
 import { DocumentAttributePostfixes } from "@arizeai/openinference-semantic-conventions";
 
-import type { TokenProps, ViewProps } from "@phoenix/components";
+import type { TokenProps, ViewProps } from "@butterpaper/components";
 import {
   Card,
   ErrorBoundary,
@@ -10,10 +10,10 @@ import {
   Icons,
   Token,
   View,
-} from "@phoenix/components";
-import { ConnectedMarkdownBlock } from "@phoenix/components/markdown";
-import type { AttributeDocument } from "@phoenix/openInference/tracing/types";
-import { numberFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components";
+import { ConnectedMarkdownBlock } from "@butterpaper/components/markdown";
+import type { AttributeDocument } from "@butterpaper/openInference/tracing/types";
+import { numberFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import type { DocumentAnnotation } from "./DocumentAnnotationItem";
 import { DocumentAnnotationsSection } from "./DocumentAnnotationsSection";

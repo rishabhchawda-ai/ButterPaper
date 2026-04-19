@@ -27,8 +27,8 @@ from opentelemetry.sdk.trace import ReadableSpan
 from opentelemetry.sdk.trace.export import SpanExportResult
 from strawberry.relay import GlobalID
 
-from phoenix.server.api.exceptions import Unauthorized
-from phoenix.server.api.input_types.UserRoleInput import UserRoleInput
+from butterpaper.server.api.exceptions import Unauthorized
+from butterpaper.server.api.input_types.UserRoleInput import UserRoleInput
 
 from .._helpers import (
     _ADMIN,

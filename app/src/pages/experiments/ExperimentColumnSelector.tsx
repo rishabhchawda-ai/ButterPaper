@@ -12,7 +12,7 @@ import {
   Popover,
   SelectChevronUpDownIcon,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const UN_HIDABLE_COLUMN_IDS = ["select", "name", "actions"];
 

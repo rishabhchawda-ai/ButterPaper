@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Text, View } from "@phoenix/components";
-import { useSequentialChartColors } from "@phoenix/components/chart";
+import { Text, View } from "@butterpaper/components";
+import { useSequentialChartColors } from "@butterpaper/components/chart";
 
 const colorGridCSS = css`
   display: grid;
@@ -189,7 +189,7 @@ These colors are designed to be accessible and provide good contrast for data vi
 ## Usage
 
 \`\`\`tsx
-import { useSequentialChartColors } from "@phoenix/components/chart";
+import { useSequentialChartColors } from "@butterpaper/components/chart";
 
 function MyChart() {
   const colors = useSequentialChartColors();

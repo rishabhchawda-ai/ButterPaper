@@ -8,8 +8,8 @@ import type {
 } from "react-resizable-panels";
 import { Panel, Separator } from "react-resizable-panels";
 
-import { Icon, Icons } from "@phoenix/components";
-import { compactResizeHandleCSS } from "@phoenix/components/resize";
+import { Icon, Icons } from "@butterpaper/components";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize";
 
 /**
  * A panel with a title that can be collapsed and expanded.

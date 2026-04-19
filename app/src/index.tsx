@@ -4,7 +4,7 @@ import { App } from "./App";
 
 /**
  * This is needed to support modulepreload in Vite when using a non HTML custom entrypoint (i.e., this file).
- * We do this because our index.html is served by the Phoenix server
+ * We do this because our index.html is served by the ButterPaper Analytics Engine
  * @see https://vitejs.dev/config/build-options#build-modulepreload
  */
 import "vite/modulepreload-polyfill";

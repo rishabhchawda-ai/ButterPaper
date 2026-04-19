@@ -6,9 +6,9 @@ import pytest
 from sqlalchemy import insert
 from strawberry.relay import GlobalID
 
-from phoenix.config import DEFAULT_PROJECT_NAME
-from phoenix.db import models
-from phoenix.server.types import DbSessionFactory
+from butterpaper.config import DEFAULT_PROJECT_NAME
+from butterpaper.db import models
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

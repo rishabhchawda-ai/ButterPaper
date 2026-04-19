@@ -7,7 +7,7 @@ from typing import TYPE_CHECKING, Any, Callable
 import httpx
 import pytest
 
-from phoenix.server.api.exceptions import Unauthorized
+from butterpaper.server.api.exceptions import Unauthorized
 
 from .._helpers import (
     _ADMIN,

@@ -3,8 +3,8 @@ import type { PreloadedQuery } from "react-relay";
 import { useParams, useSearchParams } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Loading } from "@phoenix/components";
-import type { ExperimentComparePageQueriesCompareGridQuery as ExperimentComparePageQueriesCompareGridQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesCompareGridQuery.graphql";
+import { Loading } from "@butterpaper/components";
+import type { ExperimentComparePageQueriesCompareGridQuery as ExperimentComparePageQueriesCompareGridQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesCompareGridQuery.graphql";
 
 import { ExperimentCompareTable } from "./ExperimentCompareTable";
 import { ExperimentRunFilterConditionProvider } from "./ExperimentRunFilterConditionContext";

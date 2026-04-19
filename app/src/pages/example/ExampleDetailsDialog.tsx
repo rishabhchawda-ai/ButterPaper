@@ -3,7 +3,7 @@ import { Suspense, useMemo, useState } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 import { Group, Panel, Separator } from "react-resizable-panels";
 
-import type { CardProps } from "@phoenix/components";
+import type { CardProps } from "@butterpaper/components";
 import {
   Button,
   Card,
@@ -23,17 +23,17 @@ import {
   SelectItem,
   SelectValue,
   View,
-} from "@phoenix/components";
-import { JSONBlock } from "@phoenix/components/code";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import { Skeleton } from "@phoenix/components/core/loading";
-import { DatasetSplits } from "@phoenix/components/datasetSplit/DatasetSplits";
-import { DynamicContent } from "@phoenix/components/DynamicContent";
-import { resizeHandleCSS } from "@phoenix/components/resize";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { AssignExamplesToSplitMenu } from "@phoenix/pages/examples/AssignExamplesToSplitMenu";
-import type { Mutable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import { JSONBlock } from "@butterpaper/components/code";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import { Skeleton } from "@butterpaper/components/core/loading";
+import { DatasetSplits } from "@butterpaper/components/datasetSplit/DatasetSplits";
+import { DynamicContent } from "@butterpaper/components/DynamicContent";
+import { resizeHandleCSS } from "@butterpaper/components/resize";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { AssignExamplesToSplitMenu } from "@butterpaper/pages/examples/AssignExamplesToSplitMenu";
+import type { Mutable } from "@butterpaper/typeUtils";
 
 import type { ExampleDetailsDialogQuery } from "./__generated__/ExampleDetailsDialogQuery.graphql";
 import { EditExampleButton } from "./EditExampleButton";

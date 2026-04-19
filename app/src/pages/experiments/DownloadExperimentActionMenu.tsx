@@ -6,9 +6,9 @@ import {
   MenuItem,
   MenuTrigger,
   Popover,
-} from "@phoenix/components";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 interface DownloadExperimentActionMenuProps {
   experimentId: string;
 }

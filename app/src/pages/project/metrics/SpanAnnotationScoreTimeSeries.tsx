@@ -11,24 +11,24 @@ import {
   YAxis,
 } from "recharts";
 
-import { Text } from "@phoenix/components";
+import { Text } from "@butterpaper/components";
 import {
   ChartTooltip,
   ChartTooltipItem,
   useBinInterval,
   useBinTimeTickFormatter,
-} from "@phoenix/components/chart";
+} from "@butterpaper/components/chart";
 import {
   defaultCartesianGridProps,
   defaultLegendProps,
   defaultXAxisProps,
   defaultYAxisProps,
-} from "@phoenix/components/chart/defaults";
-import { useTimeBinScale } from "@phoenix/hooks/useTimeBin";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { useUTCOffsetMinutes } from "@phoenix/hooks/useUTCOffsetMinutes";
-import { useWordColor } from "@phoenix/hooks/useWordColor";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components/chart/defaults";
+import { useTimeBinScale } from "@butterpaper/hooks/useTimeBin";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { useUTCOffsetMinutes } from "@butterpaper/hooks/useUTCOffsetMinutes";
+import { useWordColor } from "@butterpaper/hooks/useWordColor";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 import type { SpanAnnotationScoreTimeSeriesQuery } from "./__generated__/SpanAnnotationScoreTimeSeriesQuery.graphql";
 import type { ProjectMetricViewProps } from "./types";

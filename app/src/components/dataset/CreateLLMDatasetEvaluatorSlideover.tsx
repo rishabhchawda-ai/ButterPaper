@@ -3,33 +3,33 @@ import type { ModalOverlayProps } from "react-aria-components";
 import { graphql, useMutation } from "react-relay";
 import invariant from "tiny-invariant";
 
-import { Dialog } from "@phoenix/components/core/dialog";
-import { Loading } from "@phoenix/components/core/loading";
-import { Modal, ModalOverlay } from "@phoenix/components/core/overlay/Modal";
-import type { CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation } from "@phoenix/components/dataset/__generated__/CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation.graphql";
-import { EditLLMEvaluatorDialogContent } from "@phoenix/components/evaluators/EditLLMEvaluatorDialogContent";
-import { EvaluatorPlaygroundProvider } from "@phoenix/components/evaluators/EvaluatorPlaygroundProvider";
+import { Dialog } from "@butterpaper/components/core/dialog";
+import { Loading } from "@butterpaper/components/core/loading";
+import { Modal, ModalOverlay } from "@butterpaper/components/core/overlay/Modal";
+import type { CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation } from "@butterpaper/components/dataset/__generated__/CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation.graphql";
+import { EditLLMEvaluatorDialogContent } from "@butterpaper/components/evaluators/EditLLMEvaluatorDialogContent";
+import { EvaluatorPlaygroundProvider } from "@butterpaper/components/evaluators/EvaluatorPlaygroundProvider";
 import {
   createLLMEvaluatorPayload,
   getOutputConfigValidationErrors,
-} from "@phoenix/components/evaluators/utils";
-import { EvaluatorStoreProvider } from "@phoenix/contexts/EvaluatorContext";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
+} from "@butterpaper/components/evaluators/utils";
+import { EvaluatorStoreProvider } from "@butterpaper/contexts/EvaluatorContext";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
 import {
   usePlaygroundContext,
   usePlaygroundStore,
-} from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/contexts/PlaygroundContext";
 import {
   DEFAULT_LLM_EVALUATOR_STORE_VALUES,
   type EvaluatorStoreInstance,
   type EvaluatorStoreProps,
-} from "@phoenix/store/evaluatorStore";
-import type { ClassificationEvaluatorAnnotationConfig } from "@phoenix/types";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/store/evaluatorStore";
+import type { ClassificationEvaluatorAnnotationConfig } from "@butterpaper/types";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 import {
   convertPromptVersionMessagesToPlaygroundInstanceMessages,
   type PromptVersionMessageFragments,
-} from "@phoenix/utils/promptUtils";
+} from "@butterpaper/utils/promptUtils";
 
 export type CreateLLMDatasetEvaluatorInitialState = {
   name: string;

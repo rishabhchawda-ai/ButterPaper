@@ -11,15 +11,15 @@ from sqlalchemy import Select, func, literal, select
 from sqlalchemy.sql import CompoundSelect
 from typing_extensions import assert_never
 
-from phoenix.datetime_utils import normalize_datetime
-from phoenix.db import models
-from phoenix.db.helpers import (
+from butterpaper.datetime_utils import normalize_datetime
+from butterpaper.db import models
+from butterpaper.db.helpers import (
     SupportedSQLDialect,
     create_experiment_examples_snapshot_insert,
     date_trunc,
     get_dataset_example_revisions,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 fake = Faker()
 

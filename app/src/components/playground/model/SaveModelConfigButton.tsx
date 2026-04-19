@@ -1,11 +1,11 @@
 import { useCallback } from "react";
 
-import type { ButtonProps } from "@phoenix/components";
-import { Button, Tooltip, TooltipTrigger } from "@phoenix/components";
-import { ModelProviders } from "@phoenix/constants/generativeConstants";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
+import type { ButtonProps } from "@butterpaper/components";
+import { Button, Tooltip, TooltipTrigger } from "@butterpaper/components";
+import { ModelProviders } from "@butterpaper/constants/generativeConstants";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
 
 export type SaveModelConfigButtonProps = {
   /**

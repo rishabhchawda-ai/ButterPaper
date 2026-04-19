@@ -3,7 +3,7 @@ import type { Meta, StoryFn } from "@storybook/react";
 import type {
   DisclosureProps,
   DisclosureTriggerProps,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   Card,
   Disclosure,
@@ -13,7 +13,7 @@ import {
   DisclosureTrigger,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Layout/Disclosure",

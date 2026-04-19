@@ -24,28 +24,28 @@ import {
   Loading,
   Text,
   View,
-} from "@phoenix/components";
-import { AnnotationSummaryGroupTokens } from "@phoenix/components/annotation/AnnotationSummaryGroup";
-import { DynamicContent } from "@phoenix/components/DynamicContent";
-import { compactResizeHandleCSS } from "@phoenix/components/resize";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SpanCumulativeTokenCount } from "@phoenix/components/trace/SpanCumulativeTokenCount";
-import { TokenCosts } from "@phoenix/components/trace/TokenCosts";
-import { TokenCount } from "@phoenix/components/trace/TokenCount";
-import { TraceTokenCosts } from "@phoenix/components/trace/TraceTokenCosts";
+} from "@butterpaper/components";
+import { AnnotationSummaryGroupTokens } from "@butterpaper/components/annotation/AnnotationSummaryGroup";
+import { DynamicContent } from "@butterpaper/components/DynamicContent";
+import { compactResizeHandleCSS } from "@butterpaper/components/resize";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SpanCumulativeTokenCount } from "@butterpaper/components/trace/SpanCumulativeTokenCount";
+import { TokenCosts } from "@butterpaper/components/trace/TokenCosts";
+import { TokenCount } from "@butterpaper/components/trace/TokenCount";
+import { TraceTokenCosts } from "@butterpaper/components/trace/TraceTokenCosts";
 import {
   SELECTED_SPAN_NODE_ID_PARAM,
   SELECTED_TRACE_ID_PARAM,
-} from "@phoenix/constants/searchParams";
-import { useTimeFormatters } from "@phoenix/hooks";
-import { useChatMessageStyles } from "@phoenix/hooks/useChatMessageStyles";
+} from "@butterpaper/constants/searchParams";
+import { useTimeFormatters } from "@butterpaper/hooks";
+import { useChatMessageStyles } from "@butterpaper/hooks/useChatMessageStyles";
 import type {
   SessionDetailsTraceList_traces$data,
   SessionDetailsTraceList_traces$key,
-} from "@phoenix/pages/trace/__generated__/SessionDetailsTraceList_traces.graphql";
-import { SESSION_DETAILS_PAGE_SIZE } from "@phoenix/pages/trace/constants";
-import { isStringKeyedObject } from "@phoenix/typeUtils";
-import { safelyParseJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/pages/trace/__generated__/SessionDetailsTraceList_traces.graphql";
+import { SESSION_DETAILS_PAGE_SIZE } from "@butterpaper/pages/trace/constants";
+import { isStringKeyedObject } from "@butterpaper/typeUtils";
+import { safelyParseJSON } from "@butterpaper/utils/jsonUtils";
 
 import { EditSpanAnnotationsButton } from "./EditSpanAnnotationsButton";
 

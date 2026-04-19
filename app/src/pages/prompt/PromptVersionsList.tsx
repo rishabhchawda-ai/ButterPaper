@@ -2,7 +2,7 @@ import { css } from "@emotion/react";
 import { graphql, useFragment } from "react-relay";
 import { Link } from "react-router";
 
-import { Flex, View } from "@phoenix/components";
+import { Flex, View } from "@butterpaper/components";
 
 import type {
   PromptVersionsList__main$data,

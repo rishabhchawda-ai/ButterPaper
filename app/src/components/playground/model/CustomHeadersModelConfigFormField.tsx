@@ -2,15 +2,15 @@ import { css } from "@emotion/react";
 import type { JSONSchema7 } from "json-schema";
 import { useCallback, useEffect, useState } from "react";
 
-import { Label, Text } from "@phoenix/components";
-import { CodeWrap, JSONEditor } from "@phoenix/components/code";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { Label, Text } from "@butterpaper/components";
+import { CodeWrap, JSONEditor } from "@butterpaper/components/code";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 import {
   httpHeadersJSONSchema,
   stringToHttpHeadersSchema,
-} from "@phoenix/schemas/httpHeadersSchema";
-import type { PlaygroundNormalizedInstance } from "@phoenix/store";
+} from "@butterpaper/schemas/httpHeadersSchema";
+import type { PlaygroundNormalizedInstance } from "@butterpaper/store";
 /**
  * Format headers object for JSON editor with proper indentation and empty state handling
  */

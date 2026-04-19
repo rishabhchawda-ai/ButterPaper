@@ -5,7 +5,7 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import type { EditExampleDialogProps } from "./EditExampleDialog";
 import { EditExampleDialog } from "./EditExampleDialog";

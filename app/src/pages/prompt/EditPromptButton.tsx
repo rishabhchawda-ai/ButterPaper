@@ -21,11 +21,11 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
-import { CodeEditorFieldWrapper, JSONEditor } from "@phoenix/components/code";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
-import { isJSONObjectString } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/components";
+import { CodeEditorFieldWrapper, JSONEditor } from "@butterpaper/components/code";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
+import { isJSONObjectString } from "@butterpaper/utils/jsonUtils";
 
 import type { EditPromptButton_data$key } from "./__generated__/EditPromptButton_data.graphql";
 import type { EditPromptButtonPatchPromptMutation } from "./__generated__/EditPromptButtonPatchPromptMutation.graphql";

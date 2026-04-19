@@ -8,15 +8,15 @@
     "build": "pnpm run build:relay && vite build",
     "build-storybook": "storybook build",
     "build:relay": "relay-compiler",
-    "build:static": "cpy ./static ../src/phoenix/server",
+    "build:static": "cpy ./static ../src/butterpaper/server",
     "chromatic": "source ./.env && npx chromatic",
     "dev": "pnpm run ensure:env && mprocs",
     "dev:embeddings": "pnpm run dev:server:embeddings & pnpm run build:static && pnpm run build:relay && source ./.env && vite",
     "dev:offline": "pnpm run dev:server:offline & pnpm run build:static && pnpm run build:relay && source ./.env && vite",
-    "dev:server": "source ./.env && uv run python -Xfrozen_modules=off -m debugpy --listen ${DEBUGPY_PORT:-5678} -m phoenix.server.main serve --dev --debug --dev-vite-port ${VITE_PORT:-5173}",
+    "dev:server": "source ./.env && uv run python -Xfrozen_modules=off -m debugpy --listen ${DEBUGPY_PORT:-5678} -m butterpaper.server.main serve --dev --debug --dev-vite-port ${VITE_PORT:-5173}",
     "dev:server:embeddings": "pnpm dev:server --with-fixture=fashion_mnist",
     "dev:server:init": "pnpm dev:server --with-trace-fixtures=llama_index_rag --with-projects=SESSIONS-DEMO --force-fixture-ingestion",
-    "dev:server:offline": "python -m phoenix.server.main serve --dev --debug --dev-vite-port ${VITE_PORT:-5173}",
+    "dev:server:offline": "python -m butterpaper.server.main serve --dev --debug --dev-vite-port ${VITE_PORT:-5173}",
     "dev:server:test": "node ./tests/utils/testServer.mjs",
     "dev:ui": "source ./.env && pnpm run build:static && pnpm run build:relay && vite",
     "ensure:env": "test -f .env || printf 'export PHOENIX_TELEMETRY_ENABLED=False\nexport PHOENIX_DANGEROUSLY_ENABLE_AGENTS=True\n' > .env",
@@ -28,7 +28,7 @@
     "pretest:e2e": "pnpm build",
     "pretest:e2e:ui": "pnpm build",
     "prod": "pnpm run build:static && pnpm run build && pnpm run prod:server",
-    "prod:server": "source ./.env && uv run phoenix serve",
+    "prod:server": "source ./.env && uv run butterpaper serve",
     "storybook": "storybook dev -p 6007",
     "test": "vitest run",
     "test:e2e": "playwright test",
@@ -173,8 +173,12 @@
       "js-yaml@<4.1.1": ">=4.1.1"
     },
     "onlyBuiltDependencies": [
-      "esbuild"
+      "@mongodb-js/zstd",
+      "esbuild",
+      "node-liblzma",
+      "protobufjs"
     ]
   },
   "url": "https://github.com/Arize-ai/phoenix/issues"
 }
+

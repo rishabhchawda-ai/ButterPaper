@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import type { Meta } from "@storybook/react";
 
-import type { TextProps } from "@phoenix/components";
-import { Flex, Text } from "@phoenix/components";
+import type { TextProps } from "@butterpaper/components";
+import { Flex, Text } from "@butterpaper/components";
 
 import { GLOBAL_COLORS } from "./constants/colorConstants";
 

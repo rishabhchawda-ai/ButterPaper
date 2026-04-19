@@ -15,13 +15,13 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import { AnnotationConfigDialog } from "@phoenix/components/annotation/AnnotationConfigDialog";
-import { AnnotationConfigTable } from "@phoenix/pages/settings/AnnotationConfigTable";
-import type { SettingsAnnotationsPageLoaderType } from "@phoenix/pages/settings/settingsAnnotationsPageLoader";
-import { settingsAnnotationsPageLoaderGql } from "@phoenix/pages/settings/settingsAnnotationsPageLoader";
-import type { AnnotationConfig } from "@phoenix/pages/settings/types";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components";
+import { AnnotationConfigDialog } from "@butterpaper/components/annotation/AnnotationConfigDialog";
+import { AnnotationConfigTable } from "@butterpaper/pages/settings/AnnotationConfigTable";
+import type { SettingsAnnotationsPageLoaderType } from "@butterpaper/pages/settings/settingsAnnotationsPageLoader";
+import { settingsAnnotationsPageLoaderGql } from "@butterpaper/pages/settings/settingsAnnotationsPageLoader";
+import type { AnnotationConfig } from "@butterpaper/pages/settings/types";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { SettingsAnnotationsPageFragment$key } from "./__generated__/SettingsAnnotationsPageFragment.graphql";
 

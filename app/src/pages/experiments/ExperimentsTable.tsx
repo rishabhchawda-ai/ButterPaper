@@ -31,50 +31,50 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { AnnotationColorSwatch } from "@phoenix/components/annotation";
-import { CopyToClipboardButton } from "@phoenix/components/core/copy/CopyToClipboardButton";
-import { DebouncedSearch } from "@phoenix/components/core/field/DebouncedSearch";
-import { ProgressCircle } from "@phoenix/components/core/progress";
+} from "@butterpaper/components";
+import { AnnotationColorSwatch } from "@butterpaper/components/annotation";
+import { CopyToClipboardButton } from "@butterpaper/components/core/copy/CopyToClipboardButton";
+import { DebouncedSearch } from "@butterpaper/components/core/field/DebouncedSearch";
+import { ProgressCircle } from "@butterpaper/components/core/progress";
 import {
   RichTooltipActions,
   RichTooltipDescription,
   RichTooltipTitle,
-} from "@phoenix/components/core/tooltip";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+} from "@butterpaper/components/core/tooltip";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 import {
   ExperimentStatus,
   ExperimentTokenCount,
   SequenceNumberToken,
-} from "@phoenix/components/experiment";
-import { ExperimentActionMenu } from "@phoenix/components/experiment/ExperimentActionMenu";
-import { ExperimentTokenCosts } from "@phoenix/components/experiment/ExperimentTokenCosts";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
+} from "@butterpaper/components/experiment";
+import { ExperimentActionMenu } from "@butterpaper/components/experiment/ExperimentActionMenu";
+import { ExperimentTokenCosts } from "@butterpaper/components/experiment/ExperimentTokenCosts";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
 import {
   CompactJSONCell,
   IntCell,
   LoadMoreRow,
-} from "@phoenix/components/table";
-import { CellWithControlsWrap } from "@phoenix/components/table/CellWithControlsWrap";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
+} from "@butterpaper/components/table";
+import { CellWithControlsWrap } from "@butterpaper/components/table/CellWithControlsWrap";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
 import {
   getCommonPinningStyles,
   selectableTableCSS,
-} from "@phoenix/components/table/styles";
-import { TextCell } from "@phoenix/components/table/TextCell";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { usePersistedState } from "@phoenix/hooks";
-import { useInterval } from "@phoenix/hooks/useInterval";
-import { useWordColor } from "@phoenix/hooks/useWordColor";
-import { calculateAnnotationScorePercentile } from "@phoenix/pages/experiment/utils";
+} from "@butterpaper/components/table/styles";
+import { TextCell } from "@butterpaper/components/table/TextCell";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { usePersistedState } from "@butterpaper/hooks";
+import { useInterval } from "@butterpaper/hooks/useInterval";
+import { useWordColor } from "@butterpaper/hooks/useWordColor";
+import { calculateAnnotationScorePercentile } from "@butterpaper/pages/experiment/utils";
 import {
   floatFormatter,
   formatPercent,
   intFormatter,
-} from "@phoenix/utils/numberFormatUtils";
-import { makeSafeColumnId } from "@phoenix/utils/tableUtils";
+} from "@butterpaper/utils/numberFormatUtils";
+import { makeSafeColumnId } from "@butterpaper/utils/tableUtils";
 
 import type {
   ExperimentsTableFragment$data,
@@ -245,14 +245,14 @@ export function ExperimentsTable({
     );
   const [columnVisibility, setColumnVisibility] = usePersistedState<
     Record<string, boolean>
-  >(`phoenix-experiments-column-visibility-${data.id}`, {
+  >(`ButterPaper-experiments-column-visibility-${data.id}`, {
     id: false,
     experimentJobStatus: false,
     experimentJobProgress: false,
   });
   const [columnSizing, setColumnSizing] = usePersistedState<
     Record<string, number>
-  >(`phoenix-experiments-column-sizing-${data.id}`, {});
+  >(`ButterPaper-experiments-column-sizing-${data.id}`, {});
 
   const tableData = useMemo(
     () =>

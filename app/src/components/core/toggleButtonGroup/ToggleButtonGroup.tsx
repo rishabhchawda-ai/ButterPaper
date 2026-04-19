@@ -4,12 +4,12 @@ import {
   type ToggleButtonGroupProps as AriaToggleButtonGroupProps,
 } from "react-aria-components";
 
-import { SizeProvider } from "@phoenix/components/core/contexts/SizeContext";
+import { SizeProvider } from "@butterpaper/components/core/contexts/SizeContext";
 import type {
   SizingProps,
   StylableProps,
-} from "@phoenix/components/core/types";
-import { classNames } from "@phoenix/utils/classNames";
+} from "@butterpaper/components/core/types";
+import { classNames } from "@butterpaper/utils/classNames";
 
 const baseToggleButtonGroupCSS = css(`
   position: relative;

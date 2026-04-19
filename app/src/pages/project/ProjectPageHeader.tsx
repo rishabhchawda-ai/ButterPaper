@@ -13,12 +13,12 @@ import {
   TooltipArrow,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { useCategoryChartColors } from "@phoenix/components/chart/colors";
-import { RichTokenBreakdown } from "@phoenix/components/RichTokenCostBreakdown";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { costFormatter, intFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components";
+import { useCategoryChartColors } from "@butterpaper/components/chart/colors";
+import { RichTokenBreakdown } from "@butterpaper/components/RichTokenCostBreakdown";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { costFormatter, intFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import type { ProjectPageHeader_stats$key } from "./__generated__/ProjectPageHeader_stats.graphql";
 import type { ProjectPageHeaderQuery } from "./__generated__/ProjectPageHeaderQuery.graphql";

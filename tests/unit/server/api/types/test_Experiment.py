@@ -5,10 +5,10 @@ from typing import Any
 import pytest
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.types.Experiment import Experiment
-from phoenix.server.api.types.pagination import Cursor, CursorSortColumn, CursorSortColumnDataType
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.types.Experiment import Experiment
+from butterpaper.server.api.types.pagination import Cursor, CursorSortColumn, CursorSortColumnDataType
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

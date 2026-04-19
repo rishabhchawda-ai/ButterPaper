@@ -7,7 +7,7 @@ import {
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { DatasetHistoryDialog } from "./DatasetHistoryDialog";
 

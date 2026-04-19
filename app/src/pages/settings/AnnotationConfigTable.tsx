@@ -23,15 +23,15 @@ import {
   TooltipArrow,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components";
-import { AnnotationLabel } from "@phoenix/components/annotation";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import type { AnnotationConfigTableFragment$key } from "@phoenix/pages/settings/__generated__/AnnotationConfigTableFragment.graphql";
-import { AnnotationConfigSelectionToolbar } from "@phoenix/pages/settings/AnnotationConfigSelectionToolbar";
-import type { AnnotationConfig } from "@phoenix/pages/settings/types";
+} from "@butterpaper/components";
+import { AnnotationLabel } from "@butterpaper/components/annotation";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import type { AnnotationConfigTableFragment$key } from "@butterpaper/pages/settings/__generated__/AnnotationConfigTableFragment.graphql";
+import { AnnotationConfigSelectionToolbar } from "@butterpaper/pages/settings/AnnotationConfigSelectionToolbar";
+import type { AnnotationConfig } from "@butterpaper/pages/settings/types";
 
 const columns = [
   {

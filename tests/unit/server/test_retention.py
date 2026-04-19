@@ -9,17 +9,17 @@ import sqlalchemy as sa
 from sqlalchemy import func
 from starlette.types import ASGIApp
 
-from phoenix.db import models
-from phoenix.db.constants import DEFAULT_PROJECT_TRACE_RETENTION_POLICY_ID
-from phoenix.db.types.trace_retention import (
+from butterpaper.db import models
+from butterpaper.db.constants import DEFAULT_PROJECT_TRACE_RETENTION_POLICY_ID
+from butterpaper.db.types.trace_retention import (
     MaxCountRule,
     MaxDaysOrCountRule,
     MaxDaysRule,
     TraceRetentionCronExpression,
     TraceRetentionRule,
 )
-from phoenix.server.retention import TraceDataSweeper
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.retention import TraceDataSweeper
+from butterpaper.server.types import DbSessionFactory
 
 
 class TestTraceDataSweeper:

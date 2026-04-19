@@ -22,10 +22,10 @@ from alembic.config import Config
 from sqlalchemy import Connection, select, text
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker
 
-from phoenix.db import models
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db import models
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptChatTemplate,
     PromptOpenAIInvocationParameters,
     PromptOpenAIInvocationParametersContent,

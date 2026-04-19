@@ -43,38 +43,38 @@ import {
   ProgressBar,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   AnnotationColorSwatch,
   type AnnotationConfig,
   getPositiveOptimizationFromConfig,
-} from "@phoenix/components/annotation";
-import { JSONText } from "@phoenix/components/code/JSONText";
+} from "@butterpaper/components/annotation";
+import { JSONText } from "@butterpaper/components/code/JSONText";
 import {
   RichTooltip,
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components/core/tooltip";
-import { LineClamp } from "@phoenix/components/core/utility/LineClamp";
-import { useExperimentColors } from "@phoenix/components/experiment";
-import { borderedTableCSS, tableCSS } from "@phoenix/components/table/styles";
-import type { ExperimentCompareListPageQuery } from "@phoenix/pages/experiment/__generated__/ExperimentCompareListPageQuery.graphql";
-import type { ExperimentComparePageQueriesCompareListQuery as ExperimentComparePageQueriesCompareListQueryType } from "@phoenix/pages/experiment/__generated__/ExperimentComparePageQueriesCompareListQuery.graphql";
-import { ExperimentCompareDetailsDialog } from "@phoenix/pages/experiment/ExperimentCompareDetailsDialog";
-import { ExperimentComparePageQueriesCompareListQuery } from "@phoenix/pages/experiment/ExperimentComparePageQueries";
-import { TraceDetailsDialog } from "@phoenix/pages/experiment/TraceDetailsDialog";
-import { isObject } from "@phoenix/typeUtils";
-import { datasetEvaluatorsToAnnotationConfigs } from "@phoenix/utils/datasetEvaluatorUtils";
+} from "@butterpaper/components/core/tooltip";
+import { LineClamp } from "@butterpaper/components/core/utility/LineClamp";
+import { useExperimentColors } from "@butterpaper/components/experiment";
+import { borderedTableCSS, tableCSS } from "@butterpaper/components/table/styles";
+import type { ExperimentCompareListPageQuery } from "@butterpaper/pages/experiment/__generated__/ExperimentCompareListPageQuery.graphql";
+import type { ExperimentComparePageQueriesCompareListQuery as ExperimentComparePageQueriesCompareListQueryType } from "@butterpaper/pages/experiment/__generated__/ExperimentComparePageQueriesCompareListQuery.graphql";
+import { ExperimentCompareDetailsDialog } from "@butterpaper/pages/experiment/ExperimentCompareDetailsDialog";
+import { ExperimentComparePageQueriesCompareListQuery } from "@butterpaper/pages/experiment/ExperimentComparePageQueries";
+import { TraceDetailsDialog } from "@butterpaper/pages/experiment/TraceDetailsDialog";
+import { isObject } from "@butterpaper/typeUtils";
+import { datasetEvaluatorsToAnnotationConfigs } from "@butterpaper/utils/datasetEvaluatorUtils";
 import {
   costFormatter,
   floatFormatter,
   intFormatter,
   latencyMsFormatter,
   numberFormatter,
-} from "@phoenix/utils/numberFormatUtils";
-import { makeSafeColumnId } from "@phoenix/utils/tableUtils";
+} from "@butterpaper/utils/numberFormatUtils";
+import { makeSafeColumnId } from "@butterpaper/utils/tableUtils";
 
 import type {
   ExperimentCompareListPage_aggregateData$data,

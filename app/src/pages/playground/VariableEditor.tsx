@@ -3,10 +3,10 @@ import { githubDark, githubLight } from "@uiw/codemirror-theme-github";
 import type { BasicSetupOptions } from "@uiw/react-codemirror";
 import ReactCodeMirror, { EditorView, keymap } from "@uiw/react-codemirror";
 
-import { Label } from "@phoenix/components";
-import { CodeWrap } from "@phoenix/components/code";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { useTheme } from "@phoenix/contexts";
+import { Label } from "@butterpaper/components";
+import { CodeWrap } from "@butterpaper/components/code";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { useTheme } from "@butterpaper/contexts";
 
 type VariableEditorProps = {
   label?: string;

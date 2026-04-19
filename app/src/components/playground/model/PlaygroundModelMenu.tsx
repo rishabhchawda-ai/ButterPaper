@@ -1,9 +1,9 @@
 import { useCallback } from "react";
 
-import type { ModelMenuValue } from "@phoenix/components/generative";
-import { ModelMenu } from "@phoenix/components/generative";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
+import type { ModelMenuValue } from "@butterpaper/components/generative";
+import { ModelMenu } from "@butterpaper/components/generative";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
 
 export type PlaygroundModelMenuProps = {
   /**

@@ -1,21 +1,21 @@
 import type { JSONSchema7 } from "json-schema";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import { JSONEditor } from "@phoenix/components/code";
+import { JSONEditor } from "@butterpaper/components/code";
 import {
   usePlaygroundContext,
   usePlaygroundStore,
-} from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/contexts/PlaygroundContext";
 import {
   anthropicToolCallsJSONSchema,
   awsToolCallsJSONSchema,
   openAIToolCallsJSONSchema,
-} from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/toolCallSchemas";
 import {
   selectPlaygroundInstance,
   selectPlaygroundInstanceMessage,
-} from "@phoenix/store/playground/selectors";
-import { isJSONString, safelyParseJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/store/playground/selectors";
+import { isJSONString, safelyParseJSON } from "@butterpaper/utils/jsonUtils";
 
 /**
  * Editor for message tool calls

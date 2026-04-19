@@ -6,7 +6,7 @@ import {
   ModalOverlay as AriaModalOverlay,
 } from "react-aria-components";
 
-import { classNames } from "@phoenix/utils/classNames";
+import { classNames } from "@butterpaper/utils/classNames";
 
 const modalSlideover = keyframes`
   from {

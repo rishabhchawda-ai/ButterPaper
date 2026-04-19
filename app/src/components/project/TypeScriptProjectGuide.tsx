@@ -10,15 +10,15 @@ import {
   Tabs,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   GenerateAPIKeyButton,
   IsAdmin,
   IsAuthenticated,
-} from "@phoenix/components/auth";
-import { BashBlockWithCopy } from "@phoenix/components/code/BashBlockWithCopy";
-import { CodeWrap } from "@phoenix/components/code/CodeWrap";
-import { PackageManagerCommandBlock } from "@phoenix/components/code/PackageManagerCommandBlock";
+} from "@butterpaper/components/auth";
+import { BashBlockWithCopy } from "@butterpaper/components/code/BashBlockWithCopy";
+import { CodeWrap } from "@butterpaper/components/code/CodeWrap";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code/PackageManagerCommandBlock";
 
 import { TypeScriptBlockWithCopy } from "../code/TypeScriptBlockWithCopy";
 import { IS_HOSTED_DEPLOYMENT } from "./hosting";
@@ -38,11 +38,11 @@ type PythonProjectGuideProps = {
   projectName?: string;
 };
 
-const PHOENIX_OTEL_DOC_LINK =
-  "https://arize.com/docs/phoenix/tracing/how-to-tracing/setup-tracing";
+const ButterPaper_OTEL_DOC_LINK =
+  "https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/setup-tracing";
 
 const getAutoInstrumentationCode = (projectName: string) => {
-  return `import { register } from '@arizeai/phoenix-otel';
+  return `import { register } from '@ButterPaperai/ButterPaper-otel';
 import { OpenAIInstrumentation } from '@arizeai/openinference-instrumentation-openai';
 
 register({
@@ -55,7 +55,7 @@ register({
 
 const getOpenAIInstrumentationCode = (projectName: string) => {
   return `// instrumentation.ts
-import { register, registerInstrumentations } from '@arizeai/phoenix-otel';
+import { register, registerInstrumentations } from '@ButterPaperai/ButterPaper-otel';
 import OpenAI from 'openai';
 import { OpenAIInstrumentation } from '@arizeai/openinference-instrumentation-openai';
 
@@ -78,7 +78,7 @@ export function TypeScriptProjectGuide(props: PythonProjectGuideProps) {
   const isAuthEnabled = window.Config.authenticationEnabled;
   const [generatedApiKey, setGeneratedApiKey] = useState<string | null>(null);
   const isHosted = IS_HOSTED_DEPLOYMENT;
-  const phoenixOtelEnvVars = getEnvironmentVariables({
+  const ButterPaperOtelEnvVars = getEnvironmentVariables({
     isAuthEnabled,
     isHosted,
     apiKey: generatedApiKey ?? undefined,
@@ -87,25 +87,25 @@ export function TypeScriptProjectGuide(props: PythonProjectGuideProps) {
     <div>
       <View paddingTop="size-200" paddingBottom="size-100">
         <Heading level={2} weight="heavy">
-          Install Phoenix OpenTelemetry
+          Install ButterPaper OpenTelemetry
         </Heading>
       </View>
       <View paddingBottom="size-100">
         <Text>
           Install the{" "}
-          <ExternalLink href="https://www.npmjs.com/package/@arizeai/phoenix-otel">
-            @arizeai/phoenix-otel
+          <ExternalLink href="https://www.npmjs.com/package/@ButterPaperai/ButterPaper-otel">
+            @ButterPaperai/ButterPaper-otel
           </ExternalLink>{" "}
           package, a lightweight wrapper around{" "}
-          <ExternalLink href={PHOENIX_OTEL_DOC_LINK}>
+          <ExternalLink href={ButterPaper_OTEL_DOC_LINK}>
             OpenTelemetry
           </ExternalLink>{" "}
-          that simplifies sending traces to Phoenix.
+          that simplifies sending traces to ButterPaper.
         </Text>
       </View>
       <PackageManagerCommandBlock
         language="TypeScript"
-        packages={["@arizeai/phoenix-otel"]}
+        packages={["@ButterPaperai/ButterPaper-otel"]}
       />
 
       <View paddingY="size-100">
@@ -161,7 +161,7 @@ export function TypeScriptProjectGuide(props: PythonProjectGuideProps) {
           gap="size-100"
         >
           <Text>
-            Alternatively, you can configure Phoenix using environment
+            Alternatively, you can configure ButterPaper using environment
             variables:
           </Text>
           {isAuthEnabled && !generatedApiKey ? (
@@ -175,7 +175,7 @@ export function TypeScriptProjectGuide(props: PythonProjectGuideProps) {
         </Flex>
       </View>
       <CodeWrap>
-        <BashBlockWithCopy value={phoenixOtelEnvVars} />
+        <BashBlockWithCopy value={ButterPaperOtelEnvVars} />
       </CodeWrap>
       <View paddingTop="size-200" paddingBottom="size-100">
         <Heading level={2} weight="heavy">
@@ -205,7 +205,7 @@ export function TypeScriptProjectGuide(props: PythonProjectGuideProps) {
               </View>
               <Text>
                 For more integrations, checkout our{" "}
-                <ExternalLink href="https://arize.com/docs/phoenix/tracing/integrations-tracing">
+                <ExternalLink href="https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing">
                   comprehensive guide
                 </ExternalLink>
               </Text>

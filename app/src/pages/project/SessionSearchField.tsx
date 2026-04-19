@@ -3,8 +3,8 @@ import { githubDark, githubLight } from "@uiw/codemirror-theme-github";
 import CodeMirror, { type BasicSetupOptions } from "@uiw/react-codemirror";
 import { useState } from "react";
 
-import { Flex, Icon, Icons } from "@phoenix/components";
-import { useTheme } from "@phoenix/contexts";
+import { Flex, Icon, Icons } from "@butterpaper/components";
+import { useTheme } from "@butterpaper/contexts";
 
 import { useSessionSearchContext } from "./SessionSearchContext";
 const codeMirrorCSS = css`

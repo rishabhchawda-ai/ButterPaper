@@ -7,16 +7,16 @@ from typing import Iterator, Literal, Optional, Union, cast
 import httpx
 import pytest
 import smtpdfix
-from phoenix.client.__generated__ import v1
+from butterpaper.client.__generated__ import v1
 from typing_extensions import assert_never
 
-from phoenix.auth import (
+from butterpaper.auth import (
     DEFAULT_ADMIN_EMAIL,
     DEFAULT_ADMIN_USERNAME,
     DEFAULT_SYSTEM_EMAIL,
     DEFAULT_SYSTEM_USERNAME,
 )
-from phoenix.server.api.routers.v1.users import DEFAULT_PAGINATION_PAGE_LIMIT
+from butterpaper.server.api.routers.v1.users import DEFAULT_PAGINATION_PAGE_LIMIT
 
 from .._helpers import _AppInfo, _httpx_client, _log_in
 

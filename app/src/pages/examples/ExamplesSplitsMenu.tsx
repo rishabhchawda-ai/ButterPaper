@@ -1,7 +1,7 @@
 import { Suspense, useMemo } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Autocomplete,
   Button,
@@ -18,10 +18,10 @@ import {
   SearchField,
   Token,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import type { ExamplesSplitsMenuQuery } from "@phoenix/pages/examples/__generated__/ExamplesSplitsMenuQuery.graphql";
-import type { Mutable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import type { ExamplesSplitsMenuQuery } from "@butterpaper/pages/examples/__generated__/ExamplesSplitsMenuQuery.graphql";
+import type { Mutable } from "@butterpaper/typeUtils";
 
 type ExamplesSplitsMenuProps = {
   onSelectionChange: (splitIds: string[]) => void;

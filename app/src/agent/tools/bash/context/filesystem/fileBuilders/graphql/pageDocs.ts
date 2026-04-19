@@ -1,5 +1,5 @@
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
-import type { AgentPageContext } from "@phoenix/agent/tools/bash/context/pageContextTypes";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
+import type { AgentPageContext } from "@butterpaper/agent/tools/bash/context/pageContextTypes";
 
 import { formatJsonBlock } from "./shared";
 
@@ -37,9 +37,9 @@ Use this file for initial orientation.
 - search params: ${formatJsonBlock(pageContext.searchParams)}
 
 Helpful files:
-- ${PHOENIX_ROOT}/page-context.json
-- ${PHOENIX_ROOT}/graphql/current-page.md
-- ${PHOENIX_ROOT}/graphql/README.md
+- ${ButterPaper_ROOT}/page-context.json
+- ${ButterPaper_ROOT}/graphql/current-page.md
+- ${ButterPaper_ROOT}/graphql/README.md
 
 Relevant recipe files:
 ${recipePaths.length > 0 ? recipePaths.map((path) => `- ${path}`).join("\n") : "- (none)"}

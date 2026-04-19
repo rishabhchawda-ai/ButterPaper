@@ -16,10 +16,10 @@ import {
   Text,
   Tooltip,
   TooltipTrigger,
-} from "@phoenix/components";
-import { GitHubStarCount } from "@phoenix/components/nav/GitHubStarCount";
-import { isProviderThemeMode, useTheme, useViewer } from "@phoenix/contexts";
-import { assertUnreachable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import { GitHubStarCount } from "@butterpaper/components/nav/GitHubStarCount";
+import { isProviderThemeMode, useTheme, useViewer } from "@butterpaper/contexts";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import { Logo, LogoText } from "./Logo";
 
@@ -160,7 +160,7 @@ function ExternalLink(props: {
 export function DocsLink({ isExpanded }: { isExpanded: boolean }) {
   return (
     <ExternalLink
-      href="https://arize.com/docs/phoenix"
+      href="https://ButterPaper.com/docs/ButterPaper"
       leadingVisual={<Icon svg={<Icons.BookOutline />} />}
       text="Documentation"
       isExpanded={isExpanded}
@@ -171,7 +171,7 @@ export function DocsLink({ isExpanded }: { isExpanded: boolean }) {
 export function GitHubLink({ isExpanded }: { isExpanded: boolean }) {
   return (
     <ExternalLink
-      href="https://github.com/Arize-ai/phoenix"
+      href="https://github.com/ButterPaper/ButterPaper"
       leadingVisual={<Icon svg={<Icons.GitHub />} />}
       trailingVisual={<GitHubStarCount />}
       text="Star on GitHub"

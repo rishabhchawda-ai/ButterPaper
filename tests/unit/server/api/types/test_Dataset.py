@@ -7,24 +7,24 @@ import pytest
 from sqlalchemy import insert
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.types.annotation_configs import (
     CategoricalAnnotationValue,
     CategoricalOutputConfig,
     OptimizationDirection,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptOpenAIInvocationParameters,
     PromptOpenAIInvocationParametersContent,
     PromptStringTemplate,
     PromptTemplateFormat,
     PromptTemplateType,
 )
-from phoenix.server.api.types.Experiment import Experiment
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.api.types.Experiment import Experiment
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

@@ -1,7 +1,7 @@
 import type { StoryObj, Meta, StoryFn } from "@storybook/react";
 import { fn } from "storybook/test";
 
-import type { SearchFieldProps } from "@phoenix/components";
+import type { SearchFieldProps } from "@butterpaper/components";
 import {
   FieldError,
   Flex,
@@ -9,8 +9,8 @@ import {
   Label,
   SearchField,
   Text,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
 
 const meta: Meta = {
   title: "Core/Forms/Search Field",

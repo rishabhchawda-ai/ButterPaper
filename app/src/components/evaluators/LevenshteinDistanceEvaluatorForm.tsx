@@ -1,15 +1,15 @@
 import { useCallback, useEffect, useState } from "react";
 import { Controller, useForm } from "react-hook-form";
 
-import { Flex, Label, Switch, Text } from "@phoenix/components";
-import { BuiltInEvaluatorOutputConfig } from "@phoenix/components/evaluators/BuiltInEvaluatorOutputConfig";
-import { useFlattenedEvaluatorInputKeys } from "@phoenix/components/evaluators/EvaluatorInputMapping";
-import { LevenshteinDistanceEvaluatorCodeBlock } from "@phoenix/components/evaluators/LevenshteinDistanceEvaluatorCodeBlock";
-import { SwitchableEvaluatorInput } from "@phoenix/components/evaluators/SwitchableEvaluatorInput";
+import { Flex, Label, Switch, Text } from "@butterpaper/components";
+import { BuiltInEvaluatorOutputConfig } from "@butterpaper/components/evaluators/BuiltInEvaluatorOutputConfig";
+import { useFlattenedEvaluatorInputKeys } from "@butterpaper/components/evaluators/EvaluatorInputMapping";
+import { LevenshteinDistanceEvaluatorCodeBlock } from "@butterpaper/components/evaluators/LevenshteinDistanceEvaluatorCodeBlock";
+import { SwitchableEvaluatorInput } from "@butterpaper/components/evaluators/SwitchableEvaluatorInput";
 import {
   useEvaluatorStore,
   useEvaluatorStoreInstance,
-} from "@phoenix/contexts/EvaluatorContext/useEvaluatorStore";
+} from "@butterpaper/contexts/EvaluatorContext/useEvaluatorStore";
 
 const useLevenshteinDistanceEvaluatorForm = () => {
   const store = useEvaluatorStoreInstance();

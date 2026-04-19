@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { TimeFieldProps, TimeValue } from "@phoenix/components";
-import { DateInput, DateSegment, Label, TimeField } from "@phoenix/components";
+import type { TimeFieldProps, TimeValue } from "@butterpaper/components";
+import { DateInput, DateSegment, Label, TimeField } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Time Field",

@@ -10,16 +10,16 @@ import type { ReactNode } from "react";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { ConnectionHandler, graphql, usePaginationFragment } from "react-relay";
 
-import { Flex, Icon, Icons, Modal, ModalOverlay } from "@phoenix/components";
-import { RoleSelect } from "@phoenix/components/settings/RoleSelect";
-import { LoadMoreRow } from "@phoenix/components/table";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import type { UserRole } from "@phoenix/constants";
-import { isUserRole, normalizeUserRole } from "@phoenix/constants";
-import { useViewer } from "@phoenix/contexts/ViewerContext";
+import { Flex, Icon, Icons, Modal, ModalOverlay } from "@butterpaper/components";
+import { RoleSelect } from "@butterpaper/components/settings/RoleSelect";
+import { LoadMoreRow } from "@butterpaper/components/table";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import type { UserRole } from "@butterpaper/constants";
+import { isUserRole, normalizeUserRole } from "@butterpaper/constants";
+import { useViewer } from "@butterpaper/contexts/ViewerContext";
 
 import type { UsersTable_users$key } from "./__generated__/UsersTable_users.graphql";
 import type { UsersTableQuery } from "./__generated__/UsersTableQuery.graphql";

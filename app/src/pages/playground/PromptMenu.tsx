@@ -4,7 +4,7 @@ import { Autocomplete, Input, useFilter } from "react-aria-components";
 import { useLazyLoadQuery } from "react-relay";
 import { graphql } from "relay-runtime";
 
-import type { TextProps } from "@phoenix/components";
+import type { TextProps } from "@butterpaper/components";
 import {
   Button,
   CompositeField,
@@ -23,12 +23,12 @@ import {
   Tabs,
   Text,
   Token,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { useTimeFormatters } from "@phoenix/hooks";
-import type { PromptMenuQuery } from "@phoenix/pages/playground/__generated__/PromptMenuQuery.graphql";
-import { TagVersionLabel } from "@phoenix/pages/prompt/PromptVersionTagsList";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { useTimeFormatters } from "@butterpaper/hooks";
+import type { PromptMenuQuery } from "@butterpaper/pages/playground/__generated__/PromptMenuQuery.graphql";
+import { TagVersionLabel } from "@butterpaper/pages/prompt/PromptVersionTagsList";
 
 export type PromptVersion = {
   id: string;

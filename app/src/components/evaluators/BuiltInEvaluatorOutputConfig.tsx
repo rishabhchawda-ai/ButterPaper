@@ -1,5 +1,5 @@
-import { Flex, Heading, Text, View } from "@phoenix/components";
-import { useEvaluatorStore } from "@phoenix/contexts/EvaluatorContext";
+import { Flex, Heading, Text, View } from "@butterpaper/components";
+import { useEvaluatorStore } from "@butterpaper/contexts/EvaluatorContext";
 
 import { ReadOnlyCategoricalConfig } from "./ReadOnlyCategoricalConfig";
 import { ReadOnlyContinuousConfig } from "./ReadOnlyContinuousConfig";

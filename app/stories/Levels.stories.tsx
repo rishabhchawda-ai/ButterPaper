@@ -2,9 +2,9 @@ import { css } from "@emotion/react";
 import type { Meta, StoryFn } from "@storybook/react";
 import type { QueuedToast } from "react-aria-components";
 
-import { Alert, Badge, Flex, Text, Token, View } from "@phoenix/components";
-import { Toast } from "@phoenix/components/core/toast";
-import type { NotificationParams } from "@phoenix/contexts";
+import { Alert, Badge, Flex, Text, Token, View } from "@butterpaper/components";
+import { Toast } from "@butterpaper/components/core/toast";
+import type { NotificationParams } from "@butterpaper/contexts";
 
 const meta: Meta = {
   title: "Reference/Levels",

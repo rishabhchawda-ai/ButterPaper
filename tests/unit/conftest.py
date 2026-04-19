@@ -25,21 +25,21 @@ from sqlalchemy.dialects import postgresql, sqlite
 from sqlalchemy.ext.asyncio import AsyncConnection, AsyncEngine, create_async_engine
 from starlette.types import ASGIApp
 
-from phoenix.db import models
-from phoenix.db.bulk_inserter import BulkInserter
-from phoenix.db.engines import (
+from butterpaper.db import models
+from butterpaper.db.bulk_inserter import BulkInserter
+from butterpaper.db.engines import (
     _dumps as _json_serializer,
 )
-from phoenix.db.engines import (
+from butterpaper.db.engines import (
     aio_postgresql_engine,
     aio_sqlite_engine,
     set_sqlite_pragma,
 )
-from phoenix.db.insertion.helpers import DataManipulation
-from phoenix.server.app import _db, create_app
-from phoenix.server.grpc_server import GrpcServer
-from phoenix.server.types import BatchedCaller, DbSessionFactory
-from phoenix.trace.schemas import Span
+from butterpaper.db.insertion.helpers import DataManipulation
+from butterpaper.server.app import _db, create_app
+from butterpaper.server.grpc_server import GrpcServer
+from butterpaper.server.types import BatchedCaller, DbSessionFactory
+from butterpaper.trace.schemas import Span
 from tests.unit.graphql import AsyncGraphQLClient
 from tests.unit.vcr import CustomVCR
 
@@ -269,7 +269,7 @@ async def synced_builtin_evaluators(db: DbSessionFactory) -> None:
     Tests that directly create DatasetEvaluators referencing builtin evaluators
     should use this fixture to ensure the builtin evaluators exist in the database.
     """
-    from phoenix.server.api.builtin_evaluator_sync import sync_builtin_evaluators
+    from butterpaper.server.api.builtin_evaluator_sync import sync_builtin_evaluators
 
     await sync_builtin_evaluators(db)
 

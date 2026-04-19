@@ -1,6 +1,6 @@
 import type { CellContext } from "@tanstack/react-table";
 
-import { JSONText } from "@phoenix/components/code/JSONText";
+import { JSONText } from "@butterpaper/components/code/JSONText";
 
 const MAX_LENGTH = 100;
 

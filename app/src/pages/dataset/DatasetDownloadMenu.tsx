@@ -6,8 +6,8 @@ import {
   MenuItem,
   MenuTrigger,
   Popover,
-} from "@phoenix/components";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 export function DatasetDownloadMenu({ datasetId }: { datasetId: string }) {
   return (

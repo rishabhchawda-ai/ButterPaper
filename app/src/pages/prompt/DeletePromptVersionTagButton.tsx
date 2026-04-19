@@ -16,8 +16,8 @@ import {
   ModalOverlay,
   Text,
   View,
-} from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
+} from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
 
 import type { DeletePromptVersionTagButtonMutation } from "./__generated__/DeletePromptVersionTagButtonMutation.graphql";
 

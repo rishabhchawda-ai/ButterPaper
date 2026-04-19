@@ -1,15 +1,15 @@
 import { useMemo } from "react";
 
-import { usePreferencesContext } from "@phoenix/contexts";
+import { usePreferencesContext } from "@butterpaper/contexts";
 import {
   createTimeFormatter,
   type TimeFormatter,
-} from "@phoenix/utils/timeFormatUtils";
+} from "@butterpaper/utils/timeFormatUtils";
 import {
   ONE_DAY_IN_MINUTES,
   ONE_HOUR_IN_MINUTES,
-} from "@phoenix/utils/timeSeriesUtils";
-import { getLocale } from "@phoenix/utils/timeUtils";
+} from "@butterpaper/utils/timeSeriesUtils";
+import { getLocale } from "@butterpaper/utils/timeUtils";
 
 type TimeFormatterConfig = {
   /**

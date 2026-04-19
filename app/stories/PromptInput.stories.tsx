@@ -12,7 +12,7 @@ import {
   MenuItem,
   MenuTrigger,
   Text,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   PromptInput,
   PromptInputActions,
@@ -22,9 +22,9 @@ import {
   PromptInputSubmit,
   PromptInputTextarea,
   PromptInputTools,
-} from "@phoenix/components/ai/prompt-input";
-import type { PromptInputStatus } from "@phoenix/components/ai/prompt-input";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
+} from "@butterpaper/components/ai/prompt-input";
+import type { PromptInputStatus } from "@butterpaper/components/ai/prompt-input";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
 
 const containerCSS = css`
   width: 600px;

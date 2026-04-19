@@ -2,16 +2,16 @@ import { css } from "@emotion/react";
 import type { BasicSetupOptions } from "@uiw/react-codemirror";
 import { useMemo } from "react";
 
-import { ContextualHelp, Flex, Text } from "@phoenix/components";
-import { JSONEditor } from "@phoenix/components/code";
+import { ContextualHelp, Flex, Text } from "@butterpaper/components";
+import { JSONEditor } from "@butterpaper/components/code";
 import {
   Disclosure,
   DisclosureGroup,
   DisclosurePanel,
   DisclosureTrigger,
-} from "@phoenix/components/core/disclosure";
-import { useDebouncedJSONSync } from "@phoenix/hooks";
-import type { EvaluatorMappingSource } from "@phoenix/types";
+} from "@butterpaper/components/core/disclosure";
+import { useDebouncedJSONSync } from "@butterpaper/hooks";
+import type { EvaluatorMappingSource } from "@butterpaper/types";
 
 type EvaluatorMappingSourceField = keyof EvaluatorMappingSource;
 

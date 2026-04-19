@@ -1,7 +1,7 @@
-import { Card, Flex } from "@phoenix/components";
-import { CodeLanguageRadioGroup } from "@phoenix/components/code";
-import { CodeBlock } from "@phoenix/components/CodeBlock";
-import { usePreferencesContext } from "@phoenix/contexts";
+import { Card, Flex } from "@butterpaper/components";
+import { CodeLanguageRadioGroup } from "@butterpaper/components/code";
+import { CodeBlock } from "@butterpaper/components/CodeBlock";
+import { usePreferencesContext } from "@butterpaper/contexts";
 
 const PYTHON_DIFF_COUNT = `
 def json_diff_count(expected: Any, actual: Any) -> int:

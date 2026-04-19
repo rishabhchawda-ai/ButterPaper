@@ -5,3 +5,4 @@ export * from "./ProjectSpansPage";
 export * from "./ProjectTracesPage";
 export * from "./projectLoader";
 export * from "./metrics/ProjectMetricsPage";
+export * from "./AgentAnalytics";

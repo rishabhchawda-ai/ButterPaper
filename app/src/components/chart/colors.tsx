@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 
-import { useTheme } from "@phoenix/contexts";
+import { useTheme } from "@butterpaper/contexts";
 
 export type SequentialChartColors = {
   readonly blue100: string;

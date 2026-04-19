@@ -9,17 +9,17 @@ import {
   RecordIcon,
   Timer,
   View,
-} from "@phoenix/components";
-import { ProgressCircle } from "@phoenix/components/core/progress/ProgressCircle";
-import { Switch } from "@phoenix/components/core/switch";
-import type { EvaluatorItem } from "@phoenix/components/evaluators/EvaluatorSelectMenuItem";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import type { PlaygroundDatasetSection_evaluator$data } from "@phoenix/pages/playground/__generated__/PlaygroundDatasetSection_evaluator.graphql";
-import type { PlaygroundEvaluatorSelect_query$key } from "@phoenix/pages/playground/__generated__/PlaygroundEvaluatorSelect_query.graphql";
-import { PlaygroundDatasetSelect } from "@phoenix/pages/playground/PlaygroundDatasetSelect";
-import { PlaygroundEvaluatorSelect } from "@phoenix/pages/playground/PlaygroundEvaluatorSelect";
-import { PlaygroundExperimentSettingsButton } from "@phoenix/pages/playground/PlaygroundExperimentSettingsButton";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { ProgressCircle } from "@butterpaper/components/core/progress/ProgressCircle";
+import { Switch } from "@butterpaper/components/core/switch";
+import type { EvaluatorItem } from "@butterpaper/components/evaluators/EvaluatorSelectMenuItem";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import type { PlaygroundDatasetSection_evaluator$data } from "@butterpaper/pages/playground/__generated__/PlaygroundDatasetSection_evaluator.graphql";
+import type { PlaygroundEvaluatorSelect_query$key } from "@butterpaper/pages/playground/__generated__/PlaygroundEvaluatorSelect_query.graphql";
+import { PlaygroundDatasetSelect } from "@butterpaper/pages/playground/PlaygroundDatasetSelect";
+import { PlaygroundEvaluatorSelect } from "@butterpaper/pages/playground/PlaygroundEvaluatorSelect";
+import { PlaygroundExperimentSettingsButton } from "@butterpaper/pages/playground/PlaygroundExperimentSettingsButton";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 type DatasetEvaluatorNode = PlaygroundDatasetSection_evaluator$data;
 

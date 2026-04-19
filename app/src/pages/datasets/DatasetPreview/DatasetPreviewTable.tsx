@@ -8,11 +8,11 @@ import {
 } from "@tanstack/react-table";
 import { useMemo } from "react";
 
-import { Text } from "@phoenix/components";
-import { Counter } from "@phoenix/components/core/counter";
-import { CompactJSONCell } from "@phoenix/components/table";
-import { borderedTableCSS, tableCSS } from "@phoenix/components/table/styles";
-import { isPlainObject, safelyParseJSONString } from "@phoenix/utils/jsonUtils";
+import { Text } from "@butterpaper/components";
+import { Counter } from "@butterpaper/components/core/counter";
+import { CompactJSONCell } from "@butterpaper/components/table";
+import { borderedTableCSS, tableCSS } from "@butterpaper/components/table/styles";
+import { isPlainObject, safelyParseJSONString } from "@butterpaper/utils/jsonUtils";
 
 const containerCSS = css`
   min-height: 0;

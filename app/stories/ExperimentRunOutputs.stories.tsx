@@ -1,9 +1,9 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { View } from "@phoenix/components";
-import type { ExperimentCompareDetailsQuery$data } from "@phoenix/components/experiment/__generated__/ExperimentCompareDetailsQuery.graphql";
-import { ExperimentRunOutputs } from "@phoenix/components/experiment/ExperimentCompareDetails";
-import { ExperimentCompareDetailsProvider } from "@phoenix/contexts/ExperimentCompareContext";
+import { View } from "@butterpaper/components";
+import type { ExperimentCompareDetailsQuery$data } from "@butterpaper/components/experiment/__generated__/ExperimentCompareDetailsQuery.graphql";
+import { ExperimentRunOutputs } from "@butterpaper/components/experiment/ExperimentCompareDetails";
+import { ExperimentCompareDetailsProvider } from "@butterpaper/contexts/ExperimentCompareContext";
 
 type Experiment = NonNullable<
   ExperimentCompareDetailsQuery$data["dataset"]["experiments"]

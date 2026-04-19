@@ -1,12 +1,12 @@
 import { css } from "@emotion/react";
 import { Controller, useForm } from "react-hook-form";
 
-import { AGENT_SYSTEM_PROMPT } from "@phoenix/agent/chat/systemPrompt";
-import { Button, Flex, Label, TextArea, TextField } from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import type { ModelMenuValue } from "@phoenix/components/generative/ModelMenu";
-import { useAgentContext, useAgentStore } from "@phoenix/contexts/AgentContext";
-import type { ModelConfig } from "@phoenix/store/playground/types";
+import { AGENT_SYSTEM_PROMPT } from "@butterpaper/agent/chat/systemPrompt";
+import { Button, Flex, Label, TextArea, TextField } from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import type { ModelMenuValue } from "@butterpaper/components/generative/ModelMenu";
+import { useAgentContext, useAgentStore } from "@butterpaper/contexts/AgentContext";
+import type { ModelConfig } from "@butterpaper/store/playground/types";
 
 import { AgentModelMenu } from "./AgentModelMenu";
 

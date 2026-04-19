@@ -2,23 +2,23 @@ import { Suspense, useCallback, useState } from "react";
 import { graphql, useMutation } from "react-relay";
 import { useNavigate } from "react-router";
 
-import { Alert, Dialog, Loading } from "@phoenix/components";
+import { Alert, Dialog, Loading } from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { DEFAULT_PROMPT_VERSION_TAGS } from "@phoenix/constants";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { usePlaygroundStore } from "@phoenix/contexts/PlaygroundContext";
-import type { UpsertPromptFromTemplateDialogCreateMutation } from "@phoenix/pages/playground/__generated__/UpsertPromptFromTemplateDialogCreateMutation.graphql";
-import type { UpsertPromptFromTemplateDialogUpdateMutation } from "@phoenix/pages/playground/__generated__/UpsertPromptFromTemplateDialogUpdateMutation.graphql";
-import { getInstancePromptParamsFromStore } from "@phoenix/pages/playground/playgroundPromptUtils";
-import type { SavePromptFormParams } from "@phoenix/pages/playground/SavePromptForm";
-import { SavePromptForm } from "@phoenix/pages/playground/SavePromptForm";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { DEFAULT_PROMPT_VERSION_TAGS } from "@butterpaper/constants";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { usePlaygroundStore } from "@butterpaper/contexts/PlaygroundContext";
+import type { UpsertPromptFromTemplateDialogCreateMutation } from "@butterpaper/pages/playground/__generated__/UpsertPromptFromTemplateDialogCreateMutation.graphql";
+import type { UpsertPromptFromTemplateDialogUpdateMutation } from "@butterpaper/pages/playground/__generated__/UpsertPromptFromTemplateDialogUpdateMutation.graphql";
+import { getInstancePromptParamsFromStore } from "@butterpaper/pages/playground/playgroundPromptUtils";
+import type { SavePromptFormParams } from "@butterpaper/pages/playground/SavePromptForm";
+import { SavePromptForm } from "@butterpaper/pages/playground/SavePromptForm";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 /**
  * Map tag names to the input shape expected by the create/update mutations.

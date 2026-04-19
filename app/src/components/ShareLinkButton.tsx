@@ -1,9 +1,9 @@
 import { Tooltip, TooltipTrigger } from "react-aria-components";
 import { useLocation } from "react-router";
 
-import { Button, Icon, Icons, Text, View } from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+import { Button, Icon, Icons, Text, View } from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 export const ShareLinkButton = ({
   buttonText,

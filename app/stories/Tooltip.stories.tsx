@@ -1,12 +1,12 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Button, Icon, Icons } from "@phoenix/components";
-import type { TooltipProps } from "@phoenix/components/core/tooltip";
+import { Button, Icon, Icons } from "@butterpaper/components";
+import type { TooltipProps } from "@butterpaper/components/core/tooltip";
 import {
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components/core/tooltip";
+} from "@butterpaper/components/core/tooltip";
 
 /**
  * Tooltips display helpful information when users hover over, focus on, or tap an element.

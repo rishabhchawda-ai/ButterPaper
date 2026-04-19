@@ -1,14 +1,14 @@
 import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Card, Flex, Text, View } from "@phoenix/components";
+import { Card, Flex, Text, View } from "@butterpaper/components";
 import {
   ConnectedMarkdownBlock,
   ConnectedMarkdownModeSelect,
   MarkdownBlock,
   MarkdownDisplayProvider,
-} from "@phoenix/components/markdown";
-import { PreferencesProvider } from "@phoenix/contexts";
+} from "@butterpaper/components/markdown";
+import { PreferencesProvider } from "@butterpaper/contexts";
 
 const containerCSS = css`
   width: min(960px, 100%);

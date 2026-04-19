@@ -3,11 +3,11 @@ import type { PreloadedQuery } from "react-relay";
 import { usePreloadedQuery } from "react-relay";
 import { Outlet } from "react-router";
 
-import { Loading } from "@phoenix/components";
-import { SpanFilterConditionProvider } from "@phoenix/pages/project/SpanFilterConditionContext";
-import { SpansTable } from "@phoenix/pages/project/SpansTable";
-import { TracePaginationProvider } from "@phoenix/pages/trace/TracePaginationContext";
-import { TracingRoot } from "@phoenix/pages/TracingRoot";
+import { Loading } from "@butterpaper/components";
+import { SpanFilterConditionProvider } from "@butterpaper/pages/project/SpanFilterConditionContext";
+import { SpansTable } from "@butterpaper/pages/project/SpansTable";
+import { TracePaginationProvider } from "@butterpaper/pages/trace/TracePaginationContext";
+import { TracingRoot } from "@butterpaper/pages/TracingRoot";
 
 import type { ProjectPageQueriesSpansQuery as ProjectPageSpansQueryType } from "./__generated__/ProjectPageQueriesSpansQuery.graphql";
 import { ProjectOnboarding } from "./ProjectOnboarding";

@@ -4,7 +4,7 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import pytest
 from sqlalchemy import URL
 
-from phoenix.db.azure_auth import create_azure_engine
+from butterpaper.db.azure_auth import create_azure_engine
 
 
 def _make_url(

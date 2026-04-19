@@ -2,7 +2,7 @@ import { css } from "@emotion/react";
 import { getToolName, isToolUIPart } from "ai";
 import { useMemo, useState } from "react";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 
 import { ToolPart, type ToolPartType } from "./ToolPart";
 

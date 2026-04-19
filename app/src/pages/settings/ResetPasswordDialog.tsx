@@ -19,8 +19,8 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import type { ResetPasswordDialogMutation } from "./__generated__/ResetPasswordDialogMutation.graphql";
 

@@ -6,22 +6,22 @@ import { graphql } from "relay-runtime";
 import invariant from "tiny-invariant";
 import z from "zod";
 
-import { Loading } from "@phoenix/components";
-import { CreateBuiltInDatasetEvaluatorSlideover } from "@phoenix/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
+import { Loading } from "@butterpaper/components";
+import { CreateBuiltInDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
 import {
   type CreateLLMDatasetEvaluatorInitialState,
   CreateLLMDatasetEvaluatorSlideover,
-} from "@phoenix/components/dataset/CreateLLMDatasetEvaluatorSlideover";
-import { AddEvaluatorMenu } from "@phoenix/components/evaluators/AddEvaluatorMenu";
-import type { DatasetEvaluatorsPage_builtInEvaluators$key } from "@phoenix/pages/dataset/evaluators/__generated__/DatasetEvaluatorsPage_builtInEvaluators.graphql";
-import type { datasetEvaluatorsLoader } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorsLoader";
-import { datasetEvaluatorsLoaderGQL } from "@phoenix/pages/dataset/evaluators/datasetEvaluatorsLoader";
+} from "@butterpaper/components/dataset/CreateLLMDatasetEvaluatorSlideover";
+import { AddEvaluatorMenu } from "@butterpaper/components/evaluators/AddEvaluatorMenu";
+import type { DatasetEvaluatorsPage_builtInEvaluators$key } from "@butterpaper/pages/dataset/evaluators/__generated__/DatasetEvaluatorsPage_builtInEvaluators.graphql";
+import type { datasetEvaluatorsLoader } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorsLoader";
+import { datasetEvaluatorsLoaderGQL } from "@butterpaper/pages/dataset/evaluators/datasetEvaluatorsLoader";
 import {
   DatasetEvaluatorsTable,
   useDatasetEvaluatorsTable,
-} from "@phoenix/pages/dataset/evaluators/DatasetEvaluatorsTable";
-import { DatasetEvaluatorsFilterBar } from "@phoenix/pages/evaluators/DatasetEvaluatorsFilterBar";
-import { DatasetEvaluatorsFilterProvider } from "@phoenix/pages/evaluators/DatasetEvaluatorsFilterProvider";
+} from "@butterpaper/pages/dataset/evaluators/DatasetEvaluatorsTable";
+import { DatasetEvaluatorsFilterBar } from "@butterpaper/pages/evaluators/DatasetEvaluatorsFilterBar";
+import { DatasetEvaluatorsFilterProvider } from "@butterpaper/pages/evaluators/DatasetEvaluatorsFilterProvider";
 
 export function DatasetEvaluatorsPage() {
   return (

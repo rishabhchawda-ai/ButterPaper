@@ -12,9 +12,9 @@ import {
   SelectItem,
   SelectValue,
   Text,
-} from "@phoenix/components";
-import { useEvaluatorStore } from "@phoenix/contexts/EvaluatorContext";
-import type { EvaluatorOptimizationDirection } from "@phoenix/types";
+} from "@butterpaper/components";
+import { useEvaluatorStore } from "@butterpaper/contexts/EvaluatorContext";
+import type { EvaluatorOptimizationDirection } from "@butterpaper/types";
 
 export const optimizationDirectionOptions: {
   value: EvaluatorOptimizationDirection;

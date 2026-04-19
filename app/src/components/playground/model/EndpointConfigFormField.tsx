@@ -1,8 +1,8 @@
 import debounce from "lodash/debounce";
 import { useMemo } from "react";
 
-import { Input, Label, TextField } from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { Input, Label, TextField } from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 export type EndpointConfigFormFieldProps = {
   /**

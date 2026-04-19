@@ -2,9 +2,9 @@ import { css } from "@emotion/react";
 import type { ReactNode } from "react";
 import { useId, useState } from "react";
 
-import { Label, Text } from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { classNames } from "@phoenix/utils/classNames";
+import { Label, Text } from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { classNames } from "@butterpaper/utils/classNames";
 
 const codeEditorFormWrapperCSS = css`
   &.is-hovered {

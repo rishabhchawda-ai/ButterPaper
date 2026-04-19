@@ -3,7 +3,7 @@ import { useCallback, useState } from "react";
 import { Controller, useForm, useWatch } from "react-hook-form";
 import { graphql, useLazyLoadQuery, useMutation } from "react-relay";
 
-import type { CardProps } from "@phoenix/components";
+import type { CardProps } from "@butterpaper/components";
 import {
   Alert,
   Button,
@@ -13,18 +13,18 @@ import {
   Icon,
   Icons,
   View,
-} from "@phoenix/components";
-import { JSONEditor } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import { JSONEditor } from "@butterpaper/components/code";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { DatasetSelect, NewDatasetButton } from "@phoenix/components/dataset";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
-import { isJSONObjectString } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/components/core/dialog";
+import { DatasetSelect, NewDatasetButton } from "@butterpaper/components/dataset";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
+import { isJSONObjectString } from "@butterpaper/utils/jsonUtils";
 
 import type { SpanToDatasetExampleDialogQuery } from "./__generated__/SpanToDatasetExampleDialogQuery.graphql";
 

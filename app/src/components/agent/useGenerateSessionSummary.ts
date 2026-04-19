@@ -6,9 +6,9 @@ import {
 } from "ai";
 import { useCallback, useRef } from "react";
 
-import type { FrontendToolDefinition } from "@phoenix/agent/tools/types";
-import { authFetch } from "@phoenix/authFetch";
-import { useAgentStore } from "@phoenix/contexts/AgentContext";
+import type { FrontendToolDefinition } from "@butterpaper/agent/tools/types";
+import { authFetch } from "@butterpaper/authFetch";
+import { useAgentStore } from "@butterpaper/contexts/AgentContext";
 
 import {
   getFirstAssistantMessageText,
@@ -16,7 +16,7 @@ import {
 } from "./sessionSummaryUtils";
 
 const SUMMARY_SYSTEM_PROMPT =
-  "You are a concise summarizer. You MUST call the `summary` tool with a 5-10 word summary of the conversation topic. No quotes, no punctuation at the end.";
+  "You are a concise summButterPaperr. You MUST call the `summary` tool with a 5-10 word summary of the conversation topic. No quotes, no punctuation at the end.";
 
 /**
  * Output tool that the model is *forced* to call (via `tool_choice: required`)
@@ -83,8 +83,8 @@ async function fetchSummary({
     }),
   });
 
-  const summarizePrompt = [
-    "Summarize this conversation in 5-10 words:",
+  const summButterPaperPrompt = [
+    "SummButterPaper this conversation in 5-10 words:",
     `User: ${userMessageText}`,
     `Assistant: ${assistantMessageText}`,
   ].join("\n");
@@ -105,7 +105,7 @@ async function fetchSummary({
       {
         id: crypto.randomUUID(),
         role: "user" as const,
-        parts: [{ type: "text" as const, text: summarizePrompt }],
+        parts: [{ type: "text" as const, text: summButterPaperPrompt }],
       },
     ],
     abortSignal: undefined,

@@ -8,7 +8,7 @@ from _pytest.monkeypatch import MonkeyPatch
 from sqlalchemy import select
 from sqlalchemy.orm import joinedload
 
-from phoenix.config import (
+from butterpaper.config import (
     ENV_PHOENIX_ADMINS,
     ENV_PHOENIX_DISABLE_BASIC_AUTH,
     ENV_PHOENIX_LDAP_BIND_DN,
@@ -19,20 +19,20 @@ from phoenix.config import (
     ENV_PHOENIX_LDAP_USER_SEARCH_BASE_DNS,
     ENV_PHOENIX_LDAP_USER_SEARCH_FILTER,
 )
-from phoenix.db import models
-from phoenix.db.enums import ENUM_COLUMNS
-from phoenix.db.facilitator import (
+from butterpaper.db import models
+from butterpaper.db.enums import ENUM_COLUMNS
+from butterpaper.db.facilitator import (
     _ensure_admins,
     _ensure_default_project_trace_retention_policy,
     _ensure_enums,
     _ensure_model_costs,
 )
-from phoenix.db.types.trace_retention import (
+from butterpaper.db.types.trace_retention import (
     MaxDaysRule,
     TraceRetentionCronExpression,
     TraceRetentionRule,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 class _MockWelcomeEmailSender:
@@ -273,7 +273,7 @@ class TestEnsureModelCosts:
         manifest_file.write_text(json.dumps({"models": []}))
 
         # Monkey patch the global variable to point to our test file
-        from phoenix.db import facilitator
+        from butterpaper.db import facilitator
 
         monkeypatch.setattr(facilitator, "_COST_MODEL_MANIFEST", manifest_file)
         return manifest_file
@@ -651,8 +651,8 @@ class TestEnsureBuiltinEvaluators:
         Test that _ensure_builtin_evaluators properly syncs the in-memory
         builtin evaluator registry to the database.
         """
-        from phoenix.db.facilitator import _ensure_builtin_evaluators
-        from phoenix.server.api.evaluators import get_builtin_evaluators
+        from butterpaper.db.facilitator import _ensure_builtin_evaluators
+        from butterpaper.server.api.evaluators import get_builtin_evaluators
 
         # First ensure enums exist (required for evaluator kinds)
         await _ensure_enums(db)
@@ -710,8 +710,8 @@ class TestEnsureBuiltinEvaluators:
         db: DbSessionFactory,
     ) -> None:
         """Test that calling _ensure_builtin_evaluators multiple times is idempotent."""
-        from phoenix.db.facilitator import _ensure_builtin_evaluators
-        from phoenix.server.api.evaluators import get_builtin_evaluators
+        from butterpaper.db.facilitator import _ensure_builtin_evaluators
+        from butterpaper.server.api.evaluators import get_builtin_evaluators
 
         await _ensure_enums(db)
 

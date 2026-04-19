@@ -1,8 +1,8 @@
 import type { Meta } from "@storybook/react";
 import { useState } from "react";
 
-import type { SwitchProps } from "@phoenix/components";
-import { Flex, Switch } from "@phoenix/components";
+import type { SwitchProps } from "@butterpaper/components";
+import { Flex, Switch } from "@butterpaper/components";
 
 const meta: Meta<SwitchProps> = {
   title: "Core/Forms/Switch",

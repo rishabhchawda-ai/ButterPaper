@@ -1,8 +1,8 @@
 import React from "react";
 
-import type { TextProps } from "@phoenix/components";
-import { Text } from "@phoenix/components";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+import type { TextProps } from "@butterpaper/components";
+import { Text } from "@butterpaper/components";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 export const MeanScore = ({
   value,

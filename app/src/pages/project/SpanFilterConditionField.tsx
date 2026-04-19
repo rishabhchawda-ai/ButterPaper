@@ -33,11 +33,11 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { useTheme } from "@phoenix/contexts";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
-import environment from "@phoenix/RelayEnvironment";
+} from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { useTheme } from "@butterpaper/contexts";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
+import environment from "@butterpaper/RelayEnvironment";
 
 import type { SpanFilterConditionFieldValidationQuery } from "./__generated__/SpanFilterConditionFieldValidationQuery.graphql";
 import { useSpanFilterCondition } from "./SpanFilterConditionContext";

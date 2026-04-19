@@ -11,9 +11,9 @@ import {
   Heading,
   Text,
   View,
-} from "@phoenix/components";
-import { resizeHandleCSS } from "@phoenix/components/resize";
-import { ExperimentsChart } from "@phoenix/pages/experiments/ExperimentsChart";
+} from "@butterpaper/components";
+import { resizeHandleCSS } from "@butterpaper/components/resize";
+import { ExperimentsChart } from "@butterpaper/pages/experiments/ExperimentsChart";
 
 import type { ExperimentsPageQuery } from "./__generated__/ExperimentsPageQuery.graphql";
 import { ExperimentsEmpty } from "./ExperimentsEmpty";

@@ -3,7 +3,7 @@ import { useCallback, useState } from "react";
 import { graphql, useMutation } from "react-relay";
 import { useNavigate, useParams } from "react-router";
 
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Alert,
   Button,
@@ -19,21 +19,21 @@ import {
   Popover,
   Text,
   View,
-} from "@phoenix/components";
-import { JSONBlock } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import { JSONBlock } from "@butterpaper/components/code";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import { useNotify, useNotifySuccess } from "@phoenix/contexts";
-import { useCredentialsContext } from "@phoenix/contexts/CredentialsContext";
-import { toGqlCredentials } from "@phoenix/pages/playground/playgroundUtils";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import { useNotify, useNotifySuccess } from "@butterpaper/contexts";
+import { useCredentialsContext } from "@butterpaper/contexts/CredentialsContext";
+import { toGqlCredentials } from "@butterpaper/pages/playground/playgroundUtils";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 export enum ExperimentAction {
   GO_TO_EXPERIMENT_RUN_TRACES = "GO_TO_EXPERIMENT_RUN_TRACES",

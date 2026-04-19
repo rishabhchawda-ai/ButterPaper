@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { useState } from "react";
 
-import { Icon, Icons, ToggleButton } from "@phoenix/components";
+import { Icon, Icons, ToggleButton } from "@butterpaper/components";
 
 export default {
   title: "Core/Actions/Toggle Button",

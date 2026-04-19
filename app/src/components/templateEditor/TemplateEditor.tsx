@@ -8,8 +8,8 @@ import type {
 import CodeMirror, { EditorView, keymap } from "@uiw/react-codemirror";
 import React, { useEffect, useMemo, useState } from "react";
 
-import { useTheme } from "@phoenix/contexts";
-import { assertUnreachable } from "@phoenix/typeUtils";
+import { useTheme } from "@butterpaper/contexts";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import { createTemplateAutocomplete } from "./autocomplete";
 import { TemplateFormats } from "./constants";

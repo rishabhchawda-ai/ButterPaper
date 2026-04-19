@@ -1,12 +1,12 @@
 import { useMemo } from "react";
 
-import { MetadataLabel } from "@phoenix/pages/project/MetadataLabel";
+import { MetadataLabel } from "@butterpaper/pages/project/MetadataLabel";
 import {
   makeMetadataTooltipFilterCondition,
   MetadataTooltip,
-} from "@phoenix/pages/project/MetadataTooltip";
-import { useSpanFilterCondition } from "@phoenix/pages/project/SpanFilterConditionContext";
-import { jsonStringToFlatObject } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/pages/project/MetadataTooltip";
+import { useSpanFilterCondition } from "@butterpaper/pages/project/SpanFilterConditionContext";
+import { jsonStringToFlatObject } from "@butterpaper/utils/jsonUtils";
 
 type MetadataTableCellProps = {
   metadata: unknown;

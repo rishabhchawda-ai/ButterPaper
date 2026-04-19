@@ -27,8 +27,8 @@ import {
   SelectValue,
   TextField,
   View,
-} from "@phoenix/components";
-import { useNotifySuccess, useProjectContext } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { useNotifySuccess, useProjectContext } from "@butterpaper/contexts";
 
 import type { ProjectFormParams } from "../projects/ProjectForm";
 import { GRADIENT_PRESETS, ProjectForm } from "../projects/ProjectForm";

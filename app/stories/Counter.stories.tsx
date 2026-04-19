@@ -1,6 +1,6 @@
 import type { Meta } from "@storybook/react";
 
-import { Counter } from "@phoenix/components";
+import { Counter } from "@butterpaper/components";
 const meta: Meta = {
   title: "Core/Content/Counter",
   component: Counter,

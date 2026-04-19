@@ -3,13 +3,13 @@ import type { UIMessage } from "ai";
 
 /**
  * For the workflow to add, edit, or remove a frontend tool, see
- * `.agents/skills/phoenix-pxi/rules/extending-frontend-tool-registry.md`.
+ * `.agents/skills/ButterPaper-pxi/rules/extending-frontend-tool-registry.md`.
  */
 import {
   handleRegisteredAgentToolCall,
   type AgentToolCall,
-} from "@phoenix/agent/extensions/toolRegistry";
-import type { AgentStore } from "@phoenix/store/agentStore";
+} from "@butterpaper/agent/extensions/toolRegistry";
+import type { AgentStore } from "@butterpaper/store/agentStore";
 
 type AddToolOutput = Chat<UIMessage>["addToolOutput"];
 

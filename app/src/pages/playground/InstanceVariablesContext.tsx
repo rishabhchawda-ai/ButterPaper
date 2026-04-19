@@ -1,6 +1,6 @@
 import { createContext, type ReactNode, useContext, useMemo } from "react";
 
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 import {
   denormalizePlaygroundInstance,

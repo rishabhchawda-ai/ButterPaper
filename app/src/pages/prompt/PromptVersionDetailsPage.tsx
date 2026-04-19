@@ -16,11 +16,11 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { PromptChatMessages } from "@phoenix/components/prompt/PromptChatMessagesCard";
-import { PromptModelConfigurationCard } from "@phoenix/pages/prompt/PromptModelConfigurationCard";
-import type { PromptVersionLoaderData } from "@phoenix/pages/prompt/promptVersionLoader";
-import { promptVersionLoaderQuery } from "@phoenix/pages/prompt/promptVersionLoader";
+} from "@butterpaper/components";
+import { PromptChatMessages } from "@butterpaper/components/prompt/PromptChatMessagesCard";
+import { PromptModelConfigurationCard } from "@butterpaper/pages/prompt/PromptModelConfigurationCard";
+import type { PromptVersionLoaderData } from "@butterpaper/pages/prompt/promptVersionLoader";
+import { promptVersionLoaderQuery } from "@butterpaper/pages/prompt/promptVersionLoader";
 
 import { TagPromptVersionButton } from "../../components/prompt/TagPromptVersionButton";
 import type {

@@ -2,8 +2,8 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools, persist } from "zustand/middleware";
 
-import { ProviderToCredentialsConfigMap } from "@phoenix/constants/generativeConstants";
-import { isModelProvider } from "@phoenix/utils/generativeUtils";
+import { ProviderToCredentialsConfigMap } from "@butterpaper/constants/generativeConstants";
+import { isModelProvider } from "@butterpaper/utils/generativeUtils";
 
 /**
  * A type representing the v0 credentials props. This is the legacy format of credentials where each provider had a single credential.
@@ -93,7 +93,7 @@ export const createCredentialsStore = (
   return create<CredentialsState>()(
     persist(devtools(credentialsStore), {
       version: 1,
-      name: "arize-phoenix-credentials",
+      name: "ButterPaper-credentials",
       // Migrate from legacy credentials to new credentials
       migrate: (state: unknown) => {
         // Only provide a migration if the state is a valid legacy credentials object

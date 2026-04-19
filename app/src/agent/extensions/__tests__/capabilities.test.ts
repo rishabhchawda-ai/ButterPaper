@@ -3,7 +3,7 @@ import {
   buildAgentCapabilitySystemPrompt,
   createDefaultAgentCapabilities,
   getAgentCapabilitiesForControlSurface,
-} from "@phoenix/agent/extensions/capabilities";
+} from "@butterpaper/agent/extensions/capabilities";
 
 describe("agent capabilities", () => {
   it("creates a fresh copy of the default capabilities", () => {

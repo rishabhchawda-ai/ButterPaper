@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import { Suspense } from "react";
 
-import { Flex, Icon, Icons, Text } from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { areRequiredInvocationParametersConfigured } from "@phoenix/pages/playground/playgroundUtils";
+import { Flex, Icon, Icons, Text } from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { areRequiredInvocationParametersConfigured } from "@butterpaper/pages/playground/playgroundUtils";
 
 import { CustomHeadersModelConfigFormField } from "./CustomHeadersModelConfigFormField";
 import { InvocationParametersFormFields } from "./InvocationParametersFormFields";

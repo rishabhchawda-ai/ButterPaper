@@ -15,9 +15,9 @@ import {
   Modal,
   ModalOverlay,
   View,
-} from "@phoenix/components";
-import { CodeLanguageRadioGroup } from "@phoenix/components/code";
-import { usePreferencesContext } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { CodeLanguageRadioGroup } from "@butterpaper/components/code";
+import { usePreferencesContext } from "@butterpaper/contexts";
 
 import { PythonSessionsGuide } from "./PythonSessionsGuide";
 import { TypeScriptSessionsGuide } from "./TypeScriptSessionsGuide";

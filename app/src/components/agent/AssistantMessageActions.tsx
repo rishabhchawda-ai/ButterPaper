@@ -2,20 +2,20 @@ import { isTextUIPart } from "ai";
 import copy from "copy-to-clipboard";
 import { useState } from "react";
 
-import type { AgentUIMessage } from "@phoenix/agent/chat/types";
-import { authFetch } from "@phoenix/authFetch";
-import { Icon, Icons } from "@phoenix/components";
+import type { AgentUIMessage } from "@butterpaper/agent/chat/types";
+import { authFetch } from "@butterpaper/authFetch";
+import { Icon, Icons } from "@butterpaper/components";
 import {
   MessageAction,
   MessageActions,
   MessageToolbar,
-} from "@phoenix/components/ai/message";
-import { useViewer } from "@phoenix/contexts";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components/ai/message";
+import { useViewer } from "@butterpaper/contexts";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 /**
  * Annotation name used for both span- and trace-level user feedback on
- * assistant messages. Matches the annotation config expected by the Phoenix
+ * assistant messages. Matches the annotation config expected by the ButterPaper
  * backend and should stay in sync with any server-side consumers.
  */
 const FEEDBACK_ANNOTATION_NAME = "user_feedback";
@@ -23,7 +23,7 @@ const FEEDBACK_ANNOTATION_NAME = "user_feedback";
 type AssistantFeedback = "positive" | "negative";
 
 /**
- * Shared shape of the annotation payload sent to the Phoenix REST API. Fields
+ * Shared shape of the annotation payload sent to the ButterPaper REST API. Fields
  * use snake_case because that is what the `/v1/*_annotations` endpoints
  * expect on the wire.
  */
@@ -82,7 +82,7 @@ async function getResponseErrorMessage(response: Response) {
 }
 
 /**
- * POSTs a single annotation to the given Phoenix endpoint and waits for the
+ * POSTs a single annotation to the given ButterPaper endpoint and waits for the
  * write to complete (`sync=true`) so the caller knows it was persisted.
  * Throws with a descriptive message on non-2xx responses.
  */

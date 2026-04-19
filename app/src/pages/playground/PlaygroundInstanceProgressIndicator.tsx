@@ -1,8 +1,8 @@
 import { memo } from "react";
 
-import { Flex, Text } from "@phoenix/components";
-import { ProgressCircle } from "@phoenix/components/core/progress/ProgressCircle";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { Flex, Text } from "@butterpaper/components";
+import { ProgressCircle } from "@butterpaper/components/core/progress/ProgressCircle";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 interface ProgressIndicatorProps {
   completed: number;

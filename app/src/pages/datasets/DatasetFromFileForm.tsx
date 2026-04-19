@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Controller, useForm } from "react-hook-form";
 import invariant from "tiny-invariant";
 
-import { authFetch } from "@phoenix/authFetch";
+import { authFetch } from "@butterpaper/authFetch";
 import {
   Alert,
   Button,
@@ -16,17 +16,17 @@ import {
   Label,
   Text,
   TextField,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   FileDropZone,
   FileList,
   type FileWithProgress,
-} from "@phoenix/components/core/dropzone";
-import { Tab, TabList, TabPanel, Tabs } from "@phoenix/components/core/tabs";
-import { parseCSVFile } from "@phoenix/utils/csvUtils";
-import { formatJSONLError, parseJSONLFile } from "@phoenix/utils/jsonlUtils";
-import { isPlainObject, safelyParseJSONString } from "@phoenix/utils/jsonUtils";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components/core/dropzone";
+import { Tab, TabList, TabPanel, Tabs } from "@butterpaper/components/core/tabs";
+import { parseCSVFile } from "@butterpaper/utils/csvUtils";
+import { formatJSONLError, parseJSONLFile } from "@butterpaper/utils/jsonlUtils";
+import { isPlainObject, safelyParseJSONString } from "@butterpaper/utils/jsonUtils";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 import {
   ColumnAssigner,

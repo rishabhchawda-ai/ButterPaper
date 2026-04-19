@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { CopyActionMenu, View } from "@phoenix/components";
+import { CopyActionMenu, View } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Actions/Copy Action Menu",

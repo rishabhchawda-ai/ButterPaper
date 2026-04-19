@@ -18,8 +18,8 @@ import {
   Modal,
   Text,
   View,
-} from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import type { DeleteDatasetLabelButtonMutation } from "./__generated__/DeleteDatasetLabelButtonMutation.graphql";
 

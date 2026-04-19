@@ -26,12 +26,12 @@ import {
   SelectChevronUpDownIcon,
   Text,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
-import { usePreferencesContext } from "@phoenix/contexts";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { isModelProvider } from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { isModelProvider } from "@butterpaper/utils/generativeUtils";
 
 import type {
   GenerativeModelSDK,

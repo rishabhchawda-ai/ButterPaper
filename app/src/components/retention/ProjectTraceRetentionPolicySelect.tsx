@@ -9,7 +9,7 @@ import {
   SelectChevronUpDownIcon,
   SelectItem,
   SelectValue,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import type { ProjectTraceRetentionPolicySelectFragment$key } from "./__generated__/ProjectTraceRetentionPolicySelectFragment.graphql";
 

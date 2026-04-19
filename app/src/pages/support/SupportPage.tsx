@@ -9,7 +9,7 @@ import {
   PageHeader,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const supportItemsCSS = css`
   display: grid;
@@ -31,31 +31,31 @@ export function SupportPage() {
         <div css={supportItemsCSS}>
           <SupportItem
             leadingVisual={<Icon svg={<Icons.BookFilled />} />}
-            href="https://arize.com/docs/phoenix"
+            href="https://ButterPaper.com/docs/ButterPaper"
             title="Documentation"
             description="Visit our documentation for tutorials and AI support."
           />
           <SupportItem
             leadingVisual={<Icon svg={<Icons.GitHub />} />}
-            href="https://github.com/Arize-ai/phoenix/issues"
+            href="https://github.com/ButterPaper/ButterPaper/issues"
             title="GitHub Issues"
             description="Create an issue on Github to report bugs or request new features."
           />
           <SupportItem
             leadingVisual={<Icon svg={<Icons.GitHub />} />}
-            href="https://github.com/Arize-ai/phoenix/discussions"
+            href="https://github.com/ButterPaper/ButterPaper/discussions"
             title="GitHub Discussions"
             description="Create a discussion on Github to ask questions or share feedback."
           />
           <SupportItem
             leadingVisual={<Icon svg={<Icons.Slack />} />}
-            href="https://join.slack.com/t/arize-ai/shared_invite/zt-3r07iavnk-ammtATWSlF0pSrd1DsMW7g"
+            href="https://join.slack.com/t/ButterPaper/shared_invite/zt-3r07iavnk-ammtATWSlF0pSrd1DsMW7g"
             title="Slack"
             description="Join our Slack community to chat with other users and the team."
           />
           <SupportItem
             leadingVisual={<Icon svg={<Icons.Slack />} />}
-            href="mailto:phoenix-support@arize.com?subject=Slack%20Connect%20Request"
+            href="mailto:ButterPaper-support@ButterPaper.com?subject=Slack%20Connect%20Request"
             title="Slack Connect"
             description="Get a dedicated support channel for you and your team."
           />

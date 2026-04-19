@@ -2,7 +2,7 @@ import { fetchQuery, graphql } from "react-relay";
 import type { LoaderFunctionArgs } from "react-router";
 import { redirect } from "react-router";
 
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 import type { projectRedirectLoaderQuery } from "./__generated__/projectRedirectLoaderQuery.graphql";
 

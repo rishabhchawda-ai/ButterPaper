@@ -22,7 +22,7 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { validateIdentifier } from "../../utils/identifierUtils";
 

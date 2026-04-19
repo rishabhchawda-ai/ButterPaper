@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 
-import { Text } from "@phoenix/components";
-import { costFormatter } from "@phoenix/utils/numberFormatUtils";
+import { Text } from "@butterpaper/components";
+import { costFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 const tokenCostsDetailsCSS = css`
   display: flex;

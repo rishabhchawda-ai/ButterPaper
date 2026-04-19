@@ -1,0 +1,50 @@
+How to Trace AI Agents using ButterPaper (OpenTelemetry)
+=========================================================
+
+ButterPaper uses the standard OpenTelemetry (OTEL) protocol to capture agent traces. This means you do not need any proprietary logging SDKs in your agent code—just standard OTEL packages!
+
+Follow these 3 simple steps to integrate tracing into any new or existing Python Agent script.
+
+---------------------------------------------------------
+Step 1: Install Required Instrumentation Packages
+---------------------------------------------------------
+Make sure your environment has the core OTEL exporters and the specific OpenInference instrumentor for the LLM library you are using (e.g., OpenAI, LangChain, LlamaIndex).
+
+```bash
+pip install opentelemetry-sdk opentelemetry-exporter-otlp openinference-instrumentation-openai
+```
+
+---------------------------------------------------------
+Step 2: Add Boilerplate Telemetry Setup
+---------------------------------------------------------
+At the very top of your main execution script (before any LLM objects are initialized), set up the tracer provider to point to your ButterPaper `v1/traces` endpoint.
+
+```python
+from openinference.instrumentation.openai import OpenAIInstrumentor
+from opentelemetry import trace
+from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
+from opentelemetry.sdk.trace import TracerProvider
+from opentelemetry.sdk.trace.export import BatchSpanProcessor
+from opentelemetry.sdk.resources import Resource
+
+# 1. Define the ButterPaper Dashboard Endpoint
+BUTTERPAPER_ENDPOINT = "http://localhost:6006/v1/traces"
+
+# 2. Tag your traces with a distinct service name
+resource = Resource(attributes={"service.name": "my-custom-agent"})
+
+# 3. Configure the Exporter and Processor
+tracer_provider = TracerProvider(resource=resource)
+span_exporter = OTLPSpanExporter(endpoint=BUTTERPAPER_ENDPOINT)
+span_processor = BatchSpanProcessor(span_exporter)
+tracer_provider.add_span_processor(span_processor)
+trace.set_tracer_provider(tracer_provider)
+
+# 4. Attach the Instrumentor (e.g., for OpenAI/OpenRouter)
+OpenAIInstrumentor().instrument()
+```
+
+---------------------------------------------------------
+Step 3: Run Your Agent!
+---------------------------------------------------------
+Now, simply initialize your standard `OpenAI()` client and run your generation functions. Because the Instrumentor intercepts the HTTP requests at the library level, every prompt, response, and token breakdown is automatically captured and streamed dynamically directly into the ButterPaper UI.

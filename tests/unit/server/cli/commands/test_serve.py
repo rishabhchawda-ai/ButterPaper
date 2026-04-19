@@ -9,16 +9,16 @@ import pytest
 from pytest_postgresql.janitor import DatabaseJanitor
 from sqlalchemy import URL, text
 
-from phoenix.db import models
-from phoenix.db.insertion.types import Precursors
-from phoenix.server.cli.commands import serve
-from phoenix.server.cli.commands.serve import (
+from butterpaper.db import models
+from butterpaper.db.insertion.types import Precursors
+from butterpaper.server.cli.commands import serve
+from butterpaper.server.cli.commands.serve import (
     _create_db_session_factory,
     _load_trace_fixture_initial_batches,
     _resolve_grpc_port,
 )
-from phoenix.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
-from phoenix.trace.trace_dataset import TraceDataset
+from butterpaper.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
+from butterpaper.trace.trace_dataset import TraceDataset
 
 
 def test_resolve_grpc_port_uses_cli_flag(monkeypatch: pytest.MonkeyPatch) -> None:

@@ -1,7 +1,7 @@
 import { graphql, loadQuery } from "react-relay";
 
-import type { evaluatorsPageLoaderQuery } from "@phoenix/pages/evaluators/__generated__/evaluatorsPageLoaderQuery.graphql";
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import type { evaluatorsPageLoaderQuery } from "@butterpaper/pages/evaluators/__generated__/evaluatorsPageLoaderQuery.graphql";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 export const evaluatorsPageLoaderGql = graphql`
   query evaluatorsPageLoaderQuery {

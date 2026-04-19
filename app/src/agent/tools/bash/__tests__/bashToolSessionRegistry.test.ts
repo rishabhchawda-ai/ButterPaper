@@ -2,7 +2,7 @@ import {
   clearBashToolRuntime,
   garbageCollectBashToolRuntimes,
   getOrCreateBashToolRuntime,
-} from "@phoenix/agent/tools/bash/bashToolSessionRegistry";
+} from "@butterpaper/agent/tools/bash/bashToolSessionRegistry";
 
 describe("bashToolSessionRegistry", () => {
   afterEach(() => {

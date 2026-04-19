@@ -3,12 +3,12 @@ import { usePreloadedQuery } from "react-relay";
 import { useLoaderData } from "react-router";
 import invariant from "tiny-invariant";
 
-import { Flex, Loading } from "@phoenix/components";
-import { EvaluatorsFilterBar } from "@phoenix/pages/evaluators/EvaluatorsFilterBar";
-import { EvaluatorsFilterProvider } from "@phoenix/pages/evaluators/EvaluatorsFilterProvider";
-import type { EvaluatorsPageLoaderType } from "@phoenix/pages/evaluators/evaluatorsPageLoader";
-import { evaluatorsPageLoaderGql } from "@phoenix/pages/evaluators/evaluatorsPageLoader";
-import { GlobalEvaluatorsTable } from "@phoenix/pages/evaluators/GlobalEvaluatorsTable";
+import { Flex, Loading } from "@butterpaper/components";
+import { EvaluatorsFilterBar } from "@butterpaper/pages/evaluators/EvaluatorsFilterBar";
+import { EvaluatorsFilterProvider } from "@butterpaper/pages/evaluators/EvaluatorsFilterProvider";
+import type { EvaluatorsPageLoaderType } from "@butterpaper/pages/evaluators/evaluatorsPageLoader";
+import { evaluatorsPageLoaderGql } from "@butterpaper/pages/evaluators/evaluatorsPageLoader";
+import { GlobalEvaluatorsTable } from "@butterpaper/pages/evaluators/GlobalEvaluatorsTable";
 
 export const EvaluatorsPage = () => {
   const loaderData = useLoaderData<EvaluatorsPageLoaderType>();

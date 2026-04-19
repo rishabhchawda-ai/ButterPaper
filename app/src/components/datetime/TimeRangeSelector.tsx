@@ -2,10 +2,10 @@ import { css } from "@emotion/react";
 import type { PropsWithChildren } from "react";
 import { Dialog, DialogTrigger } from "react-aria-components";
 
-import { usePreferencesContext } from "@phoenix/contexts";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { getTimeZoneShortName } from "@phoenix/utils/timeFormatUtils";
-import { getLocale, getTimeZone } from "@phoenix/utils/timeUtils";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { getTimeZoneShortName } from "@butterpaper/utils/timeFormatUtils";
+import { getLocale, getTimeZone } from "@butterpaper/utils/timeUtils";
 
 import { Button } from "../core/button";
 import { Heading, Text } from "../core/content";

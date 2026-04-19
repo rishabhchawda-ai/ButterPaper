@@ -24,10 +24,10 @@ import {
   SelectValue,
   Text,
   TextField,
-} from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import type { SizingProps } from "@phoenix/components/core/types";
+} from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import type { SizingProps } from "@butterpaper/components/core/types";
 
 type MappingMode = "path" | "literal";
 

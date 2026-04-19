@@ -34,7 +34,7 @@ from ldap3.utils.dn import parse_dn
 from pyasn1.codec.ber import decoder, encoder
 from typing_extensions import Self
 
-from phoenix.server.ldap import canonicalize_dn
+from butterpaper.server.ldap import canonicalize_dn
 
 # Configure debug logging
 logger = logging.getLogger(__name__)

@@ -24,23 +24,23 @@ import React, {
 import { graphql, readInlineData } from "react-relay";
 import { Link, useNavigate } from "react-router";
 
-import { Flex, Icon, Icons, Text } from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { EvaluatorKindToken } from "@phoenix/components/evaluators/EvaluatorKindToken";
-import { GenerativeProviderIcon } from "@phoenix/components/generative";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableExpandButton } from "@phoenix/components/table/TableExpandButton";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import type { EvaluatorsTable_row$key } from "@phoenix/pages/evaluators/__generated__/EvaluatorsTable_row.graphql";
+import { Flex, Icon, Icons, Text } from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { EvaluatorKindToken } from "@butterpaper/components/evaluators/EvaluatorKindToken";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableExpandButton } from "@butterpaper/components/table/TableExpandButton";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import type { EvaluatorsTable_row$key } from "@butterpaper/pages/evaluators/__generated__/EvaluatorsTable_row.graphql";
 import type {
   EvaluatorFilter,
   EvaluatorSort,
-} from "@phoenix/pages/evaluators/__generated__/GlobalEvaluatorsTableEvaluatorsQuery.graphql";
-import { useEvaluatorsFilterContext } from "@phoenix/pages/evaluators/EvaluatorsFilterProvider";
-import { GlobalEvaluatorsEmptyState } from "@phoenix/pages/evaluators/GlobalEvaluatorsEmptyState";
-import { PromptCell } from "@phoenix/pages/evaluators/PromptCell";
-import { isModelProvider } from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/pages/evaluators/__generated__/GlobalEvaluatorsTableEvaluatorsQuery.graphql";
+import { useEvaluatorsFilterContext } from "@butterpaper/pages/evaluators/EvaluatorsFilterProvider";
+import { GlobalEvaluatorsEmptyState } from "@butterpaper/pages/evaluators/GlobalEvaluatorsEmptyState";
+import { PromptCell } from "@butterpaper/pages/evaluators/PromptCell";
+import { isModelProvider } from "@butterpaper/utils/generativeUtils";
 
 export const convertEvaluatorSortToTanstackSort = (
   sort: EvaluatorSort | null | undefined

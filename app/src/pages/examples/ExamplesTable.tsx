@@ -17,25 +17,25 @@ import {
 import { graphql, usePaginationFragment } from "react-relay";
 import { useNavigate } from "react-router";
 
-import { CopyToClipboardButton } from "@phoenix/components";
-import { Link } from "@phoenix/components/core/Link";
-import { DatasetSplits } from "@phoenix/components/datasetSplit/DatasetSplits";
+import { CopyToClipboardButton } from "@butterpaper/components";
+import { Link } from "@butterpaper/components/core/Link";
+import { DatasetSplits } from "@butterpaper/components/datasetSplit/DatasetSplits";
 import {
   CellWithControlsWrap,
   CompactJSONCell,
-} from "@phoenix/components/table";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
-import { addRangeToSelection } from "@phoenix/components/table/selectionUtils";
+} from "@butterpaper/components/table";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
+import { addRangeToSelection } from "@butterpaper/components/table/selectionUtils";
 import {
   getCommonPinningStyles,
   selectableTableCSS,
-} from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { useDatasetContext } from "@phoenix/contexts/DatasetContext";
-import type { ExamplesCache } from "@phoenix/pages/examples/ExamplesFilterContext";
-import { useExamplesFilterContext } from "@phoenix/pages/examples/ExamplesFilterContext";
-import type { Mutable } from "@phoenix/typeUtils";
-import { makeSafeColumnId } from "@phoenix/utils/tableUtils";
+} from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { useDatasetContext } from "@butterpaper/contexts/DatasetContext";
+import type { ExamplesCache } from "@butterpaper/pages/examples/ExamplesFilterContext";
+import { useExamplesFilterContext } from "@butterpaper/pages/examples/ExamplesFilterContext";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { makeSafeColumnId } from "@butterpaper/utils/tableUtils";
 
 import type { examplesLoaderQuery$data } from "./__generated__/examplesLoaderQuery.graphql";
 import type { ExamplesTableFragment$key } from "./__generated__/ExamplesTableFragment.graphql";

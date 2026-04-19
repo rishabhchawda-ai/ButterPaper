@@ -6,8 +6,8 @@ from unittest.mock import patch
 
 import pytest
 
-from phoenix.server.daemons.generative_model_store import GenerativeModelStore
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.daemons.generative_model_store import GenerativeModelStore
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 

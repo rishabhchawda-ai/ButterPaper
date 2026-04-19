@@ -1,11 +1,11 @@
-import { AGENT_SYSTEM_PROMPT } from "@phoenix/agent/chat/systemPrompt";
-import { createDefaultAgentCapabilities } from "@phoenix/agent/extensions/capabilities";
+import { AGENT_SYSTEM_PROMPT } from "@butterpaper/agent/chat/systemPrompt";
+import { createDefaultAgentCapabilities } from "@butterpaper/agent/extensions/capabilities";
 
 import { createAgentStore } from "../agentStore";
 
 describe("agentStore", () => {
   beforeEach(() => {
-    localStorage.removeItem("arize-phoenix-agent");
+    localStorage.removeItem("ButterPaper-agent");
   });
 
   describe("createSession", () => {
@@ -114,7 +114,7 @@ describe("agentStore", () => {
   describe("persist migration", () => {
     it("migrates legacy debug flags into capabilities", async () => {
       localStorage.setItem(
-        "arize-phoenix-agent",
+        "ButterPaper-agent",
         JSON.stringify({
           state: {
             isOpen: false,

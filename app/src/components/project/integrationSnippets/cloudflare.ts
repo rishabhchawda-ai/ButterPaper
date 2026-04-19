@@ -3,7 +3,7 @@ export function getCloudflareCodePython({
 }: {
   projectName: string;
 }): string {
-  return `from phoenix.otel import register
+  return `from ButterPaper.otel import register
 import os
 
 tracer_provider = register(
@@ -30,7 +30,7 @@ export function getCloudflareCodeTypescript({
 }: {
   projectName: string;
 }): string {
-  return `import { register } from "@arizeai/phoenix-otel";
+  return `import { register } from "@ButterPaperai/ButterPaper-otel";
 import { OpenAIInstrumentation } from "@arizeai/openinference-instrumentation-openai";
 import OpenAI from "openai";
 

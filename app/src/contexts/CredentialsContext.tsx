@@ -6,8 +6,8 @@ import type {
   CredentialsProps,
   CredentialsState,
   CredentialsStore,
-} from "@phoenix/store/credentialsStore";
-import { createCredentialsStore } from "@phoenix/store/credentialsStore";
+} from "@butterpaper/store/credentialsStore";
+import { createCredentialsStore } from "@butterpaper/store/credentialsStore";
 
 export const CredentialsContext = createContext<CredentialsStore | null>(null);
 

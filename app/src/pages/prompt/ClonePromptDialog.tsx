@@ -15,20 +15,20 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
-import { CodeEditorFieldWrapper, JSONEditor } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import { CodeEditorFieldWrapper, JSONEditor } from "@butterpaper/components/code";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
-import type { ClonePromptDialogMutation } from "@phoenix/pages/prompt/__generated__/ClonePromptDialogMutation.graphql";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
-import { validateIdentifier } from "@phoenix/utils/identifierUtils";
-import { isJSONObjectString } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/components/core/dialog";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
+import type { ClonePromptDialogMutation } from "@butterpaper/pages/prompt/__generated__/ClonePromptDialogMutation.graphql";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
+import { validateIdentifier } from "@butterpaper/utils/identifierUtils";
+import { isJSONObjectString } from "@butterpaper/utils/jsonUtils";
 
 export const ClonePromptDialog = ({
   promptId,

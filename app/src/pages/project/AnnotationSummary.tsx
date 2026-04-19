@@ -11,24 +11,24 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import type { AnnotationConfig } from "@phoenix/components/annotation";
-import { MeanScore } from "@phoenix/components/annotation/MeanScore";
+} from "@butterpaper/components";
+import type { AnnotationConfig } from "@butterpaper/components/annotation";
+import { MeanScore } from "@butterpaper/components/annotation/MeanScore";
 import {
   ChartTooltipDivider,
   ChartTooltipItem,
   useSequentialChartColors,
-} from "@phoenix/components/chart";
+} from "@butterpaper/components/chart";
 import type {
   ComponentSize,
   SizingProps,
-} from "@phoenix/components/core/types";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { useTimeRange } from "@phoenix/components/datetime";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useWordColor } from "@phoenix/hooks/useWordColor";
-import type { Mutable } from "@phoenix/typeUtils";
-import { formatPercent } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components/core/types";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { useTimeRange } from "@butterpaper/components/datetime";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useWordColor } from "@butterpaper/hooks/useWordColor";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { formatPercent } from "@butterpaper/utils/numberFormatUtils";
 
 import type { AnnotationSummaryQuery } from "./__generated__/AnnotationSummaryQuery.graphql";
 import type { AnnotationSummaryValueFragment$key } from "./__generated__/AnnotationSummaryValueFragment.graphql";

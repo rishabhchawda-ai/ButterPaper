@@ -1,4 +1,4 @@
-import { Token } from "@phoenix/components/core/token";
+import { Token } from "@butterpaper/components/core/token";
 
 export function SequenceNumberToken({
   sequenceNumber,

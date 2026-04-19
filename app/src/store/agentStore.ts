@@ -3,14 +3,14 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools, persist } from "zustand/middleware";
 
-import { AGENT_SYSTEM_PROMPT } from "@phoenix/agent/chat/systemPrompt";
-import type { AgentUIMessage } from "@phoenix/agent/chat/types";
+import { AGENT_SYSTEM_PROMPT } from "@butterpaper/agent/chat/systemPrompt";
+import type { AgentUIMessage } from "@butterpaper/agent/chat/types";
 import {
   createDefaultAgentCapabilities,
   type AgentCapabilities,
   type AgentCapabilityKey,
-} from "@phoenix/agent/extensions/capabilities";
-import type { PendingElicitation } from "@phoenix/agent/tools/elicit";
+} from "@butterpaper/agent/extensions/capabilities";
+import type { PendingElicitation } from "@butterpaper/agent/tools/elicit";
 
 import type { ModelConfig } from "./playground/types";
 
@@ -138,7 +138,7 @@ export interface AgentState extends AgentProps {
  * Creates a Zustand store for managing agent UI state and conversation sessions.
  *
  * The store is wrapped with devtools (for Redux DevTools inspection) and
- * persist (to local storage under "arize-phoenix-agent"). The `isOpen`
+ * persist (to local storage under "ButterPaper-agent"). The `isOpen`
  * property is excluded from persistence so the panel always starts closed.
  *
  * @param initialProps - Optional overrides for the default store properties.
@@ -386,7 +386,7 @@ export const createAgentStore = (initialProps?: Partial<AgentProps>) => {
 
   return create<AgentState>()(
     persist(devtools(agentStore, { name: "agentStore" }), {
-      name: "arize-phoenix-agent",
+      name: "ButterPaper-agent",
       version: 3,
       migrate: (persisted, version) => {
         const state = persisted as Partial<AgentProps> & {

@@ -1,10 +1,10 @@
 import type { Ref } from "react";
 
-import type { NumberFieldProps } from "@phoenix/components";
-import { Flex, Input, NumberField, Text } from "@phoenix/components";
-import { AnnotationInputExplanation } from "@phoenix/components/annotation/AnnotationInputExplanation";
-import { AnnotationInputLabel } from "@phoenix/components/annotation/AnnotationInputLabel";
-import type { AnnotationConfigContinuous } from "@phoenix/pages/settings/types";
+import type { NumberFieldProps } from "@butterpaper/components";
+import { Flex, Input, NumberField, Text } from "@butterpaper/components";
+import { AnnotationInputExplanation } from "@butterpaper/components/annotation/AnnotationInputExplanation";
+import { AnnotationInputLabel } from "@butterpaper/components/annotation/AnnotationInputLabel";
+import type { AnnotationConfigContinuous } from "@butterpaper/pages/settings/types";
 
 import type { AnnotationInputPropsBase } from "./types";
 

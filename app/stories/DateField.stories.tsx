@@ -1,13 +1,13 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { DateFieldProps, DateValue } from "@phoenix/components";
+import type { DateFieldProps, DateValue } from "@butterpaper/components";
 import {
   DateField,
   DateInput,
   DateSegment,
   I18nProvider,
   Label,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Date Field",

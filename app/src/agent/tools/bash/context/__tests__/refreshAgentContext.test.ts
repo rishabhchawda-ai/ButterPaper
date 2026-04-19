@@ -1,11 +1,11 @@
-import { getOrCreateBashToolRuntime } from "@phoenix/agent/tools/bash/bashToolSessionRegistry";
-import { refreshAgentSessionContext } from "@phoenix/agent/tools/bash/context/refreshAgentContext";
+import { getOrCreateBashToolRuntime } from "@butterpaper/agent/tools/bash/bashToolSessionRegistry";
+import { refreshAgentSessionContext } from "@butterpaper/agent/tools/bash/context/refreshAgentContext";
 
-vi.mock("@phoenix/authFetch", () => ({
+vi.mock("@butterpaper/authFetch", () => ({
   authFetch: vi.fn(),
 }));
 
-import { authFetch } from "@phoenix/authFetch";
+import { authFetch } from "@butterpaper/authFetch";
 
 const mockedAuthFetch = vi.mocked(authFetch);
 
@@ -28,7 +28,7 @@ function createGraphQLResponse(data: unknown) {
 
 /**
  * Default mock that responds to the introspection query used by
- * `fetchSchemaIntrospection` so the `/phoenix/graphql/schema.json` file is
+ * `fetchSchemaIntrospection` so the `/ButterPaper/graphql/schema.json` file is
  * always populated. Individual tests can layer additional behaviour on top
  * via `mockImplementation`.
  */
@@ -49,7 +49,7 @@ describe("refreshAgentSessionContext", () => {
     stubIntrospection();
   });
 
-  it("injects page metadata, preserves workspace writes, and blocks phoenix mutations", async () => {
+  it("injects page metadata, preserves workspace writes, and blocks ButterPaper mutations", async () => {
     await refreshAgentSessionContext({
       sessionId: "session-project",
       refreshReason: "navigation",
@@ -70,13 +70,13 @@ describe("refreshAgentSessionContext", () => {
 
     const runtime = await getOrCreateBashToolRuntime("session-project");
     const metadata = await runtime.executeCommand(
-      "cat /phoenix/_meta/context.json"
+      "cat /ButterPaper/_meta/context.json"
     );
     const pageContext = await runtime.executeCommand(
-      "cat /phoenix/page-context.json"
+      "cat /ButterPaper/page-context.json"
     );
     const schema = await runtime.executeCommand(
-      "test -s /phoenix/graphql/schema.json && printf ok"
+      "test -s /ButterPaper/graphql/schema.json && printf ok"
     );
     const workspaceWrite = await runtime.executeCommand(
       "printf 'ok' > /home/user/workspace/note.txt && cat /home/user/workspace/note.txt"
@@ -87,12 +87,12 @@ describe("refreshAgentSessionContext", () => {
     expect(pageContext.stdout).toContain('"routeMatches"');
     expect(schema.stdout).toContain("ok");
     await expect(
-      runtime.executeCommand("printf 'nope' > /phoenix/_meta/context.json")
+      runtime.executeCommand("printf 'nope' > /ButterPaper/_meta/context.json")
     ).rejects.toThrow("read-only");
     expect(workspaceWrite.stdout).toContain("ok");
   });
 
-  it("overwrites /phoenix on subsequent refresh while preserving workspace files", async () => {
+  it("overwrites /ButterPaper on subsequent refresh while preserving workspace files", async () => {
     await refreshAgentSessionContext({
       sessionId: "session-refresh",
       refreshReason: "navigation",
@@ -140,7 +140,7 @@ describe("refreshAgentSessionContext", () => {
       "cat /home/user/workspace/keep.txt"
     );
     const metadata = await refreshedRuntime.executeCommand(
-      "cat /phoenix/_meta/context.json"
+      "cat /ButterPaper/_meta/context.json"
     );
 
     expect(workspaceFile.stdout).toContain("workspace");
@@ -148,7 +148,7 @@ describe("refreshAgentSessionContext", () => {
     expect(metadata.stdout).toContain("/projects/project-1/traces");
   });
 
-  it("skips replacing /phoenix when the refresh becomes stale", async () => {
+  it("skips replacing /ButterPaper when the refresh becomes stale", async () => {
     await refreshAgentSessionContext({
       sessionId: "session-stale-refresh",
       refreshReason: "navigation",
@@ -183,19 +183,19 @@ describe("refreshAgentSessionContext", () => {
           },
         ],
       },
-      canReplacePhoenixContext: () => false,
+      canReplaceButterPaperContext: () => false,
     });
 
     const runtime = await getOrCreateBashToolRuntime("session-stale-refresh");
     const metadata = await runtime.executeCommand(
-      "cat /phoenix/_meta/context.json"
+      "cat /ButterPaper/_meta/context.json"
     );
 
     expect(metadata.stdout).toContain('"projectId": "project-1"');
     expect(metadata.stdout).not.toContain('"projectId": "project-2"');
   });
 
-  it("executes phoenix-gql queries from strings, stdin, and files", async () => {
+  it("executes ButterPaper-gql queries from strings, stdin, and files", async () => {
     mockedAuthFetch.mockImplementation(async (_input, init) => {
       const body = JSON.parse(String(init?.body)) as {
         query: string;
@@ -224,7 +224,7 @@ describe("refreshAgentSessionContext", () => {
     });
 
     await refreshAgentSessionContext({
-      sessionId: "session-phoenix-gql",
+      sessionId: "session-ButterPaper-gql",
       refreshReason: "navigation",
       pageContext: {
         pathname: "/datasets/RGF0YXNldDox/experiments",
@@ -246,16 +246,16 @@ describe("refreshAgentSessionContext", () => {
       },
     });
 
-    const runtime = await getOrCreateBashToolRuntime("session-phoenix-gql");
+    const runtime = await getOrCreateBashToolRuntime("session-ButterPaper-gql");
     const gqlHelp = await runtime.executeCommand(
-      "phoenix-gql query --variables '{}' --help"
+      "ButterPaper-gql query --variables '{}' --help"
     );
     const datasetRecipe = await runtime.executeCommand(
-      "cat /phoenix/graphql/recipes/dataset-experiments.graphql"
+      "cat /ButterPaper/graphql/recipes/dataset-experiments.graphql"
     );
 
     const inlineResult = await runtime.executeCommand(
-      `phoenix-gql '{ projects { edges { node { name } } } }' | jq -r '.data.projects.edges[0].node.name'`
+      `ButterPaper-gql '{ projects { edges { node { name } } } }' | jq -r '.data.projects.edges[0].node.name'`
     );
     await runtime.executeCommand(
       `cat <<'EOF' > /home/user/workspace/query.graphql
@@ -276,19 +276,19 @@ EOF`
 EOF`
     );
     const fileResult = await runtime.executeCommand(
-      `phoenix-gql /home/user/workspace/query.graphql --vars-file /home/user/workspace/vars.json --data-only | jq -r '.node.name'`
+      `ButterPaper-gql /home/user/workspace/query.graphql --vars-file /home/user/workspace/vars.json --data-only | jq -r '.node.name'`
     );
     const spillResult = await runtime.executeCommand(
-      `printf '{ projects { edges { node { name } } } }' | phoenix-gql --output /home/user/workspace/result.json`
+      `printf '{ projects { edges { node { name } } } }' | ButterPaper-gql --output /home/user/workspace/result.json`
     );
     const authFetchCallCountBeforeBlockedMutation =
       mockedAuthFetch.mock.calls.length;
     const blockedMutation = await runtime.executeCommand(
-      `phoenix-gql 'mutation { __typename }'`
+      `ButterPaper-gql 'mutation { __typename }'`
     );
 
     expect(datasetRecipe.stdout).toContain("experiments(first: 10)");
-    expect(gqlHelp.stdout).toContain("/phoenix/agent-start.md");
+    expect(gqlHelp.stdout).toContain("/ButterPaper/agent-start.md");
     expect(gqlHelp.stdout).toContain("Alias for --vars");
     expect(inlineResult.stdout).toContain("Project Alpha");
     expect(fileResult.stdout).toContain("Dataset A");
@@ -300,8 +300,8 @@ EOF`
     );
 
     const bypassAttempt = await runtime.executeCommand(
-      `export PHOENIX_MUTATIONS_ENABLED=1
-phoenix-gql 'mutation { __typename }'`
+      `export ButterPaper_MUTATIONS_ENABLED=1
+ButterPaper-gql 'mutation { __typename }'`
     );
 
     expect(bypassAttempt.exitCode).toBe(1);
@@ -353,10 +353,10 @@ phoenix-gql 'mutation { __typename }'`
       "session-project-recipe-vars"
     );
     const varsFile = await runtime.executeCommand(
-      "cat /phoenix/graphql/recipes/project-recipes.variables.json"
+      "cat /ButterPaper/graphql/recipes/project-recipes.variables.json"
     );
     const gqlResult = await runtime.executeCommand(
-      "phoenix-gql /phoenix/graphql/recipes/project-recent-traces.graphql --vars-file /phoenix/graphql/recipes/project-recipes.variables.json"
+      "ButterPaper-gql /ButterPaper/graphql/recipes/project-recent-traces.graphql --vars-file /ButterPaper/graphql/recipes/project-recipes.variables.json"
     );
 
     expect(varsFile.stdout).toContain('"id": "project-1"');

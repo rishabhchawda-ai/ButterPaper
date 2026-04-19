@@ -3,7 +3,7 @@ import { Controller, useForm } from "react-hook-form";
 import { graphql, useMutation } from "react-relay";
 import { useNavigate } from "react-router";
 
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Alert,
   Button,
@@ -33,12 +33,12 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import { GradientCircle } from "@phoenix/components/project/GradientCircle";
-import { URI_SAFE_PATTERN } from "@phoenix/constants";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import { GradientCircle } from "@butterpaper/components/project/GradientCircle";
+import { URI_SAFE_PATTERN } from "@butterpaper/constants";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { NewProjectButtonCreateProjectMutation } from "./__generated__/NewProjectButtonCreateProjectMutation.graphql";
 import { GRADIENT_PRESETS } from "./ProjectForm";

@@ -26,9 +26,9 @@ import {
   SelectChevronUpDownIcon,
   Text,
   Token,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 
 import type { DatasetSelectWithSplitsQuery } from "./__generated__/DatasetSelectWithSplitsQuery.graphql";
 

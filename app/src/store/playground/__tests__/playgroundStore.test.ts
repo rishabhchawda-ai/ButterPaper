@@ -1,8 +1,8 @@
-import type { InvocationParameter } from "@phoenix/components/playground/model/InvocationParametersFormFields";
+import type { InvocationParameter } from "@butterpaper/components/playground/model/InvocationParametersFormFields";
 import {
   DEFAULT_MODEL_NAME,
   DEFAULT_MODEL_PROVIDER,
-} from "@phoenix/constants/generativeConstants";
+} from "@butterpaper/constants/generativeConstants";
 
 import {
   _resetInstanceId,

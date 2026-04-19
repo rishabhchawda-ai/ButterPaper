@@ -16,17 +16,17 @@ import {
   Text,
   Toolbar,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { FloatingToolbarContainer } from "@phoenix/components/core/toolbar/FloatingToolbarContainer";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/core/dialog";
+import { FloatingToolbarContainer } from "@butterpaper/components/core/toolbar/FloatingToolbarContainer";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 interface SelectedExperiment {
   id: string;

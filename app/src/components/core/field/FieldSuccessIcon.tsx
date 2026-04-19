@@ -1,4 +1,4 @@
-import { Icon, Icons } from "@phoenix/components/core/icon";
+import { Icon, Icons } from "@butterpaper/components/core/icon";
 
 export const FieldSuccessIcon = () => {
   return (

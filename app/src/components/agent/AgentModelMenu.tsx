@@ -1,8 +1,8 @@
 import {
   ModelMenu,
   type ModelMenuProps,
-} from "@phoenix/components/generative/ModelMenu";
-import { useAgentContext } from "@phoenix/contexts/AgentContext";
+} from "@butterpaper/components/generative/ModelMenu";
+import { useAgentContext } from "@butterpaper/contexts/AgentContext";
 
 export function AgentModelMenu(props: Omit<ModelMenuProps, "isDisabled">) {
   const isDisabled = useAgentContext((state) =>

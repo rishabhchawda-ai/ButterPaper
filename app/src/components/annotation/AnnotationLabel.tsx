@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import type { PropsWithChildren } from "react";
 
-import { AnnotationNameAndValue } from "@phoenix/components/annotation/AnnotationNameAndValue";
+import { AnnotationNameAndValue } from "@butterpaper/components/annotation/AnnotationNameAndValue";
 
 import type { Annotation, AnnotationDisplayPreference } from "./types";
 

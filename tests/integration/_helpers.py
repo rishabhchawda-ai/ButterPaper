@@ -71,7 +71,7 @@ from starlette.responses import JSONResponse, RedirectResponse, Response
 from strawberry.relay import GlobalID
 from typing_extensions import Self, TypeAlias, assert_never, override
 
-from phoenix.auth import (
+from butterpaper.auth import (
     DEFAULT_ADMIN_EMAIL,
     DEFAULT_ADMIN_PASSWORD,
     DEFAULT_ADMIN_USERNAME,
@@ -81,15 +81,15 @@ from phoenix.auth import (
     PHOENIX_REFRESH_TOKEN_COOKIE_NAME,
     sanitize_email,
 )
-from phoenix.config import (
+from butterpaper.config import (
     ENV_PHOENIX_SQL_DATABASE_SCHEMA,
     ENV_PHOENIX_SQL_DATABASE_URL,
 )
-from phoenix.db.engines import get_async_db_url
-from phoenix.server.api.auth import IsAdmin
-from phoenix.server.api.exceptions import Unauthorized
-from phoenix.server.api.input_types.UserRoleInput import UserRoleInput
-from phoenix.server.thread_server import ThreadServer
+from butterpaper.db.engines import get_async_db_url
+from butterpaper.server.api.auth import IsAdmin
+from butterpaper.server.api.exceptions import Unauthorized
+from butterpaper.server.api.input_types.UserRoleInput import UserRoleInput
+from butterpaper.server.thread_server import ThreadServer
 
 _DB_BACKEND: TypeAlias = Literal["sqlite", "postgresql"]
 
@@ -2272,7 +2272,7 @@ def _ensure_endpoint_coverage_is_exhaustive() -> None:
 
     from fastapi.routing import APIRoute
 
-    from phoenix.server.api.routers.v1 import create_v1_router
+    from butterpaper.server.api.routers.v1 import create_v1_router
 
     # Get all actual routes from the v1 router
     router = create_v1_router(authentication_enabled=False)

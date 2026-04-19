@@ -7,7 +7,7 @@ import {
   useReactTable,
 } from "@tanstack/react-table";
 
-import { Button, Icon, Icons } from "@phoenix/components";
+import { Button, Icon, Icons } from "@butterpaper/components";
 
 import { paginationCSS, tableCSS } from "./styles";
 import { TableEmpty } from "./TableEmpty";

@@ -24,9 +24,9 @@ import {
   PopoverArrow,
   SearchField,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import type { TransferTracesButtonTransferMutation } from "@phoenix/pages/project/__generated__/TransferTracesButtonTransferMutation.graphql";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import type { TransferTracesButtonTransferMutation } from "@butterpaper/pages/project/__generated__/TransferTracesButtonTransferMutation.graphql";
 
 import type { TransferTracesButton_projects$key } from "./__generated__/TransferTracesButton_projects.graphql";
 import type { TransferTracesButtonProjectsQuery } from "./__generated__/TransferTracesButtonProjectsQuery.graphql";

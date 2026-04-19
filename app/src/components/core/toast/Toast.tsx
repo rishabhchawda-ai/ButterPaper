@@ -5,15 +5,15 @@ import {
   UNSTABLE_ToastContent as AriaToastContent,
 } from "react-aria-components";
 
-import { Button } from "@phoenix/components/core/button";
-import { Text } from "@phoenix/components/core/content";
-import { Icon, Icons } from "@phoenix/components/core/icon";
-import { toastCss } from "@phoenix/components/core/toast/styles";
+import { Button } from "@butterpaper/components/core/button";
+import { Text } from "@butterpaper/components/core/content";
+import { Icon, Icons } from "@butterpaper/components/core/icon";
+import { toastCss } from "@butterpaper/components/core/toast/styles";
 import {
   type NotificationParams,
   toastQueue,
-} from "@phoenix/contexts/NotificationContext";
-import { useTheme } from "@phoenix/contexts/ThemeContext";
+} from "@butterpaper/contexts/NotificationContext";
+import { useTheme } from "@butterpaper/contexts/ThemeContext";
 
 const iconFromVariant = (
   variant: "success" | "error" | "default" | undefined

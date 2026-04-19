@@ -24,13 +24,13 @@ import {
   Link,
   LinkButton,
   Token,
-} from "@phoenix/components";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
-import { CellWithControlsWrap, TextCell } from "@phoenix/components/table";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { useViewerCanModify } from "@phoenix/contexts";
-import { usePromptsFilterContext } from "@phoenix/pages/prompts/PromptsFilterProvider";
+} from "@butterpaper/components";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
+import { CellWithControlsWrap, TextCell } from "@butterpaper/components/table";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { useViewerCanModify } from "@butterpaper/contexts";
+import { usePromptsFilterContext } from "@butterpaper/pages/prompts/PromptsFilterProvider";
 
 import type { PromptsTable_prompts$key } from "./__generated__/PromptsTable_prompts.graphql";
 import type { PromptsTablePromptsQuery } from "./__generated__/PromptsTablePromptsQuery.graphql";

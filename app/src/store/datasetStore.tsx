@@ -3,7 +3,7 @@ import type { StateCreator } from "zustand";
 import { create } from "zustand";
 import { devtools } from "zustand/middleware";
 
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 
 import type { datasetStore_latestVersionQuery } from "./__generated__/datasetStore_latestVersionQuery.graphql";
 

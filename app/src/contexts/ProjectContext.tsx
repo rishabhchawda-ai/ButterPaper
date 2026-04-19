@@ -6,8 +6,8 @@ import type {
   CreateProjectStoreProps,
   ProjectState,
   ProjectStore,
-} from "@phoenix/store/projectStore";
-import { createProjectStore } from "@phoenix/store/projectStore";
+} from "@butterpaper/store/projectStore";
+import { createProjectStore } from "@butterpaper/store/projectStore";
 
 export const ProjectContext = createContext<ProjectStore | null>(null);
 

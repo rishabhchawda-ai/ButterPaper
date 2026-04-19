@@ -4,8 +4,8 @@ from typing import Any
 
 import pytest
 
-from phoenix.config import OAuth2ClientConfig
-from phoenix.server.oauth2 import OAuth2Client, OAuth2Clients
+from butterpaper.config import OAuth2ClientConfig
+from butterpaper.server.oauth2 import OAuth2Client, OAuth2Clients
 
 # Common test configuration constants
 # Note: Optional features (groups, roles) are excluded - tests add them explicitly

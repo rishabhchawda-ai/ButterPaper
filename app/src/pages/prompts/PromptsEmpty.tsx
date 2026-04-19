@@ -9,7 +9,7 @@ import {
   Text,
   Video,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export function PromptsEmpty() {
   const navigate = useNavigate();
@@ -28,14 +28,14 @@ export function PromptsEmpty() {
               Create and manage prompt templates for your AI applications.
             </Text>
             <Video
-              src="https://storage.googleapis.com/arize-phoenix-assets/assets/videos/prompts.mp4"
+              src="https://storage.googleapis.com/ButterPaper-assets/assets/videos/prompts.mp4"
               autoPlay
               muted
               loop
             />
             <Flex direction="row" gap="size-200">
               <ExternalLinkButton
-                href="https://arize.com/docs/phoenix/get-started/get-started-prompt-playground"
+                href="https://ButterPaper.com/docs/ButterPaper/get-started/get-started-prompt-playground"
                 target="_blank"
                 leadingVisual={<Icon svg={<Icons.BookOutline />} />}
               >

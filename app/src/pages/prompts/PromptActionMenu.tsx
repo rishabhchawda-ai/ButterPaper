@@ -11,8 +11,8 @@ import {
   MenuTrigger,
   Modal,
   Popover,
-} from "@phoenix/components";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
+} from "@butterpaper/components";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
 
 import { DeletePromptDialog } from "./DeletePromptDialog";
 

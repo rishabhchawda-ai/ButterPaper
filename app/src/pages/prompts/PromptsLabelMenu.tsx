@@ -18,9 +18,9 @@ import {
   SearchField,
   Token,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import type { PromptsLabelMenuQuery } from "@phoenix/pages/prompts/__generated__/PromptsLabelMenuQuery.graphql";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import type { PromptsLabelMenuQuery } from "@butterpaper/pages/prompts/__generated__/PromptsLabelMenuQuery.graphql";
 
 type PromptsLabelMenuProps = {
   onSelectionChange: (labelIds: string[]) => void;

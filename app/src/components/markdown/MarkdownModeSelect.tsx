@@ -8,7 +8,7 @@ import {
   SelectChevronUpDownIcon,
   SelectItem,
   SelectValue,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { useMarkdownMode } from "./MarkdownDisplayContext";
 import type { MarkdownDisplayMode } from "./types";

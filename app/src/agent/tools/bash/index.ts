@@ -28,7 +28,7 @@ export type {
   BashToolRuntime,
 } from "./bashToolTypes";
 
-// --- Page context (drives the /phoenix virtual filesystem) ---
+// --- Page context (drives the /ButterPaper virtual filesystem) ---
 export { useCurrentAgentPageContext } from "./context/pageContext";
 export { refreshAgentSessionContext } from "./context/refreshAgentContext";
 export type {

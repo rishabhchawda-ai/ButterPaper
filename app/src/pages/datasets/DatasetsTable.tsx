@@ -29,21 +29,21 @@ import {
   Link,
   LinkButton,
   Token,
-} from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { StopPropagation } from "@phoenix/components/StopPropagation";
+} from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { StopPropagation } from "@butterpaper/components/StopPropagation";
 import {
   CellWithControlsWrap,
   CompactJSONCell,
-} from "@phoenix/components/table";
+} from "@butterpaper/components/table";
 import {
   getCommonPinningStyles,
   selectableTableCSS,
-} from "@phoenix/components/table/styles";
-import { TableEmptyWrap } from "@phoenix/components/table/TableEmptyWrap";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { useNotifySuccess, useViewerCanModify } from "@phoenix/contexts";
-import { makeSafeColumnId } from "@phoenix/utils/tableUtils";
+} from "@butterpaper/components/table/styles";
+import { TableEmptyWrap } from "@butterpaper/components/table/TableEmptyWrap";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { useNotifySuccess, useViewerCanModify } from "@butterpaper/contexts";
+import { makeSafeColumnId } from "@butterpaper/utils/tableUtils";
 
 import type { DatasetsTable_datasets$key } from "./__generated__/DatasetsTable_datasets.graphql";
 import type {

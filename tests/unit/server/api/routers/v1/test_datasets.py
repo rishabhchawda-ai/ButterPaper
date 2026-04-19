@@ -14,10 +14,10 @@ from pandas.testing import assert_frame_equal
 from sqlalchemy import select
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.types.Dataset import Dataset
-from phoenix.server.api.types.DatasetVersion import DatasetVersion
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.types.Dataset import Dataset
+from butterpaper.server.api.types.DatasetVersion import DatasetVersion
+from butterpaper.server.types import DbSessionFactory
 
 
 async def test_get_simple_dataset(
@@ -1473,7 +1473,7 @@ async def test_post_dataset_upload_append_with_splits(
 
 class TestBuildFlattenPlan:
     def test_ignores_unselected_flatten_keys(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows = [
             {
@@ -1495,7 +1495,7 @@ class TestBuildFlattenPlan:
         assert output_plan.flatten_map == {}
 
     def test_allows_duplicate_children_across_different_buckets(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows = [{"input": {"text": "Hi"}, "output": {"text": "Hello"}}]
 
@@ -1511,7 +1511,7 @@ class TestBuildFlattenPlan:
         assert output_plan.flatten_map == {"output": frozenset(["text"])}
 
     def test_rejects_duplicate_children_within_same_bucket(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows = [{"input": {"text": "Hi"}, "output": {"text": "Hello"}}]
 
@@ -1528,7 +1528,7 @@ class TestBuildFlattenPlan:
             )
 
     def test_allows_flatten_keys_used_for_split_selection(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows = [{"input": {"text": "Hi"}, "split": "train"}]
 
@@ -1543,7 +1543,7 @@ class TestBuildFlattenPlan:
         assert input_plan.flatten_map == {"input": frozenset(["text"])}
 
     def test_rejects_conflict_with_selected_sibling_key_in_same_bucket(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows = [{"input": {"text": "Hi"}, "text": "plain"}]
 
@@ -1560,7 +1560,7 @@ class TestBuildFlattenPlan:
             )
 
     def test_rejects_rows_with_non_object_flatten_values(self) -> None:
-        from phoenix.server.api.routers.v1.datasets import _build_flatten_plans
+        from butterpaper.server.api.routers.v1.datasets import _build_flatten_plans
 
         rows: list[dict[str, Any]] = [{"input": {"text": "Hi"}}, {"input": "plain text"}]
 

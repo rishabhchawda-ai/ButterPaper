@@ -1,7 +1,7 @@
 import type {
   ColorValue,
   TextColorValue,
-} from "@phoenix/components/core/types";
+} from "@butterpaper/components/core/types";
 
 import { colorValue } from "../utils";
 

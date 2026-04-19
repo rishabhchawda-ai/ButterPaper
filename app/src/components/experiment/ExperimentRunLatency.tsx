@@ -1,4 +1,4 @@
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
 
 export function ExperimentRunLatency({
   latencyMs,

@@ -8,9 +8,9 @@ import {
   Icons,
   Keyboard,
   VisuallyHidden,
-} from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { useModifierKey } from "@phoenix/hooks/useModifierKey";
+} from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { useModifierKey } from "@butterpaper/hooks/useModifierKey";
 
 import type { PlaygroundRunButtonDismissMutation } from "./__generated__/PlaygroundRunButtonDismissMutation.graphql";
 import type { PlaygroundRunButtonStopMutation } from "./__generated__/PlaygroundRunButtonStopMutation.graphql";

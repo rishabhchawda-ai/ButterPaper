@@ -33,7 +33,7 @@ export {
 export {
   getOtelInitCodePython,
   getOtelInitCodeTypescript,
-} from "./phoenixOtel";
+} from "./ButterPaperOtel";
 export {
   getPerplexityCodePython,
   getPerplexityCodeTypescript,

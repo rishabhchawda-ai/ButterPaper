@@ -2,8 +2,8 @@ from typing import Any, Mapping, NamedTuple, Optional
 
 import pytest
 
-from phoenix.db import models
-from phoenix.server.cost_tracking.cost_details_calculator import SpanCostDetailsCalculator
+from butterpaper.db import models
+from butterpaper.server.cost_tracking.cost_details_calculator import SpanCostDetailsCalculator
 
 
 class _Cost(NamedTuple):

@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { jsonLiteralSchema } from "@phoenix/schemas/jsonLiteralSchema";
+import { jsonLiteralSchema } from "@butterpaper/schemas/jsonLiteralSchema";
 
 export const textPartSchema = z.object({
   text: z.object({

@@ -107,158 +107,158 @@ const PYTHON_INTEGRATIONS: IntegrationLinkProps[] = [
   {
     name: "OpenAI",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/openai",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/openai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai",
     icon: <OpenAISVG />,
   },
   {
     name: "LlamaIndex",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-llama-index",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-llama-index",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/llamaindex",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/llamaindex",
     icon: <LlamaIndexSVG />,
   },
   {
     name: "LangChain",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/langchain",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/langchain",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-langchain",
     icon: <LangChainSVG />,
   },
   {
     name: "Haystack",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/haystack",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/haystack",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-haystack",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-haystack",
     icon: <HaystackSVG />,
   },
   {
     name: "Vertex AI",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/llm-providers/vertexai",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/vertexai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-vertexai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-vertexai",
     icon: <VertexAISVG />,
   },
   {
     name: "Mistral AI",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/mistralai",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/mistralai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-mistralai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-mistralai",
     icon: <MistralAISVG />,
   },
   {
     name: "DSPy",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/dspy",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/dspy",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-dspy",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-dspy",
     icon: <DSPYSVG />,
   },
   {
     name: "Anthropic",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/anthropic",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/anthropic",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-anthropic",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-anthropic",
     icon: <AnthropicSVG />,
   },
   {
     name: "Smolagents",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/hfsmolagents",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/hfsmolagents",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-smolagents",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-smolagents",
     icon: <HuggingFaceSVG />,
   },
   {
     name: "OpenAI Agents",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/openai-agents-sdk",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/openai-agents-sdk",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai-agents",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-openai-agents",
     icon: <OpenAISVG />,
   },
   {
     name: "Agno",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/agno",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/agno",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-agno",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-agno",
     icon: <AgnoSVG />,
   },
   {
     name: "Bedrock",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/bedrock",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/bedrock",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-bedrock",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-bedrock",
     icon: <BedrockSVG />,
   },
   {
     name: "Google GenAI",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/google-genai",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/google-genai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-genai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-genai",
     icon: <GeminiSVG />,
   },
   {
     name: "Google ADK",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/llm-providers/google-gen-ai/google-adk-tracing",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/google-gen-ai/google-adk-tracing",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-adk",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-google-adk",
     icon: <GoogleADKSVG />,
   },
   {
     name: "Groq",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/groq",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/groq",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-groq",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-groq",
     icon: <GroqSVG />,
   },
   {
     name: "CrewAI",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/crewai",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/crewai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-crewai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-crewai",
     icon: <CrewAISVG />,
   },
   {
     name: "Pydantic AI",
-    docsHref: "https://arize.com/docs/phoenix/integrations/python/pydantic",
+    docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/pydantic",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-pydantic-ai",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-pydantic-ai",
     icon: <PydanticAISVG />,
   },
   {
     name: "LiteLLM",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/llm-providers/litellm",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/litellm",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-litellm",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-litellm",
     icon: <LiteLLMSVG />,
   },
   {
     name: "PortKey",
-    docsHref: "https://arize.com/docs/phoenix/integrations/python/portkey",
+    docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/portkey",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-portkey",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-portkey",
     icon: <PortkeySVG />,
   },
   {
     name: "MCP",
-    docsHref: "https://arize.com/docs/phoenix/integrations/python/mcp-tracing",
+    docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/python/mcp-tracing",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/python/instrumentation/openinference-instrumentation-mcp",
+      "https://github.com/ButterPaper/openinference/tree/main/python/instrumentation/openinference-instrumentation-mcp",
     icon: <McpSVG />,
   },
 ];
@@ -298,9 +298,9 @@ const TYPESCRIPT_PLATFORM_INTEGRATIONS: IntegrationLinkProps[] = [
   },
   {
     name: "Mastra",
-    docsHref: "https://mastra.ai/docs/observability/ai-tracing/exporters/arize",
+    docsHref: "https://mastra.ai/docs/observability/ai-tracing/exporters/ButterPaper",
     githubHref:
-      "https://github.com/mastra-ai/mastra/tree/main/observability/arize",
+      "https://github.com/mastra-ai/mastra/tree/main/observability/ButterPaper",
     icon: <MastraSVG />,
   },
 ];
@@ -320,46 +320,46 @@ const TYPESCRIPT_INTEGRATIONS: IntegrationLinkProps[] = [
   {
     name: "OpenAI NodeJS SDK",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/llm-providers/openai/openai-node-js-sdk",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/llm-providers/openai/openai-node-js-sdk",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-vercel",
+      "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-vercel",
     icon: <OpenAISVG />,
   },
   {
     name: "LangChain.js",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/typescript/langchain",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/langchain",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
+      "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-langchain",
     icon: <LangChainSVG />,
   },
   {
     name: "Vercel AI SDK",
     docsHref:
-      "https://arize.com/docs/phoenix/tracing/integrations-tracing/vercel-ai-sdk",
+      "https://ButterPaper.com/docs/ButterPaper/tracing/integrations-tracing/vercel-ai-sdk",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-vercel",
+      "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-vercel",
     icon: <VercelSVG />,
   },
   {
     name: "Mastra",
     docsHref:
-      "https://arize.com/docs/phoenix/integrations/typescript/mastra/mastra-tracing",
+      "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/mastra/mastra-tracing",
     githubHref: "https://github.com/mastra-ai/mastra",
     icon: <MastraSVG />,
   },
   {
     name: "BeeAI",
-    docsHref: "https://arize.com/docs/phoenix/integrations/typescript/beeai",
+    docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/beeai",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-beeai",
+      "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-beeai",
     icon: <BeeAISVG />,
   },
   {
     name: "MCP",
-    docsHref: "https://arize.com/docs/phoenix/integrations/typescript/mcp",
+    docsHref: "https://ButterPaper.com/docs/ButterPaper/integrations/typescript/mcp",
     githubHref:
-      "https://github.com/Arize-ai/openinference/tree/main/js/packages/openinference-instrumentation-mcp",
+      "https://github.com/ButterPaper/openinference/tree/main/js/packages/openinference-instrumentation-mcp",
     icon: <McpSVG />,
   },
 ];

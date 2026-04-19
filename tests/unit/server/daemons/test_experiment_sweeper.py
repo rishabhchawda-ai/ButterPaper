@@ -6,10 +6,10 @@ from unittest.mock import patch
 import pytest
 import sqlalchemy as sa
 
-from phoenix.config import EPHEMERAL_EXPERIMENT_TIME_TO_LIVE_HOURS
-from phoenix.db import models
-from phoenix.server.daemons.experiment_sweeper import ExperimentSweeper
-from phoenix.server.types import DbSessionFactory
+from butterpaper.config import EPHEMERAL_EXPERIMENT_TIME_TO_LIVE_HOURS
+from butterpaper.db import models
+from butterpaper.server.daemons.experiment_sweeper import ExperimentSweeper
+from butterpaper.server.types import DbSessionFactory
 
 
 class Rendezvous(NamedTuple):

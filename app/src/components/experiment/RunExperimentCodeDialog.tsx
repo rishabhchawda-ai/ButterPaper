@@ -1,33 +1,33 @@
 import { useCallback } from "react";
 
-import { Dialog, ExternalLink, Text, View } from "@phoenix/components";
-import { IsAdmin, IsAuthenticated } from "@phoenix/components/auth";
-import { CodeLanguageRadioGroup } from "@phoenix/components/code";
-import { CodeWrap } from "@phoenix/components/code/CodeWrap";
-import { PackageManagerCommandBlock } from "@phoenix/components/code/PackageManagerCommandBlock";
-import { PythonBlockWithCopy } from "@phoenix/components/code/PythonBlockWithCopy";
-import { TypeScriptBlockWithCopy } from "@phoenix/components/code/TypeScriptBlockWithCopy";
+import { Dialog, ExternalLink, Text, View } from "@butterpaper/components";
+import { IsAdmin, IsAuthenticated } from "@butterpaper/components/auth";
+import { CodeLanguageRadioGroup } from "@butterpaper/components/code";
+import { CodeWrap } from "@butterpaper/components/code/CodeWrap";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code/PackageManagerCommandBlock";
+import { PythonBlockWithCopy } from "@butterpaper/components/code/PythonBlockWithCopy";
+import { TypeScriptBlockWithCopy } from "@butterpaper/components/code/TypeScriptBlockWithCopy";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { BASE_URL } from "@phoenix/config";
-import { usePreferencesContext } from "@phoenix/contexts";
-import { assertUnreachable } from "@phoenix/typeUtils";
+} from "@butterpaper/components/core/dialog";
+import { BASE_URL } from "@butterpaper/config";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 function getSetBaseUrlPython({ isAuthEnabled }: { isAuthEnabled: boolean }) {
   let setBaseURLPython =
     `import os\n` +
-    `# Set the phoenix base url to point to your Phoenix instance \n` +
-    `os.environ["PHOENIX_BASE_URL"] = "${BASE_URL}"`;
+    `# Set the ButterPaper base url to point to your ButterPaper instance \n` +
+    `os.environ["ButterPaper_BASE_URL"] = "${BASE_URL}"`;
   if (isAuthEnabled) {
     setBaseURLPython +=
       `\n` +
       `# Configure access\n` +
-      `os.environ["PHOENIX_API_KEY"] = "<your-api-key>"`;
+      `os.environ["ButterPaper_API_KEY"] = "<your-api-key>"`;
   }
   return setBaseURLPython;
 }
@@ -55,15 +55,15 @@ const RUN_EXPERIMENT_PYTHON =
   `)`;
 
 function getDatasetTypeScriptCode(datasetId: string, experimentName: string) {
-  return `import { createClient } from "@arizeai/phoenix-client";
+  return `import { createClient } from "@ButterPaperai/ButterPaper-client";
 import {
   asEvaluator,
   runExperiment,
-} from "@arizeai/phoenix-client/experiments";
-import type { Example } from "@arizeai/phoenix-client/types/datasets";
+} from "@ButterPaperai/ButterPaper-client/experiments";
+import type { Example } from "@ButterPaperai/ButterPaper-client/types/datasets";
 import OpenAI from "openai";
 
-const phoenix = createClient();
+const ButterPaper = createClient();
 const openai = new OpenAI();
 
 /** Your AI Task  */
@@ -95,7 +95,7 @@ const exactMatch = asEvaluator({
 await runExperiment({
   dataset: { datasetId: "${datasetId}" },
   experimentName: "${experimentName}",
-  client: phoenix,
+  client: ButterPaper,
   task,
   evaluators: [exactMatch],
 });`;
@@ -128,8 +128,8 @@ function RunExperimentPythonExample({
 
   const getDatasetPythonCode = useCallback(() => {
     return (
-      `from phoenix.client import Client\n` +
-      `# Initialize a phoenix client\n` +
+      `from ButterPaper.client import Client\n` +
+      `# Initialize a ButterPaper client\n` +
       `client = Client()\n` +
       `# Get the current dataset version. You can omit the version for the latest.\n` +
       `dataset = client.datasets.get_dataset(dataset="${datasetName}"${version ? `, version_id="${version.id}"` : ""})`
@@ -139,14 +139,14 @@ function RunExperimentPythonExample({
   return (
     <View overflow="auto">
       <View paddingBottom="size-100">
-        <Text>Install the Phoenix Client</Text>
+        <Text>Install the ButterPaper Client</Text>
       </View>
       <PackageManagerCommandBlock
         language="Python"
-        packages={["arize-phoenix-client"]}
+        packages={["ButterPaper-client"]}
       />
       <View paddingTop="size-100" paddingBottom="size-100">
-        <Text>Point to a running instance of Phoenix</Text>
+        <Text>Point to a running instance of ButterPaper</Text>
       </View>
       <CodeWrap>
         <PythonBlockWithCopy value={getSetBaseUrlPython({ isAuthEnabled })} />
@@ -202,11 +202,11 @@ function RunExperimentTypeScriptExample({
   return (
     <View overflow="auto">
       <View paddingBottom="size-100">
-        <Text>Install Phoenix Client</Text>
+        <Text>Install ButterPaper Client</Text>
       </View>
       <PackageManagerCommandBlock
         language="TypeScript"
-        packages={["@arizeai/phoenix-client"]}
+        packages={["@ButterPaperai/ButterPaper-client"]}
       />
       <View paddingTop="size-100" paddingBottom="size-100">
         <Text>Run an experiment</Text>

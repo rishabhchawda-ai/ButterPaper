@@ -13,17 +13,17 @@ import {
   Icons,
   MenuContainer,
   Separator,
-} from "@phoenix/components";
-import { CreateBuiltInDatasetEvaluatorSlideover } from "@phoenix/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
-import type { CreateLLMDatasetEvaluatorInitialState } from "@phoenix/components/dataset/CreateLLMDatasetEvaluatorSlideover";
-import { CreateLLMDatasetEvaluatorSlideover } from "@phoenix/components/dataset/CreateLLMDatasetEvaluatorSlideover";
-import { EditBuiltInDatasetEvaluatorSlideover } from "@phoenix/components/dataset/EditBuiltInDatasetEvaluatorSlideover";
-import { EditLLMDatasetEvaluatorSlideover } from "@phoenix/components/dataset/EditLLMDatasetEvaluatorSlideover";
-import type { EvaluatorKind } from "@phoenix/components/evaluators/__generated__/AddEvaluatorMenu_codeEvaluatorTemplates.graphql";
-import { AddEvaluatorMenuContents } from "@phoenix/components/evaluators/AddEvaluatorMenu";
-import type { EvaluatorItem } from "@phoenix/components/evaluators/EvaluatorSelectMenuItem";
-import { EvaluatorSelectMenuItem } from "@phoenix/components/evaluators/EvaluatorSelectMenuItem";
-import { isStringArray } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import { CreateBuiltInDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/CreateBuiltInDatasetEvaluatorSlideover";
+import type { CreateLLMDatasetEvaluatorInitialState } from "@butterpaper/components/dataset/CreateLLMDatasetEvaluatorSlideover";
+import { CreateLLMDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/CreateLLMDatasetEvaluatorSlideover";
+import { EditBuiltInDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/EditBuiltInDatasetEvaluatorSlideover";
+import { EditLLMDatasetEvaluatorSlideover } from "@butterpaper/components/dataset/EditLLMDatasetEvaluatorSlideover";
+import type { EvaluatorKind } from "@butterpaper/components/evaluators/__generated__/AddEvaluatorMenu_codeEvaluatorTemplates.graphql";
+import { AddEvaluatorMenuContents } from "@butterpaper/components/evaluators/AddEvaluatorMenu";
+import type { EvaluatorItem } from "@butterpaper/components/evaluators/EvaluatorSelectMenuItem";
+import { EvaluatorSelectMenuItem } from "@butterpaper/components/evaluators/EvaluatorSelectMenuItem";
+import { isStringArray } from "@butterpaper/typeUtils";
 
 import type { PlaygroundEvaluatorSelect_query$key } from "./__generated__/PlaygroundEvaluatorSelect_query.graphql";
 

@@ -3,7 +3,7 @@ import invariant from "tiny-invariant";
 import { createStore } from "zustand";
 import { devtools } from "zustand/middleware";
 
-import { DEFAULT_EVALUATOR_TEMPLATE } from "@phoenix/components/evaluators/templates/defaultEvaluatorTemplate";
+import { DEFAULT_EVALUATOR_TEMPLATE } from "@butterpaper/components/evaluators/templates/defaultEvaluatorTemplate";
 import type {
   ClassificationChoice,
   ClassificationEvaluatorAnnotationConfig,
@@ -12,9 +12,9 @@ import type {
   EvaluatorKind,
   EvaluatorMappingSource,
   EvaluatorOptimizationDirection,
-} from "@phoenix/types";
-import type { DeepPartial } from "@phoenix/typeUtils";
-import { compressObject } from "@phoenix/utils/objectUtils";
+} from "@butterpaper/types";
+import type { DeepPartial } from "@butterpaper/typeUtils";
+import { compressObject } from "@butterpaper/utils/objectUtils";
 
 /**
  * Union type for annotation configs (categorical or continuous).

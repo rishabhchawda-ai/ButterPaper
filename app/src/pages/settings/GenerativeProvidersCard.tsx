@@ -40,12 +40,12 @@ import {
   ToggleButton,
   ToggleButtonGroup,
   View,
-} from "@phoenix/components";
-import { GenerativeProviderIcon } from "@phoenix/components/generative";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { useNotifySuccess, useViewer } from "@phoenix/contexts";
-import { useCredentialsContext } from "@phoenix/contexts/CredentialsContext";
-import { isModelProvider } from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/components";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { useNotifySuccess, useViewer } from "@butterpaper/contexts";
+import { useCredentialsContext } from "@butterpaper/contexts/CredentialsContext";
+import { isModelProvider } from "@butterpaper/utils/generativeUtils";
 
 import type {
   GenerativeProvidersCard_data$data,

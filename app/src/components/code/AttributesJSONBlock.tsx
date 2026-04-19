@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import { useCallback, useMemo, useState } from "react";
 
-import { Button, Flex, Icon, Icons, View } from "@phoenix/components";
-import { CopyToClipboardButton } from "@phoenix/components/core/copy";
-import { isJSONString, safelyParseJSON } from "@phoenix/utils/jsonUtils";
+import { Button, Flex, Icon, Icons, View } from "@butterpaper/components";
+import { CopyToClipboardButton } from "@butterpaper/components/core/copy";
+import { isJSONString, safelyParseJSON } from "@butterpaper/utils/jsonUtils";
 
 import { JSONBlock } from "./JSONBlock";
 import { PreBlock } from "./PreBlock";

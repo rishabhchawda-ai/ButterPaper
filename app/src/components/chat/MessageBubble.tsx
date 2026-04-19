@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
 
 import { messageContainerCSS, messageRowCSS } from "./styles";
 

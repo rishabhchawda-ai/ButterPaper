@@ -4,7 +4,7 @@ import type { Meta, StoryObj } from "@storybook/react";
 import {
   ToolPart,
   type ToolPartType,
-} from "@phoenix/components/agent/ToolPart";
+} from "@butterpaper/components/agent/ToolPart";
 
 const containerCSS = css`
   max-width: 780px;
@@ -51,7 +51,7 @@ const bashFailedPart = makePart({
   toolName: "bash",
   state: "output-error",
   input: { command: "npm run build" },
-  errorText: "Process exited with code 1: Module not found: @phoenix/missing",
+  errorText: "Process exited with code 1: Module not found: @butterpaper/missing",
 });
 
 const bashRunningPart = makePart({

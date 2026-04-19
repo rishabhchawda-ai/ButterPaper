@@ -10,22 +10,22 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   isProviderThemeMode,
   usePreferencesContext,
   useTheme,
-} from "@phoenix/contexts";
-import type { DisplayTimezone } from "@phoenix/store/preferencesStore";
-import { packageManagersByLanguage } from "@phoenix/store/preferencesStore";
+} from "@butterpaper/contexts";
+import type { DisplayTimezone } from "@butterpaper/store/preferencesStore";
+import { packageManagersByLanguage } from "@butterpaper/store/preferencesStore";
 import {
   isProgrammingLanguage,
   isPythonPackageManager,
   isTypescriptPackageManager,
   programmingLanguages,
-} from "@phoenix/types/code";
-import { getTimeZoneShortName } from "@phoenix/utils/timeFormatUtils";
-import { getLocale, getSupportedTimezones } from "@phoenix/utils/timeUtils";
+} from "@butterpaper/types/code";
+import { getTimeZoneShortName } from "@butterpaper/utils/timeFormatUtils";
+import { getLocale, getSupportedTimezones } from "@butterpaper/utils/timeUtils";
 
 export function ViewerPreferences() {
   const { systemTheme, themeMode, setThemeMode } = useTheme();

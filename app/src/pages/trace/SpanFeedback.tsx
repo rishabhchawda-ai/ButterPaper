@@ -9,20 +9,20 @@ import {
 import { useMemo, useState } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import { JSONText } from "@phoenix/components/code/JSONText";
-import { Alert } from "@phoenix/components/core/alert";
-import { Icons } from "@phoenix/components/core/icon";
-import { Icon } from "@phoenix/components/core/icon/Icon";
-import { Flex } from "@phoenix/components/core/layout/Flex";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { PreformattedTextCell } from "@phoenix/components/table";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { AnnotatorKindToken } from "@phoenix/components/trace/AnnotatorKindToken";
-import { SpanAnnotationActionMenu } from "@phoenix/components/trace/SpanAnnotationActionMenu";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { useNotifySuccess } from "@phoenix/contexts";
+import { JSONText } from "@butterpaper/components/code/JSONText";
+import { Alert } from "@butterpaper/components/core/alert";
+import { Icons } from "@butterpaper/components/core/icon";
+import { Icon } from "@butterpaper/components/core/icon/Icon";
+import { Flex } from "@butterpaper/components/core/layout/Flex";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { PreformattedTextCell } from "@butterpaper/components/table";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { AnnotatorKindToken } from "@butterpaper/components/trace/AnnotatorKindToken";
+import { SpanAnnotationActionMenu } from "@butterpaper/components/trace/SpanAnnotationActionMenu";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import type {
   SpanFeedback_annotations$data,

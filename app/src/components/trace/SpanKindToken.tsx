@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 
-import type { TokenProps } from "@phoenix/components/core/token";
-import { Token } from "@phoenix/components/core/token";
+import type { TokenProps } from "@butterpaper/components/core/token";
+import { Token } from "@butterpaper/components/core/token";
 
 export function SpanKindToken(props: {
   spanKind: string;

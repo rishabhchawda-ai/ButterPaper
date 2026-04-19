@@ -1,18 +1,18 @@
 import { graphql, readInlineData } from "relay-runtime";
 
-import type { CreateDatasetLLMEvaluatorInput } from "@phoenix/components/dataset/__generated__/CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation.graphql";
-import type { UpdateDatasetLLMEvaluatorInput } from "@phoenix/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation.graphql";
-import type { utils_datasetExampleToEvaluatorInput_example$key } from "@phoenix/components/evaluators/__generated__/utils_datasetExampleToEvaluatorInput_example.graphql";
-import type { usePlaygroundStore } from "@phoenix/contexts/PlaygroundContext";
-import { getInstancePromptParamsFromStore } from "@phoenix/pages/playground/playgroundPromptUtils";
-import type { AnnotationConfig } from "@phoenix/store/evaluatorStore";
+import type { CreateDatasetLLMEvaluatorInput } from "@butterpaper/components/dataset/__generated__/CreateLLMDatasetEvaluatorSlideover_createLLMEvaluatorMutation.graphql";
+import type { UpdateDatasetLLMEvaluatorInput } from "@butterpaper/components/dataset/__generated__/EditLLMDatasetEvaluatorSlideover_updateLLMEvaluatorMutation.graphql";
+import type { utils_datasetExampleToEvaluatorInput_example$key } from "@butterpaper/components/evaluators/__generated__/utils_datasetExampleToEvaluatorInput_example.graphql";
+import type { usePlaygroundStore } from "@butterpaper/contexts/PlaygroundContext";
+import { getInstancePromptParamsFromStore } from "@butterpaper/pages/playground/playgroundPromptUtils";
+import type { AnnotationConfig } from "@butterpaper/store/evaluatorStore";
 import type {
   ClassificationEvaluatorAnnotationConfig,
   EvaluatorInputMapping,
   EvaluatorMappingSource,
   EvaluatorOptimizationDirection,
-} from "@phoenix/types";
-import { isObject } from "@phoenix/typeUtils";
+} from "@butterpaper/types";
+import { isObject } from "@butterpaper/typeUtils";
 
 const createPromptVersionInput = ({
   playgroundStore,

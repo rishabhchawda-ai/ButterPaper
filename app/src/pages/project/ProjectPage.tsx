@@ -16,14 +16,14 @@ import {
   Tab,
   TabList,
   Tabs,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   ConnectedTimeRangeSelector,
   useTimeRange,
-} from "@phoenix/components/datetime";
-import { useProjectContext } from "@phoenix/contexts/ProjectContext";
-import { StreamStateProvider } from "@phoenix/contexts/StreamStateContext";
-import { useProjectRootPath } from "@phoenix/hooks/useProjectRootPath";
+} from "@butterpaper/components/datetime";
+import { useProjectContext } from "@butterpaper/contexts/ProjectContext";
+import { StreamStateProvider } from "@butterpaper/contexts/StreamStateContext";
+import { useProjectRootPath } from "@butterpaper/hooks/useProjectRootPath";
 
 import type { ProjectPageQueriesProjectConfigQuery as ProjectPageProjectConfigQueryType } from "./__generated__/ProjectPageQueriesProjectConfigQuery.graphql";
 import type { ProjectPageQueriesSessionsQuery as ProjectPageSessionsQueryType } from "./__generated__/ProjectPageQueriesSessionsQuery.graphql";
@@ -81,22 +81,28 @@ export function ProjectPage() {
   );
 }
 
-const TABS = ["spans", "traces", "sessions", "config", "metrics"] as const;
+const TABS_CONFIG = [
+  { id: "spans", label: "Spans" },
+  { id: "traces", label: "Traces" },
+  { id: "sessions", label: "Sessions" },
+  { id: "metrics", label: "Metrics" },
+  { id: "config", label: "Config" },
+  { id: "agent-analytics", label: "Analytics" },
+] as const;
+
+type TabId = (typeof TABS_CONFIG)[number]["id"];
 
 /**
  * Type guard for the tab path in the URL
  */
-const isTab = (tab: string): tab is (typeof TABS)[number] => {
-  return TABS.includes(tab as (typeof TABS)[number]);
+const isTab = (tab: string | undefined): tab is TabId => {
+  return TABS_CONFIG.some((t) => t.id === tab);
 };
 
-const TAB_INDEX_MAP: Record<(typeof TABS)[number], number> = {
-  spans: 0,
-  traces: 1,
-  sessions: 2,
-  metrics: 3,
-  config: 4,
-};
+const TAB_INDEX_MAP: Record<TabId, number> = Object.fromEntries(
+  TABS_CONFIG.map((t, i) => [t.id, i])
+) as Record<TabId, number>;
+
 
 export function ProjectPageContent({
   projectId,
@@ -183,10 +189,14 @@ function ProjectPageContentBody({
         id: projectId as string,
         timeRange: timeRangeVariable,
       });
+    } else if (tabIndex === TAB_INDEX_MAP.metrics) {
+      // no-op
     } else if (tabIndex === TAB_INDEX_MAP.config) {
       loadProjectConfigQuery({
         id: projectId as string,
       });
+    } else if (tabIndex === TAB_INDEX_MAP["agent-analytics"]) {
+      // no-op
     }
 
     return () => {
@@ -212,27 +222,15 @@ function ProjectPageContentBody({
 
   const onTabChange = useCallback(
     (index: number) => {
+      const targetTab = TABS_CONFIG[index];
+      if (!targetTab) return;
       startTransition(() => {
-        if (index === 1) {
-          // navigate to the traces tab
-          navigate(`${rootPath}/traces`);
-        } else if (index === 2) {
-          // navigate to the sessions tab
-          navigate(`${rootPath}/sessions`);
-        } else if (index === 3) {
-          // navigate to the metrics tab
-          navigate(`${rootPath}/metrics`);
-        } else if (index === 4) {
-          // navigate to the config tab
-          navigate(`${rootPath}/config`);
-        } else {
-          // navigate to the spans tab
-          navigate(`${rootPath}/spans`);
-        }
+        navigate(`${rootPath}/${targetTab.id}`);
       });
     },
     [navigate, rootPath]
   );
+
 
   return (
     <main css={mainCSS}>
@@ -262,28 +260,19 @@ function ProjectPageContentBody({
           selectedKey={tab}
         >
           <TabList>
-            <Tab id="spans">Spans</Tab>
-            <Tab id="traces">Traces</Tab>
-            <Tab id="sessions">Sessions</Tab>
-            <Tab id="metrics">Metrics</Tab>
-            <Tab id="config">Config</Tab>
+            {TABS_CONFIG.map(({ id, label }) => (
+              <Tab id={id} key={id}>
+                {label}
+              </Tab>
+            ))}
           </TabList>
-          <LazyTabPanel padded={false} id="spans">
-            <Outlet />
-          </LazyTabPanel>
-          <LazyTabPanel padded={false} id="traces">
-            <Outlet />
-          </LazyTabPanel>
-          <LazyTabPanel padded={false} id="sessions">
-            <Outlet />
-          </LazyTabPanel>
-          <LazyTabPanel padded={false} id="metrics">
-            <Outlet />
-          </LazyTabPanel>
-          <LazyTabPanel padded={false} id="config">
-            <Outlet />
-          </LazyTabPanel>
+          {TABS_CONFIG.map(({ id }) => (
+            <LazyTabPanel padded={false} id={id} key={id}>
+              <Outlet />
+            </LazyTabPanel>
+          ))}
         </Tabs>
+
       </ProjectPageQueryReferenceContext.Provider>
     </main>
   );

@@ -1,6 +1,6 @@
 import { graphql } from "relay-runtime";
 
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
 
 import type { GeneratedContextFile } from "../types";
 import { createGraphqlContextFile, createJsonContextFile } from "./shared";
@@ -59,12 +59,12 @@ export function buildTraceStarterFiles(
 ): GeneratedContextFile[] {
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/trace-from-project.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/examples/trace-from-project.graphql`,
       request: traceFromProjectQuery,
       requestName: "tracePageContextFromProjectQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/trace-from-project.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/examples/trace-from-project.variables.json`,
       value: { projectId, traceId },
     }),
   ];
@@ -83,12 +83,12 @@ export function buildTraceRecipeFiles({
 
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/trace-details.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/trace-details.graphql`,
       request: traceDetailsQuery,
       requestName: "tracePageContextDetailsQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/trace-details.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/trace-details.variables.json`,
       value: { projectId, traceId },
     }),
   ];

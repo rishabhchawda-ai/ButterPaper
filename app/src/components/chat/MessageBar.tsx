@@ -8,7 +8,7 @@ import {
   Input,
   TextField,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 interface MessageBarProps {
   /** Callback function that is called when a message is sent.

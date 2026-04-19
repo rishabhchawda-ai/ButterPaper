@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import { useMemo } from "react";
 
-import { isObject } from "@phoenix/typeUtils";
+import { isObject } from "@butterpaper/typeUtils";
 
 const preCSS = css`
   margin: 0;

@@ -1,4 +1,4 @@
-import { Token } from "@phoenix/components";
+import { Token } from "@butterpaper/components";
 
 type AnnotatorKind = "HUMAN" | "LLM" | "CODE";
 

@@ -1,9 +1,9 @@
 import { css } from "@emotion/react";
 import type { LabelProps } from "react-aria-components";
 
-import { Label } from "@phoenix/components";
-import { ANNOTATION_INPUT_LABEL_WIDTH } from "@phoenix/components/annotation/constants";
-import { classNames } from "@phoenix/utils/classNames";
+import { Label } from "@butterpaper/components";
+import { ANNOTATION_INPUT_LABEL_WIDTH } from "@butterpaper/components/annotation/constants";
+import { classNames } from "@butterpaper/utils/classNames";
 
 export const AnnotationInputLabel = (props: LabelProps) => {
   return (

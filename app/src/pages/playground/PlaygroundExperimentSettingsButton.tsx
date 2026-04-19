@@ -14,8 +14,8 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+} from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 const TEMPLATE_VARIABLES_PATH_OPTIONS = [
   {

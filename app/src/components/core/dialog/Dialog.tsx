@@ -6,15 +6,15 @@ import {
   type DialogProps as AriaDialogProps,
 } from "react-aria-components";
 
-import type { ButtonProps } from "@phoenix/components/core/button";
-import { Button } from "@phoenix/components/core/button";
-import type { HeadingProps } from "@phoenix/components/core/content";
-import { Heading } from "@phoenix/components/core/content";
-import { Icon, Icons } from "@phoenix/components/core/icon";
-import type { FlexProps } from "@phoenix/components/core/layout";
-import { Flex } from "@phoenix/components/core/layout";
-import { DrawerContext } from "@phoenix/components/core/overlay/DrawerContext";
-import { classNames } from "@phoenix/utils/classNames";
+import type { ButtonProps } from "@butterpaper/components/core/button";
+import { Button } from "@butterpaper/components/core/button";
+import type { HeadingProps } from "@butterpaper/components/core/content";
+import { Heading } from "@butterpaper/components/core/content";
+import { Icon, Icons } from "@butterpaper/components/core/icon";
+import type { FlexProps } from "@butterpaper/components/core/layout";
+import { Flex } from "@butterpaper/components/core/layout";
+import { DrawerContext } from "@butterpaper/components/core/overlay/DrawerContext";
+import { classNames } from "@butterpaper/utils/classNames";
 
 export type DialogProps = AriaDialogProps;
 

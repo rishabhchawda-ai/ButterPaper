@@ -4,17 +4,17 @@ from typing import Any, Awaitable, Callable, NamedTuple, Optional
 import pytest
 from sqlalchemy import insert, select
 
-from phoenix.db import models
-from phoenix.db.types.annotation_configs import (
+from butterpaper.db import models
+from butterpaper.db.types.annotation_configs import (
     CategoricalAnnotationValue,
     CategoricalOutputConfig,
     OptimizationDirection,
     OutputConfigType,
 )
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier
-from phoenix.db.types.model_provider import ModelProvider
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.db.types.model_provider import ModelProvider
+from butterpaper.db.types.prompts import (
     PromptChatTemplate,
     PromptMessage,
     PromptOpenAIInvocationParameters,
@@ -26,7 +26,7 @@ from phoenix.db.types.prompts import (
     PromptToolFunctionDefinition,
     PromptTools,
 )
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.fixture

@@ -19,9 +19,9 @@ import {
   TabList,
   TabPanel,
   Tabs,
-} from "@phoenix/components";
-import { CreateDatasetForm } from "@phoenix/components/dataset/CreateDatasetForm";
-import { useNotifySuccess } from "@phoenix/contexts";
+} from "@butterpaper/components";
+import { CreateDatasetForm } from "@butterpaper/components/dataset/CreateDatasetForm";
+import { useNotifySuccess } from "@butterpaper/contexts";
 
 import { DatasetFromFileForm } from "./DatasetFromFileForm";
 

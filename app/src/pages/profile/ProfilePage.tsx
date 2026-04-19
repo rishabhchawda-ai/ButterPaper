@@ -1,8 +1,8 @@
 import { css } from "@emotion/react";
 import { useEffect } from "react";
 
-import { Flex } from "@phoenix/components";
-import { useViewer } from "@phoenix/contexts/ViewerContext";
+import { Flex } from "@butterpaper/components";
+import { useViewer } from "@butterpaper/contexts/ViewerContext";
 
 import { ViewerAPIKeys } from "./ViewerAPIKeys";
 import { ViewerPreferences } from "./ViewerPreferences";

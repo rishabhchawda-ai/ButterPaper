@@ -8,10 +8,10 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SessionTokenCount } from "@phoenix/components/trace/SessionTokenCount";
-import { SESSION_DETAILS_PAGE_SIZE } from "@phoenix/pages/trace/constants";
+} from "@butterpaper/components";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SessionTokenCount } from "@butterpaper/components/trace/SessionTokenCount";
+import { SESSION_DETAILS_PAGE_SIZE } from "@butterpaper/pages/trace/constants";
 
 import { costFormatter } from "../../utils/numberFormatUtils";
 import type {

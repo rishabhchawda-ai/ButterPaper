@@ -1,12 +1,12 @@
-import { Dialog, Modal, ModalOverlay } from "@phoenix/components";
+import { Dialog, Modal, ModalOverlay } from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
-import { EditDatasetForm } from "@phoenix/components/dataset";
+} from "@butterpaper/components/core/dialog";
+import { EditDatasetForm } from "@butterpaper/components/dataset";
 
 export type EditDatasetDialogProps = {
   datasetName: string;

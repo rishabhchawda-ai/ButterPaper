@@ -15,11 +15,11 @@ import {
   TabList,
   Tabs,
   Token,
-} from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { DatasetLabelConfigButton } from "@phoenix/components/dataset";
-import { DatasetProvider } from "@phoenix/contexts/DatasetContext";
-import type { datasetLoader } from "@phoenix/pages/dataset/datasetLoader";
+} from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { DatasetLabelConfigButton } from "@butterpaper/components/dataset";
+import { DatasetProvider } from "@butterpaper/contexts/DatasetContext";
+import type { datasetLoader } from "@butterpaper/pages/dataset/datasetLoader";
 
 import type {
   DatasetPageQuery,

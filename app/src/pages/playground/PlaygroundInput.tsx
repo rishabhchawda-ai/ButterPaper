@@ -1,7 +1,7 @@
-import { Flex, Text, View } from "@phoenix/components";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { assertUnreachable } from "@phoenix/typeUtils";
+import { Flex, Text, View } from "@butterpaper/components";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import { useDerivedPlaygroundVariables } from "./useDerivedPlaygroundVariables";
 import { VariableEditor } from "./VariableEditor";

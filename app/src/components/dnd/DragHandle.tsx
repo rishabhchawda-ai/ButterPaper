@@ -2,7 +2,7 @@ import type { DraggableAttributes } from "@dnd-kit/core";
 import { css } from "@emotion/react";
 import React from "react";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 
 // This is the type of the listeners object from useSortable
 // However it is not exported from @dnd-kit/core so we have to redefine it here

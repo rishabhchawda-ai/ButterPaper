@@ -3,12 +3,12 @@ import { Suspense, useEffect, useEffectEvent, useMemo } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 import { useShallow } from "zustand/react/shallow";
 
-import { Loading } from "@phoenix/components";
-import type { EvaluatorInputPreviewContentQuery } from "@phoenix/components/evaluators/__generated__/EvaluatorInputPreviewContentQuery.graphql";
-import { EvaluatorMappingSourceEditor } from "@phoenix/components/evaluators/EvaluatorMappingSourceEditor";
-import { datasetExampleToEvaluatorInput } from "@phoenix/components/evaluators/utils";
-import { useEvaluatorStore } from "@phoenix/contexts/EvaluatorContext/useEvaluatorStore";
-import { EVALUATOR_MAPPING_SOURCE_DEFAULT } from "@phoenix/store/evaluatorStore";
+import { Loading } from "@butterpaper/components";
+import type { EvaluatorInputPreviewContentQuery } from "@butterpaper/components/evaluators/__generated__/EvaluatorInputPreviewContentQuery.graphql";
+import { EvaluatorMappingSourceEditor } from "@butterpaper/components/evaluators/EvaluatorMappingSourceEditor";
+import { datasetExampleToEvaluatorInput } from "@butterpaper/components/evaluators/utils";
+import { useEvaluatorStore } from "@butterpaper/contexts/EvaluatorContext/useEvaluatorStore";
+import { EVALUATOR_MAPPING_SOURCE_DEFAULT } from "@butterpaper/store/evaluatorStore";
 
 /**
  * Given a datasetId, splitIds, and optional exampleId, this component will

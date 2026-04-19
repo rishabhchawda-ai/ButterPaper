@@ -8,12 +8,12 @@ import {
   Tooltip,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components";
-import { Skeleton } from "@phoenix/components/core/loading";
-import type { ExecutionState } from "@phoenix/components/core/types";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { TokenCosts } from "@phoenix/components/trace/TokenCosts";
-import { TokenCount } from "@phoenix/components/trace/TokenCount";
+} from "@butterpaper/components";
+import { Skeleton } from "@butterpaper/components/core/loading";
+import type { ExecutionState } from "@butterpaper/components/core/types";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { TokenCosts } from "@butterpaper/components/trace/TokenCosts";
+import { TokenCount } from "@butterpaper/components/trace/TokenCount";
 
 import { ExperimentAverageRunTokenCosts } from "./ExperimentAverageRunTokenCosts";
 import { ExperimentAverageRunTokenCount } from "./ExperimentAverageRunTokenCount";

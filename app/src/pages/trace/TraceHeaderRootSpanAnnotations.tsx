@@ -1,7 +1,7 @@
 import { graphql, useFragment, useLazyLoadQuery } from "react-relay";
 
-import { AnnotationSummaryGroupStacks } from "@phoenix/components/annotation/AnnotationSummaryGroup";
-import type { TraceHeaderRootSpanAnnotationsFragment$key } from "@phoenix/pages/trace/__generated__/TraceHeaderRootSpanAnnotationsFragment.graphql";
+import { AnnotationSummaryGroupStacks } from "@butterpaper/components/annotation/AnnotationSummaryGroup";
+import type { TraceHeaderRootSpanAnnotationsFragment$key } from "@butterpaper/pages/trace/__generated__/TraceHeaderRootSpanAnnotationsFragment.graphql";
 
 import type { TraceHeaderRootSpanAnnotationsQuery } from "./__generated__/TraceHeaderRootSpanAnnotationsQuery.graphql";
 

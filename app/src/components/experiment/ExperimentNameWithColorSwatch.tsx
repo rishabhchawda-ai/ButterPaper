@@ -1,6 +1,6 @@
 import { css } from "@emotion/react";
 
-import { ColorSwatch, Flex, Text } from "@phoenix/components";
+import { ColorSwatch, Flex, Text } from "@butterpaper/components";
 
 export function ExperimentNameWithColorSwatch({
   name,

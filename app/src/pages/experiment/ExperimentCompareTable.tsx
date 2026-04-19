@@ -32,9 +32,9 @@ import {
   TooltipArrow,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import type { AnnotationConfig } from "@phoenix/components/annotation";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
+} from "@butterpaper/components";
+import type { AnnotationConfig } from "@butterpaper/components/annotation";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
 import {
   calculateAnnotationListHeight,
   calculateEstimatedRowHeight,
@@ -47,17 +47,17 @@ import {
   ExperimentReferenceOutputCell,
   ExperimentRunCellAnnotationsList,
   useExperimentColors,
-} from "@phoenix/components/experiment";
-import { ExperimentActionMenu } from "@phoenix/components/experiment/ExperimentActionMenu";
-import { CellTop, OverflowCell, PaddedCell } from "@phoenix/components/table";
-import { borderedTableCSS, tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { ExampleDetailsDialog } from "@phoenix/pages/example/ExampleDetailsDialog";
-import { ExperimentCompareDetailsDialog } from "@phoenix/pages/experiment/ExperimentCompareDetailsDialog";
-import { ExperimentComparePageQueriesCompareGridQuery } from "@phoenix/pages/experiment/ExperimentComparePageQueries";
-import { TraceDetailsDialog } from "@phoenix/pages/experiment/TraceDetailsDialog";
-import { datasetEvaluatorsToAnnotationConfigs } from "@phoenix/utils/datasetEvaluatorUtils";
-import { makeSafeColumnId } from "@phoenix/utils/tableUtils";
+} from "@butterpaper/components/experiment";
+import { ExperimentActionMenu } from "@butterpaper/components/experiment/ExperimentActionMenu";
+import { CellTop, OverflowCell, PaddedCell } from "@butterpaper/components/table";
+import { borderedTableCSS, tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { ExampleDetailsDialog } from "@butterpaper/pages/example/ExampleDetailsDialog";
+import { ExperimentCompareDetailsDialog } from "@butterpaper/pages/experiment/ExperimentCompareDetailsDialog";
+import { ExperimentComparePageQueriesCompareGridQuery } from "@butterpaper/pages/experiment/ExperimentComparePageQueries";
+import { TraceDetailsDialog } from "@butterpaper/pages/experiment/TraceDetailsDialog";
+import { datasetEvaluatorsToAnnotationConfigs } from "@butterpaper/utils/datasetEvaluatorUtils";
+import { makeSafeColumnId } from "@butterpaper/utils/tableUtils";
 
 import type {
   ExperimentCompareTable_comparisons$data,

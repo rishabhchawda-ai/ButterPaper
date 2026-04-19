@@ -10,13 +10,13 @@ import pytest
 from sqlalchemy import select
 from strawberry.relay import GlobalID
 
-from phoenix.config import DEFAULT_PROJECT_NAME, PLAYGROUND_PROJECT_NAME
-from phoenix.db import models
-from phoenix.db.types.evaluators import InputMapping
-from phoenix.db.types.identifier import Identifier
-from phoenix.server.api.types.node import from_global_id_with_expected_type
-from phoenix.server.api.types.Project import Project
-from phoenix.server.types import DbSessionFactory
+from butterpaper.config import DEFAULT_PROJECT_NAME, PLAYGROUND_PROJECT_NAME
+from butterpaper.db import models
+from butterpaper.db.types.evaluators import InputMapping
+from butterpaper.db.types.identifier import Identifier
+from butterpaper.server.api.types.node import from_global_id_with_expected_type
+from butterpaper.server.api.types.Project import Project
+from butterpaper.server.types import DbSessionFactory
 
 
 class TestProjects:

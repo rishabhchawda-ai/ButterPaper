@@ -2,14 +2,14 @@ import type { PropsWithChildren } from "react";
 import React, { createContext, useState } from "react";
 import { useHotkeys } from "react-hotkeys-hook";
 
-import { Dialog, Modal, ModalOverlay, Switch, View } from "@phoenix/components";
+import { Dialog, Modal, ModalOverlay, Switch, View } from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
+} from "@butterpaper/components/core/dialog";
 
 type FeatureFlag = "agents";
 export type FeatureFlagsContextType = {
@@ -17,7 +17,7 @@ export type FeatureFlagsContextType = {
   setFeatureFlags: (featureFlags: Record<FeatureFlag, boolean>) => void;
 };
 
-export const LOCAL_STORAGE_FEATURE_FLAGS_KEY = "arize-phoenix-feature-flags";
+export const LOCAL_STORAGE_FEATURE_FLAGS_KEY = "ButterPaper-feature-flags";
 
 const DEFAULT_FEATURE_FLAGS: Record<FeatureFlag, boolean> = {
   // TODO: when this flag is removed, update agentStore.ts by resetting / removing the persistence migration

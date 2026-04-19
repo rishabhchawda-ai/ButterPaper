@@ -9,17 +9,17 @@ import {
   Icon,
   Icons,
   Text,
-} from "@phoenix/components";
-import { SpanKindIcon } from "@phoenix/components/trace";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { JSONToolEditor } from "@phoenix/pages/playground/PlaygroundToolType/JSONToolEditor";
+} from "@butterpaper/components";
+import { SpanKindIcon } from "@butterpaper/components/trace";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { JSONToolEditor } from "@butterpaper/pages/playground/PlaygroundToolType/JSONToolEditor";
 import {
   anthropicToolDefinitionJSONSchema,
   awsToolDefinitionJSONSchema,
   geminiToolDefinitionJSONSchema,
   openAIToolDefinitionJSONSchema,
-} from "@phoenix/schemas";
-import type { Tool } from "@phoenix/store";
+} from "@butterpaper/schemas";
+import type { Tool } from "@butterpaper/store";
 
 import {
   displayToCanonicalToolDefinition,

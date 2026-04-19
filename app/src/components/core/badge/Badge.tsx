@@ -1,6 +1,6 @@
 import { css } from "@emotion/react";
 
-import { useTheme } from "@phoenix/contexts/ThemeContext";
+import { useTheme } from "@butterpaper/contexts/ThemeContext";
 
 import type { BadgeProps } from "./types";
 

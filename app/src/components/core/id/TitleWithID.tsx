@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
-import { Heading } from "@phoenix/components/core/content";
-import { CopyToClipboardButton } from "@phoenix/components/core/copy";
-import { Flex } from "@phoenix/components/core/layout";
+import { Heading } from "@butterpaper/components/core/content";
+import { CopyToClipboardButton } from "@butterpaper/components/core/copy";
+import { Flex } from "@butterpaper/components/core/layout";
 
 import { IDBadge } from "./IDBadge";
 

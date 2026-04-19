@@ -1,6 +1,6 @@
 import { graphql } from "relay-runtime";
 
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
 
 import type { GeneratedContextFile } from "../types";
 import { createGraphqlContextFile, createJsonContextFile } from "./shared";
@@ -22,12 +22,12 @@ export function buildPromptStarterFiles(
 ): GeneratedContextFile[] {
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/prompt-by-id.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/examples/prompt-by-id.graphql`,
       request: promptByIdQuery,
       requestName: "promptPageContextByIdQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/examples/prompt-by-id.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/examples/prompt-by-id.variables.json`,
       value: { id: promptId },
     }),
   ];
@@ -42,12 +42,12 @@ export function buildPromptRecipeFiles(
 
   return [
     createGraphqlContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/prompt-details.graphql`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/prompt-details.graphql`,
       request: promptByIdQuery,
       requestName: "promptPageContextByIdQuery",
     }),
     createJsonContextFile({
-      path: `${PHOENIX_ROOT}/graphql/recipes/prompt-details.variables.json`,
+      path: `${ButterPaper_ROOT}/graphql/recipes/prompt-details.variables.json`,
       value: { id: promptId },
     }),
   ];

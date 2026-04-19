@@ -12,14 +12,14 @@ from openinference.semconv.trace import SpanAttributes
 from opentelemetry.proto.common.v1.common_pb2 import AnyValue, ArrayValue, KeyValue
 from pytest import approx
 
-from phoenix.trace.otel import (
+from butterpaper.trace.otel import (
     _decode_identifier,
     _encode_identifier,
     coerce_otlp_span_attributes,
     decode_otlp_span,
     encode_span_to_otlp,
 )
-from phoenix.trace.schemas import (
+from butterpaper.trace.schemas import (
     EXCEPTION_ESCAPED,
     EXCEPTION_MESSAGE,
     EXCEPTION_STACKTRACE,

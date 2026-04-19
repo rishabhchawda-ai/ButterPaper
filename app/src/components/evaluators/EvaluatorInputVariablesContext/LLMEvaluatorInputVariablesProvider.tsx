@@ -1,7 +1,7 @@
 import type { PropsWithChildren } from "react";
 
-import { EvaluatorInputVariablesProvider } from "@phoenix/components/evaluators/EvaluatorInputVariablesContext/EvaluatorInputVariablesProvider";
-import { useDerivedPlaygroundVariables } from "@phoenix/pages/playground/useDerivedPlaygroundVariables";
+import { EvaluatorInputVariablesProvider } from "@butterpaper/components/evaluators/EvaluatorInputVariablesContext/EvaluatorInputVariablesProvider";
+import { useDerivedPlaygroundVariables } from "@butterpaper/pages/playground/useDerivedPlaygroundVariables";
 
 export const LLMEvaluatorInputVariablesProvider = ({
   children,

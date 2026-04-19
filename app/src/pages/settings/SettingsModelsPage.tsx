@@ -15,10 +15,10 @@ import {
   SelectItem,
   SelectValue,
   Text,
-} from "@phoenix/components";
-import type { GenerativeModelKind } from "@phoenix/pages/settings/__generated__/ModelsTable_generativeModels.graphql";
-import type { SettingsModelsLoaderType } from "@phoenix/pages/settings/settingsModelsLoader";
-import { settingsModelsLoaderGql } from "@phoenix/pages/settings/settingsModelsLoader";
+} from "@butterpaper/components";
+import type { GenerativeModelKind } from "@butterpaper/pages/settings/__generated__/ModelsTable_generativeModels.graphql";
+import type { SettingsModelsLoaderType } from "@butterpaper/pages/settings/settingsModelsLoader";
+import { settingsModelsLoaderGql } from "@butterpaper/pages/settings/settingsModelsLoader";
 
 import { ModelsTable } from "./ModelsTable";
 import { NewModelButton } from "./NewModelButton";

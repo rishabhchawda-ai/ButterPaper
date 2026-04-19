@@ -21,10 +21,10 @@ import {
   Tab,
   TabList,
   Tabs,
-} from "@phoenix/components";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
+} from "@butterpaper/components";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
 
 import type { dashboardsLoaderQuery as DashboardsLoaderQuery } from "./__generated__/dashboardsLoaderQuery.graphql";
 import type { DashboardsLoaderData } from "./dashboardsLoader";

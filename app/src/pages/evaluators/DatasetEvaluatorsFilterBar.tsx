@@ -1,6 +1,6 @@
-import type { ViewProps } from "@phoenix/components";
-import { DebouncedSearch, Flex, View } from "@phoenix/components";
-import { useDatasetEvaluatorsFilterContext } from "@phoenix/pages/evaluators/DatasetEvaluatorsFilterProvider";
+import type { ViewProps } from "@butterpaper/components";
+import { DebouncedSearch, Flex, View } from "@butterpaper/components";
+import { useDatasetEvaluatorsFilterContext } from "@butterpaper/pages/evaluators/DatasetEvaluatorsFilterProvider";
 
 export const DatasetEvaluatorsFilterBar = ({
   extraActions,

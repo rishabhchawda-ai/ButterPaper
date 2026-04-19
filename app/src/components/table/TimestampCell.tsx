@@ -1,7 +1,7 @@
 import type { CellContext } from "@tanstack/react-table";
 
-import { useTimeFormatters } from "@phoenix/hooks/useTimeFormatters";
-import { isStringOrNullOrUndefined } from "@phoenix/typeUtils";
+import { useTimeFormatters } from "@butterpaper/hooks/useTimeFormatters";
+import { isStringOrNullOrUndefined } from "@butterpaper/typeUtils";
 
 /**
  * A table cell that nicely formats a timestamp

@@ -14,7 +14,7 @@ from typing import Any, Dict, List
 import pandas as pd
 
 # Set up Phoenix tracing
-from phoenix.otel import register
+from butterpaper.otel import register
 from tutorials.ai_evals_course.homeworks.hw3.utils import get_agent_response
 
 tracer_provider = register(project_name="recipe-agent", batch=True, auto_instrument=True)

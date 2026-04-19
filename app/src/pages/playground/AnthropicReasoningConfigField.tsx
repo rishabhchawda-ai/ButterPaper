@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { z } from "zod";
 
-import { Input, Label, NumberField, Switch, Text } from "@phoenix/components";
+import { Input, Label, NumberField, Switch, Text } from "@butterpaper/components";
 
 const MINIMUM_BUDGET_TOKENS = 1024;
 

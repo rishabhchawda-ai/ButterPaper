@@ -2,9 +2,9 @@ import { startTransition, useCallback, useEffect, useRef } from "react";
 import { graphql, useRefetchableFragment } from "react-relay";
 import { useLocation } from "react-router";
 
-import { Switch } from "@phoenix/components";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useInterval } from "@phoenix/hooks/useInterval";
+import { Switch } from "@butterpaper/components";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useInterval } from "@butterpaper/hooks/useInterval";
 
 import type { StreamToggle_data$key } from "./__generated__/StreamToggle_data.graphql";
 

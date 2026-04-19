@@ -66,8 +66,8 @@ jobs:
           ref: ${{ matrix.branch }}
           sparse-checkout: |
             requirements/
-            src/phoenix/
-            packages/phoenix-evals/
+            src/butterpaper/
+            packages/butterpaper-evals/
             tests/unit/
             tests/conftest.py
             tests/__generated__/
@@ -139,9 +139,9 @@ jobs:
           ref: ${{ matrix.branch }}
           sparse-checkout: |
             requirements/
-            src/phoenix/
-            packages/phoenix-client/
-            packages/phoenix-evals/
+            src/butterpaper/
+            packages/butterpaper-client/
+            packages/butterpaper-evals/
             tests/integration/
             tests/__generated__/
             tests/__init__.py
@@ -173,8 +173,8 @@ jobs:
           ref: ${{ matrix.branch }}
           sparse-checkout: |
             requirements/
-            packages/phoenix-client/
-            packages/phoenix-evals/
+            packages/butterpaper-client/
+            packages/butterpaper-evals/
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: ${{ matrix.py }}
@@ -199,7 +199,7 @@ jobs:
           ref: ${{ matrix.branch }}
           sparse-checkout: |
             requirements/
-            packages/phoenix-evals/
+            packages/butterpaper-evals/
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: ${{ matrix.py }}
@@ -224,7 +224,7 @@ jobs:
           ref: ${{ matrix.branch }}
           sparse-checkout: |
             requirements/
-            packages/phoenix-otel/
+            packages/butterpaper-otel/
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: ${{ matrix.py }}

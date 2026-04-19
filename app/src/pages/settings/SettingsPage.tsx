@@ -4,8 +4,8 @@ import type { Key } from "react-aria-components";
 import { Collection } from "react-aria-components";
 import { Navigate, Outlet, useLocation, useNavigate } from "react-router";
 
-import { Loading, Tab, TabList, TabPanel, Tabs } from "@phoenix/components";
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
+import { Loading, Tab, TabList, TabPanel, Tabs } from "@butterpaper/components";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
 
 const settingsPageCSS = css`
   overflow-y: auto;

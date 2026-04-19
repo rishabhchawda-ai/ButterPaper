@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { TagGroupProps } from "@phoenix/components";
-import { Label, Tag, TagGroup, TagList } from "@phoenix/components";
+import type { TagGroupProps } from "@butterpaper/components";
+import { Label, Tag, TagGroup, TagList } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Tag Group",

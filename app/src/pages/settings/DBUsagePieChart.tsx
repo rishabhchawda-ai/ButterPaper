@@ -4,9 +4,9 @@ import { graphql, useFragment } from "react-relay";
 import type { TooltipContentProps } from "recharts";
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from "recharts";
 
-import { ChartTooltip, ChartTooltipItem } from "@phoenix/components/chart";
-import { percentFormatter } from "@phoenix/utils/numberFormatUtils";
-import { storageSizeFormatter } from "@phoenix/utils/storageSizeFormatUtils";
+import { ChartTooltip, ChartTooltipItem } from "@butterpaper/components/chart";
+import { percentFormatter } from "@butterpaper/utils/numberFormatUtils";
+import { storageSizeFormatter } from "@butterpaper/utils/storageSizeFormatUtils";
 
 import type { DBUsagePieChart_data$key } from "./__generated__/DBUsagePieChart_data.graphql";
 

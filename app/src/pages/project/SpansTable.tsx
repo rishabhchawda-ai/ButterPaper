@@ -28,29 +28,29 @@ import {
   ToggleButton,
   ToggleButtonGroup,
   View,
-} from "@phoenix/components";
-import { AnnotationSummaryGroupTokens } from "@phoenix/components/annotation/AnnotationSummaryGroup";
-import { MeanScore } from "@phoenix/components/annotation/MeanScore";
-import { ContextualHelp } from "@phoenix/components/core/tooltip/ContextualHelp";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { CellWithControlsWrap, LoadMoreRow } from "@phoenix/components/table";
-import { IndeterminateCheckboxCell } from "@phoenix/components/table/IndeterminateCheckboxCell";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TextCell } from "@phoenix/components/table/TextCell";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { TraceTokenCosts } from "@phoenix/components/trace";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { SpanCumulativeTokenCount } from "@phoenix/components/trace/SpanCumulativeTokenCount";
-import { SpanKindToken } from "@phoenix/components/trace/SpanKindToken";
-import { SpanStatusCodeIcon } from "@phoenix/components/trace/SpanStatusCodeIcon";
-import { SpanTokenCosts } from "@phoenix/components/trace/SpanTokenCosts";
-import { SpanTokenCount } from "@phoenix/components/trace/SpanTokenCount";
-import { SELECTED_SPAN_NODE_ID_PARAM } from "@phoenix/constants/searchParams";
-import { useStreamState } from "@phoenix/contexts/StreamStateContext";
-import { useTracingContext } from "@phoenix/contexts/TracingContext";
-import { SummaryValueLabels } from "@phoenix/pages/project/AnnotationSummary";
-import { MetadataTableCell } from "@phoenix/pages/project/MetadataTableCell";
-import { useTracePagination } from "@phoenix/pages/trace/TracePaginationContext";
+} from "@butterpaper/components";
+import { AnnotationSummaryGroupTokens } from "@butterpaper/components/annotation/AnnotationSummaryGroup";
+import { MeanScore } from "@butterpaper/components/annotation/MeanScore";
+import { ContextualHelp } from "@butterpaper/components/core/tooltip/ContextualHelp";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { CellWithControlsWrap, LoadMoreRow } from "@butterpaper/components/table";
+import { IndeterminateCheckboxCell } from "@butterpaper/components/table/IndeterminateCheckboxCell";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TextCell } from "@butterpaper/components/table/TextCell";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { TraceTokenCosts } from "@butterpaper/components/trace";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { SpanCumulativeTokenCount } from "@butterpaper/components/trace/SpanCumulativeTokenCount";
+import { SpanKindToken } from "@butterpaper/components/trace/SpanKindToken";
+import { SpanStatusCodeIcon } from "@butterpaper/components/trace/SpanStatusCodeIcon";
+import { SpanTokenCosts } from "@butterpaper/components/trace/SpanTokenCosts";
+import { SpanTokenCount } from "@butterpaper/components/trace/SpanTokenCount";
+import { SELECTED_SPAN_NODE_ID_PARAM } from "@butterpaper/constants/searchParams";
+import { useStreamState } from "@butterpaper/contexts/StreamStateContext";
+import { useTracingContext } from "@butterpaper/contexts/TracingContext";
+import { SummaryValueLabels } from "@butterpaper/pages/project/AnnotationSummary";
+import { MetadataTableCell } from "@butterpaper/pages/project/MetadataTableCell";
+import { useTracePagination } from "@butterpaper/pages/trace/TracePaginationContext";
 
 import type {
   SpansTable_spans$key,
@@ -780,7 +780,7 @@ export function SpansTable(props: SpansTableProps) {
             ))}
           </thead>
           {isEmpty && !hasNext ? (
-            // The trace-based pagination optimization (https://github.com/Arize-ai/phoenix/pull/8539)
+            // The trace-based pagination optimization (https://github.com/ButterPaper/ButterPaper/pull/8539)
             // can result in isEmpty=true and hasNext=true when traces exist but lack matching root
             // spans. This is an undesirable edge case. The optimization is a stopgap solution that
             // will be replaced to eliminate this condition.

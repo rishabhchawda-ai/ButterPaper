@@ -1,11 +1,11 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { Flex, View } from "@phoenix/components";
-import type { ComboBoxProps } from "@phoenix/components/core/combobox/ComboBox";
+import { Flex, View } from "@butterpaper/components";
+import type { ComboBoxProps } from "@butterpaper/components/core/combobox/ComboBox";
 import {
   ComboBox,
   ComboBoxItem,
-} from "@phoenix/components/core/combobox/ComboBox";
+} from "@butterpaper/components/core/combobox/ComboBox";
 
 const meta: Meta = {
   title: "Core/Forms/Combo Box",

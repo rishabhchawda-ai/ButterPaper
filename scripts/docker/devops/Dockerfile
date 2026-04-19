@@ -15,7 +15,7 @@ RUN npm i -g corepack && \
 # Copy source and build
 COPY ./app ./
 # Create directory structure that vite expects
-RUN mkdir -p /phoenix/src/phoenix/server/static
+RUN mkdir -p /phoenix/src/butterpaper/server/static
 RUN pnpm build
 
 # Stage 2: Backend Builder  
@@ -29,7 +29,7 @@ RUN pip install uv==0.10.9
 COPY ./pyproject.toml ./uv.lock ./LICENSE ./IP_NOTICE ./README.md ./
 
 # Copy only essential files needed for dependency resolution and version detection
-COPY ./src/phoenix/__init__.py ./src/phoenix/version.py ./src/phoenix/
+COPY ./src/butterpaper/__init__.py ./src/butterpaper/version.py ./src/butterpaper/
 
 # Install dependencies first (this layer will be cached)
 # --no-sources ignores workspace member references that don't exist in Docker context
@@ -72,7 +72,7 @@ COPY --chmod=755 scripts/docker/devops/scripts/start-phoenix.sh /usr/local/bin/s
 COPY --from=backend-builder /phoenix/env ./env
 
 # Copy built frontend from frontend builder to correct location  
-COPY --from=frontend-builder /phoenix/src/phoenix/server/static/ ./env/phoenix/server/static/
+COPY --from=frontend-builder /phoenix/src/butterpaper/server/static/ ./env/phoenix/server/static/
 
 # Environment setup
 ENV PYTHONPATH="/phoenix/env"

@@ -3,7 +3,7 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import pytest
 from sqlalchemy import URL
 
-from phoenix.db.aws_auth import create_aws_engine
+from butterpaper.db.aws_auth import create_aws_engine
 
 
 def _make_url(

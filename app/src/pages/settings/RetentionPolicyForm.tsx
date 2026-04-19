@@ -13,11 +13,11 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   createPolicyDeletionSummaryText,
   createPolicyScheduleSummaryText,
-} from "@phoenix/utils/retentionPolicyUtils";
+} from "@butterpaper/utils/retentionPolicyUtils";
 export type RetentionPolicyFormParams = {
   name: string;
   numberOfTraces?: number | null;

@@ -3,8 +3,8 @@ import { Suspense, useCallback } from "react";
 import { Group, Panel, useDefaultLayout } from "react-resizable-panels";
 import { Outlet, useLoaderData } from "react-router";
 
-import { Counter, Flex, Icon, Icons, Loading } from "@phoenix/components";
-import { AgentChatPanel } from "@phoenix/components/agent";
+import { Counter, Flex, Icon, Icons, Loading } from "@butterpaper/components";
+import { AgentChatPanel } from "@butterpaper/components/agent";
 import {
   Brand,
   DocsLink,
@@ -18,12 +18,12 @@ import {
   SideNavToggleButton,
   ThemeSelector,
   TopNavbar,
-} from "@phoenix/components/nav";
-import { useAgentContext } from "@phoenix/contexts/AgentContext";
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
-import { useFunctionality } from "@phoenix/contexts/FunctionalityContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components/nav";
+import { useAgentContext } from "@butterpaper/contexts/AgentContext";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
+import { useFunctionality } from "@butterpaper/contexts/FunctionalityContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 import type { LayoutLoaderData } from "./layoutLoader";
 

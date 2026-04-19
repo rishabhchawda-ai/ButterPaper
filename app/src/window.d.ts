@@ -18,7 +18,7 @@ declare global {
       ldapEnabled: boolean;
       /**
        * Whether manual LDAP user creation is enabled.
-       * False when PHOENIX_LDAP_ATTR_EMAIL is empty (no email to enter).
+       * False when ButterPaper_LDAP_ATTR_EMAIL is empty (no email to enter).
        */
       ldapManualUserCreationEnabled: boolean;
       managementUrl?: string | null;

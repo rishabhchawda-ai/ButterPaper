@@ -4,16 +4,16 @@ from unittest.mock import Mock, patch
 import pandas as pd
 import pytest
 
-import phoenix.session.session as session_module
-from phoenix.db.insertion.types import Precursors
-from phoenix.session.session import launch_app
-from phoenix.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
-from phoenix.trace.span_evaluations import (
+import butterpaper.session.session as session_module
+from butterpaper.db.insertion.types import Precursors
+from butterpaper.session.session import launch_app
+from butterpaper.trace.schemas import Span, SpanContext, SpanKind, SpanStatusCode
+from butterpaper.trace.span_evaluations import (
     DocumentEvaluations,
     SpanEvaluations,
     TraceEvaluations,
 )
-from phoenix.trace.trace_dataset import TraceDataset
+from butterpaper.trace.trace_dataset import TraceDataset
 
 
 @pytest.mark.parametrize(

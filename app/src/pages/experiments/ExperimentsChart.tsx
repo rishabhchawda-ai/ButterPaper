@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 
-import { Loading } from "@phoenix/components";
+import { Loading } from "@butterpaper/components";
 
 import { ExperimentsLineChart } from "./ExperimentsLineChart";
 

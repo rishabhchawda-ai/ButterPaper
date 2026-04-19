@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 import { graphql, useLazyLoadQuery } from "react-relay";
 
-import { DEFAULT_OPENAI_API_TYPE } from "@phoenix/constants/generativeConstants";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
-import type { Mutable } from "@phoenix/typeUtils";
+import { DEFAULT_OPENAI_API_TYPE } from "@butterpaper/constants/generativeConstants";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
+import type { Mutable } from "@butterpaper/typeUtils";
 
 import type { ModelSupportedParamsFetcherQuery } from "./__generated__/ModelSupportedParamsFetcherQuery.graphql";
 

@@ -19,29 +19,29 @@ import {
   Icons,
   Token,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   RichTooltip,
   Tooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components/core/tooltip";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
+} from "@butterpaper/components/core/tooltip";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
 import {
   getCommonPinningStyles,
   tableCSS,
-} from "@phoenix/components/table/styles";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
+} from "@butterpaper/components/table/styles";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
 import type {
   GenerativeModelKind,
   ModelsTable_generativeModels$data,
   ModelsTable_generativeModels$key,
-} from "@phoenix/pages/settings/__generated__/ModelsTable_generativeModels.graphql";
-import { EditModelButton } from "@phoenix/pages/settings/EditModelButton";
-import type { Mutable } from "@phoenix/typeUtils";
-import { getProviderName } from "@phoenix/utils/generativeUtils";
-import { costFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/pages/settings/__generated__/ModelsTable_generativeModels.graphql";
+import { EditModelButton } from "@butterpaper/pages/settings/EditModelButton";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { getProviderName } from "@butterpaper/utils/generativeUtils";
+import { costFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import { CloneModelButton } from "./CloneModelButton";
 import { DeleteModelButton } from "./DeleteModelButton";

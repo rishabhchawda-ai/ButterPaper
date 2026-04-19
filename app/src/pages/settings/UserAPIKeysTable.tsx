@@ -7,14 +7,14 @@ import {
 import { startTransition, useCallback, useMemo, useState } from "react";
 import { graphql, useMutation, useRefetchableFragment } from "react-relay";
 
-import { Alert, Flex, Icon, Icons } from "@phoenix/components";
-import { DeleteAPIKeyButton } from "@phoenix/components/auth";
-import { TextCell } from "@phoenix/components/table";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
-import { TimestampCell } from "@phoenix/components/table/TimestampCell";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+import { Alert, Flex, Icon, Icons } from "@butterpaper/components";
+import { DeleteAPIKeyButton } from "@butterpaper/components/auth";
+import { TextCell } from "@butterpaper/components/table";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
+import { TimestampCell } from "@butterpaper/components/table/TimestampCell";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { UserAPIKeysTableFragment$key } from "./__generated__/UserAPIKeysTableFragment.graphql";
 import type { UserAPIKeysTableQuery } from "./__generated__/UserAPIKeysTableQuery.graphql";

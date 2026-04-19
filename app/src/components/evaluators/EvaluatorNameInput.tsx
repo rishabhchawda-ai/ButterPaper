@@ -1,17 +1,17 @@
 import { useCallback, useEffect, useRef } from "react";
 import { Controller, useForm, type ValidateResult } from "react-hook-form";
 
-import { FieldError, Input, Label } from "@phoenix/components";
-import { TextField, type TextFieldProps } from "@phoenix/components/core/field";
+import { FieldError, Input, Label } from "@butterpaper/components";
+import { TextField, type TextFieldProps } from "@butterpaper/components/core/field";
 import {
   useEvaluatorStore,
   useEvaluatorStoreInstance,
-} from "@phoenix/contexts/EvaluatorContext";
-import type { EvaluatorStoreProps } from "@phoenix/store/evaluatorStore";
+} from "@butterpaper/contexts/EvaluatorContext";
+import type { EvaluatorStoreProps } from "@butterpaper/store/evaluatorStore";
 import {
   IDENTIFIER_ERROR_MESSAGES,
   validateIdentifier,
-} from "@phoenix/utils/identifierUtils";
+} from "@butterpaper/utils/identifierUtils";
 
 /**
  * The field name used by react-hook-form and as the error key in the validation registry.

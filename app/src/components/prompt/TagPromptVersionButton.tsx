@@ -13,11 +13,11 @@ import {
   Popover,
   PopoverArrow,
   View,
-} from "@phoenix/components";
-import type { TagPromptVersionButtonTagsQuery } from "@phoenix/components/prompt/__generated__/TagPromptVersionButtonTagsQuery.graphql";
-import { DEFAULT_PROMPT_VERSION_TAGS } from "@phoenix/constants";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { NewPromptVersionDialog } from "@phoenix/pages/prompt/NewPromptVersionTagDialog";
+} from "@butterpaper/components";
+import type { TagPromptVersionButtonTagsQuery } from "@butterpaper/components/prompt/__generated__/TagPromptVersionButtonTagsQuery.graphql";
+import { DEFAULT_PROMPT_VERSION_TAGS } from "@butterpaper/constants";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { NewPromptVersionDialog } from "@butterpaper/pages/prompt/NewPromptVersionTagDialog";
 
 type TagPromptVersionButtonProps = {
   promptId: string;

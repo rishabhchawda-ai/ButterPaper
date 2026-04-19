@@ -5,12 +5,12 @@ import {
   CopyToClipboardButton,
   ToggleButton,
   ToggleButtonGroup,
-} from "@phoenix/components";
-import { usePreferencesContext } from "@phoenix/contexts";
-import { packageManagersByLanguage } from "@phoenix/store/preferencesStore";
-import type { PackageManager, ProgrammingLanguage } from "@phoenix/types/code";
-import { isPackageManager } from "@phoenix/types/code";
-import { classNames } from "@phoenix/utils/classNames";
+} from "@butterpaper/components";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import { packageManagersByLanguage } from "@butterpaper/store/preferencesStore";
+import type { PackageManager, ProgrammingLanguage } from "@butterpaper/types/code";
+import { isPackageManager } from "@butterpaper/types/code";
+import { classNames } from "@butterpaper/utils/classNames";
 
 import { BashBlock } from "./BashBlock";
 import { codeBlockWithCopyCSS } from "./styles";

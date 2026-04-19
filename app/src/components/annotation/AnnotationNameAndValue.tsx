@@ -1,10 +1,10 @@
 import { css } from "@emotion/react";
 import type { CSSProperties } from "react";
 
-import { Flex, Text } from "@phoenix/components";
-import type { TextSize } from "@phoenix/components/core/types";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+import { Flex, Text } from "@butterpaper/components";
+import type { TextSize } from "@butterpaper/components/core/types";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 import { AnnotationColorSwatch } from "./AnnotationColorSwatch";
 import { AnnotationScoreText } from "./AnnotationScoreText";

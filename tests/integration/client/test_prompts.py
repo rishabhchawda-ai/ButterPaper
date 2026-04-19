@@ -42,9 +42,9 @@ from openai.types.chat import (
 )
 from openai.types.chat.completion_create_params import CompletionCreateParamsBase
 from openai.types.shared_params import ResponseFormatJSONSchema
-from phoenix.client import Client as _PhoenixClient
-from phoenix.client.types import PromptVersion
-from phoenix.client.utils.template_formatters import NO_OP_FORMATTER
+from butterpaper.client import Client as _PhoenixClient
+from butterpaper.client.types import PromptVersion
+from butterpaper.client.utils.template_formatters import NO_OP_FORMATTER
 from pydantic import BaseModel, ConfigDict, Field, create_model
 from typing_extensions import assert_never
 
@@ -467,8 +467,8 @@ class TestMetadata:
         _app: _AppInfo,
     ) -> None:
         """Test that metadata can be created and retrieved for prompts."""
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient
 
@@ -1162,7 +1162,7 @@ class TestClient:
     ) -> None:
         api_key = _app.admin_secret
         prompt_identifier = token_hex(16)
-        from phoenix.client import Client
+        from butterpaper.client import Client
 
         client = Client(base_url=_app.base_url, api_key=api_key)
         for model_provider in model_providers.split(","):
@@ -1200,8 +1200,8 @@ class TestClient:
         # Set up test environment with admin secret
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient
 

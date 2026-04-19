@@ -31,13 +31,13 @@ import {
   SearchField,
   type Selection,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import type { UseDatasetLabelMutationsParams } from "@phoenix/components/dataset/useDatasetLabelMutations";
-import { useDatasetLabelMutations } from "@phoenix/components/dataset/useDatasetLabelMutations";
-import { NewLabelForm } from "@phoenix/components/label";
-import { isStringArray } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import type { UseDatasetLabelMutationsParams } from "@butterpaper/components/dataset/useDatasetLabelMutations";
+import { useDatasetLabelMutations } from "@butterpaper/components/dataset/useDatasetLabelMutations";
+import { NewLabelForm } from "@butterpaper/components/label";
+import { isStringArray } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { DatasetLabelConfigButton_allLabels$key } from "./__generated__/DatasetLabelConfigButton_allLabels.graphql";
 import type { DatasetLabelConfigButton_datasetLabels$key } from "./__generated__/DatasetLabelConfigButton_datasetLabels.graphql";

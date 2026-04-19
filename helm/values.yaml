@@ -289,14 +289,14 @@ database:
 
     # -- Enable AWS RDS IAM authentication for PostgreSQL (PHOENIX_POSTGRES_USE_AWS_IAM_AUTH)
     # When enabled, Phoenix will use AWS IAM credentials to generate short-lived authentication tokens
-    # instead of using a static password. Requires aioboto3 to be installed: pip install 'arize-phoenix[aws]'
+    # instead of using a static password. Requires aioboto3 to be installed: pip install 'butterpaper[aws]'
     # IMPORTANT: When enabled, do not set database.postgres.password
     useAwsIamAuth: false
 
     # -- Enable Azure managed identity authentication for PostgreSQL (PHOENIX_POSTGRES_USE_AZURE_MANAGED_IDENTITY)
     # When enabled, Phoenix will use Azure DefaultAzureCredential to obtain short-lived authentication
     # tokens instead of using a static password. Requires azure-identity to be installed:
-    # pip install 'arize-phoenix[azure]'. Cannot be used with useAwsIamAuth.
+    # pip install 'butterpaper[azure]'. Cannot be used with useAwsIamAuth.
     # IMPORTANT: When enabled, do not set database.postgres.password
     useAzureManagedIdentity: false
 

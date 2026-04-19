@@ -3,13 +3,13 @@ import type { ChatStatus } from "ai";
 import { type ReactNode, useRef, useState } from "react";
 import { useStickToBottom } from "use-stick-to-bottom";
 
-import type { AgentUIMessage } from "@phoenix/agent/chat/types";
+import type { AgentUIMessage } from "@butterpaper/agent/chat/types";
 import type {
   ElicitToolOutput,
   PendingElicitation,
-} from "@phoenix/agent/tools/elicit";
-import { Icon, Icons, View } from "@phoenix/components";
-import { ElicitationCarousel } from "@phoenix/components/ai/elicitation";
+} from "@butterpaper/agent/tools/elicit";
+import { Icon, Icons, View } from "@butterpaper/components";
+import { ElicitationCarousel } from "@butterpaper/components/ai/elicitation";
 import {
   PromptInput,
   PromptInputActions,
@@ -18,9 +18,9 @@ import {
   PromptInputSubmit,
   PromptInputTextarea,
   PromptInputTools,
-} from "@phoenix/components/ai/prompt-input";
-import { Shimmer } from "@phoenix/components/ai/shimmer";
-import type { ModelMenuValue } from "@phoenix/components/generative/ModelMenu";
+} from "@butterpaper/components/ai/prompt-input";
+import { Shimmer } from "@butterpaper/components/ai/shimmer";
+import type { ModelMenuValue } from "@butterpaper/components/generative/ModelMenu";
 
 import { AgentDebugMenu } from "./AgentDebugMenu";
 import { AgentModelMenu } from "./AgentModelMenu";
@@ -36,18 +36,18 @@ export type EmptyStateQuickAction = {
 };
 
 const DEFAULT_EMPTY_STATE_SUBTEXT =
-  "Ask questions about Phoenix, get help with tracing, datasets, evaluations, and more.";
+  "Ask questions about ButterPaper, get help with tracing, datasets, evaluations, and more.";
 
 const DEFAULT_EMPTY_STATE_QUICK_ACTIONS: EmptyStateQuickAction[] = [
   {
     icon: <Icons.BulbOutline />,
-    label: "How do I use Phoenix?",
-    prompt: "How do I use Phoenix?",
+    label: "How do I use ButterPaper?",
+    prompt: "How do I use ButterPaper?",
   },
   {
     icon: <Icons.BookOutline />,
     label: "Explain a concept",
-    prompt: "Explain a Phoenix concept to me.",
+    prompt: "Explain a ButterPaper concept to me.",
   },
   {
     icon: <Icons.Trace />,
@@ -377,7 +377,7 @@ function EmptyState({
         />
       </div>
       <h2 className="chat__empty-title">
-        I&apos;m PXI, your Phoenix assistant
+        I&apos;m PXI, your ButterPaper assistant
       </h2>
       <p className="chat__empty-subtext">{subtext}</p>
       {quickActions.length > 0 && (

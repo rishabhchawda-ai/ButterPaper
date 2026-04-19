@@ -1,4 +1,4 @@
-import { Text } from "@phoenix/components";
+import { Text } from "@butterpaper/components";
 
 import { TableEmptyWrap } from "./TableEmptyWrap";
 

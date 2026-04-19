@@ -8,8 +8,8 @@ import {
   Icons,
   ToggleButton,
   ToggleButtonGroup,
-} from "@phoenix/components";
-import { DebouncedSearch } from "@phoenix/components/core/field";
+} from "@butterpaper/components";
+import { DebouncedSearch } from "@butterpaper/components/core/field";
 
 import type { OnboardingIntegration } from "./integrationDefinitions";
 import { ONBOARDING_INTEGRATIONS } from "./integrationRegistry";

@@ -11,8 +11,8 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
-import { UserRole } from "@phoenix/constants";
+} from "@butterpaper/components";
+import { UserRole } from "@butterpaper/constants";
 
 import { RoleSelect } from "./RoleSelect";
 

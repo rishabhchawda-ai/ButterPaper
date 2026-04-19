@@ -13,8 +13,8 @@ import {
   Label,
   TextField,
   View,
-} from "@phoenix/components";
-import { getReturnUrl, prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { getReturnUrl, prependBasename } from "@butterpaper/utils/routingUtils";
 
 type LDAPLoginFormParams = {
   username: string;

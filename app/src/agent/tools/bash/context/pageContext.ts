@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { useLocation, useMatches, type UIMatch } from "react-router";
 
-import type { AgentPageContext } from "@phoenix/agent/tools/bash/context/pageContextTypes";
+import type { AgentPageContext } from "@butterpaper/agent/tools/bash/context/pageContextTypes";
 
 type BuildAgentPageContextOptions = {
   pathname: string;
@@ -70,7 +70,7 @@ function collectRouteParams(matches: UIMatch[]) {
 
 /**
  * Builds a serializable snapshot of the current page context from React
- * Router state. This snapshot is written into the bash tool's `/phoenix`
+ * Router state. This snapshot is written into the bash tool's `/ButterPaper`
  * virtual filesystem so the agent knows which page the user is viewing.
  */
 export function buildAgentPageContext({

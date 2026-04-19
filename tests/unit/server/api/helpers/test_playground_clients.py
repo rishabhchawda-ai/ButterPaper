@@ -18,14 +18,14 @@ from opentelemetry.sdk.trace.export import SimpleSpanProcessor
 from opentelemetry.sdk.trace.export.in_memory_span_exporter import InMemorySpanExporter
 from opentelemetry.trace import StatusCode, Tracer
 
-from phoenix.db.types.prompts import (
+from butterpaper.db.types.prompts import (
     PromptToolChoiceZeroOrMore,
     PromptToolFunction,
     PromptToolFunctionDefinition,
     PromptTools,
 )
-from phoenix.server.api.helpers.message_helpers import PlaygroundMessage, create_playground_message
-from phoenix.server.api.helpers.playground_clients import (
+from butterpaper.server.api.helpers.message_helpers import PlaygroundMessage, create_playground_message
+from butterpaper.server.api.helpers.playground_clients import (
     AzureOpenAIReasoningNonStreamingClient,
     AzureOpenAIResponsesAPIStreamingClient,
     AzureOpenAIStreamingClient,
@@ -35,10 +35,10 @@ from phoenix.server.api.helpers.playground_clients import (
     OpenAIStreamingClient,
     get_openai_client_class,
 )
-from phoenix.server.api.input_types.ModelClientOptionsInput import OpenAIApiType
-from phoenix.server.api.types.ChatCompletionMessageRole import ChatCompletionMessageRole
-from phoenix.server.api.types.ChatCompletionSubscriptionPayload import TextChunk
-from phoenix.server.api.types.GenerativeProvider import GenerativeProviderKey
+from butterpaper.server.api.input_types.ModelClientOptionsInput import OpenAIApiType
+from butterpaper.server.api.types.ChatCompletionMessageRole import ChatCompletionMessageRole
+from butterpaper.server.api.types.ChatCompletionSubscriptionPayload import TextChunk
+from butterpaper.server.api.types.GenerativeProvider import GenerativeProviderKey
 from tests.unit.vcr import CustomVCR
 
 

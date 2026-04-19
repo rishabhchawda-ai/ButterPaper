@@ -32,10 +32,10 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { useTheme } from "@phoenix/contexts";
-import environment from "@phoenix/RelayEnvironment";
+} from "@butterpaper/components";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { useTheme } from "@butterpaper/contexts";
+import environment from "@butterpaper/RelayEnvironment";
 
 import type { ExperimentRunFilterConditionFieldValidationQuery } from "./__generated__/ExperimentRunFilterConditionFieldValidationQuery.graphql";
 import { useExperimentRunFilterCondition } from "./ExperimentRunFilterConditionContext";

@@ -16,26 +16,26 @@ import {
   Skeleton,
   Text,
   View,
-} from "@phoenix/components";
-import type { Annotation } from "@phoenix/components/annotation";
-import { AnnotationDetailsContent } from "@phoenix/components/annotation/AnnotationDetailsContent";
-import { getPositiveOptimization } from "@phoenix/components/annotation/optimizationUtils";
-import { JSONBlock } from "@phoenix/components/code";
+} from "@butterpaper/components";
+import type { Annotation } from "@butterpaper/components/annotation";
+import { AnnotationDetailsContent } from "@butterpaper/components/annotation/AnnotationDetailsContent";
+import { getPositiveOptimization } from "@butterpaper/components/annotation/optimizationUtils";
+import { JSONBlock } from "@butterpaper/components/code";
 import type {
   EvaluatorOutputPreviewMutation,
   InlineLLMEvaluatorInput,
-} from "@phoenix/components/evaluators/__generated__/EvaluatorOutputPreviewMutation.graphql";
-import { createLLMEvaluatorPayload } from "@phoenix/components/evaluators/utils";
-import { ExperimentAnnotationButton } from "@phoenix/components/experiment/ExperimentAnnotationButton";
-import { useCredentialsContext } from "@phoenix/contexts/CredentialsContext";
+} from "@butterpaper/components/evaluators/__generated__/EvaluatorOutputPreviewMutation.graphql";
+import { createLLMEvaluatorPayload } from "@butterpaper/components/evaluators/utils";
+import { ExperimentAnnotationButton } from "@butterpaper/components/experiment/ExperimentAnnotationButton";
+import { useCredentialsContext } from "@butterpaper/contexts/CredentialsContext";
 import {
   useEvaluatorStore,
   useEvaluatorStoreInstance,
-} from "@phoenix/contexts/EvaluatorContext";
-import { usePlaygroundStore } from "@phoenix/contexts/PlaygroundContext";
-import { toGqlCredentials } from "@phoenix/pages/playground/playgroundUtils";
-import type { AnnotationConfig } from "@phoenix/store/evaluatorStore";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/contexts/EvaluatorContext";
+import { usePlaygroundStore } from "@butterpaper/contexts/PlaygroundContext";
+import { toGqlCredentials } from "@butterpaper/pages/playground/playgroundUtils";
+import type { AnnotationConfig } from "@butterpaper/store/evaluatorStore";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 type EvaluationPreviewResult =
   | { kind: "success"; annotation: Annotation }

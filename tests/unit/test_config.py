@@ -8,7 +8,7 @@ import pytest
 from _pytest.monkeypatch import MonkeyPatch
 from starlette.datastructures import URL
 
-from phoenix.config import (
+from butterpaper.config import (
     ENV_PHOENIX_ADMINS,
     ENV_PHOENIX_ALLOW_EXTERNAL_RESOURCES,
     ENV_PHOENIX_SQL_DATABASE_SCHEMA,
@@ -27,7 +27,7 @@ from phoenix.config import (
     get_env_tls_enabled_for_grpc,
     get_env_tls_enabled_for_http,
 )
-from phoenix.db.models import UserRoleName
+from butterpaper.db.models import UserRoleName
 
 
 class TestPostgresConnectionString:
@@ -1841,7 +1841,7 @@ class TestLDAPConfigFromEnv:
         for key, value in env_vars.items():
             monkeypatch.setenv(key, value)
 
-        from phoenix.config import LDAPConfig
+        from butterpaper.config import LDAPConfig
 
         with pytest.raises(ValueError) as exc_info:
             LDAPConfig.from_env()
@@ -2098,7 +2098,7 @@ class TestLDAPConfigFromEnv:
         for key, value in env_vars.items():
             monkeypatch.setenv(key, value)
 
-        from phoenix.config import LDAPConfig
+        from butterpaper.config import LDAPConfig
 
         config = LDAPConfig.from_env()
         assert config is not None
@@ -2113,7 +2113,7 @@ class TestLDAPConfigFromEnv:
         """Test that from_env returns None when PHOENIX_LDAP_HOST is not set."""
         monkeypatch.delenv("PHOENIX_LDAP_HOST", raising=False)
 
-        from phoenix.config import LDAPConfig
+        from butterpaper.config import LDAPConfig
 
         assert LDAPConfig.from_env() is None
 
@@ -2130,7 +2130,7 @@ class TestLDAPConfigFromEnv:
         )
         monkeypatch.setenv("PHOENIX_LDAP_TLS_CA_CERT_FILE", str(ca_cert_file))
 
-        from phoenix.config import LDAPConfig
+        from butterpaper.config import LDAPConfig
 
         config = LDAPConfig.from_env()
         assert config is not None
@@ -2156,7 +2156,7 @@ class TestLDAPConfigFromEnv:
         monkeypatch.setenv("PHOENIX_LDAP_TLS_CLIENT_CERT_FILE", str(client_cert_file))
         monkeypatch.setenv("PHOENIX_LDAP_TLS_CLIENT_KEY_FILE", str(client_key_file))
 
-        from phoenix.config import LDAPConfig
+        from butterpaper.config import LDAPConfig
 
         config = LDAPConfig.from_env()
         assert config is not None
@@ -2167,37 +2167,37 @@ class TestLDAPConfigFromEnv:
 class TestGetEnvAllowedProviders:
     def test_unset_returns_none(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.delenv("PHOENIX_ALLOWED_PROVIDERS", raising=False)
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() is None
 
     def test_none_returns_empty_set(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "NONE")
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() == frozenset()
 
     def test_basic_parsing(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "OPENAI,ANTHROPIC")
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() == frozenset({"OPENAI", "ANTHROPIC"})
 
     def test_case_insensitive(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "openai,Anthropic")
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() == frozenset({"OPENAI", "ANTHROPIC"})
 
     def test_whitespace_handling(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", " OPENAI , ANTHROPIC ")
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() == frozenset({"OPENAI", "ANTHROPIC"})
 
     def test_empty_entries_ignored(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "OPENAI,,ANTHROPIC,")
-        from phoenix.config import get_env_allowed_providers
+        from butterpaper.config import get_env_allowed_providers
 
         assert get_env_allowed_providers() == frozenset({"OPENAI", "ANTHROPIC"})
 
@@ -2205,25 +2205,25 @@ class TestGetEnvAllowedProviders:
 class TestValidateEnvAllowedProviders:
     def test_unset_does_not_raise(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.delenv("PHOENIX_ALLOWED_PROVIDERS", raising=False)
-        from phoenix.config import validate_env_allowed_providers
+        from butterpaper.config import validate_env_allowed_providers
 
         validate_env_allowed_providers()  # should not raise
 
     def test_none_does_not_raise(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "NONE")
-        from phoenix.config import validate_env_allowed_providers
+        from butterpaper.config import validate_env_allowed_providers
 
         validate_env_allowed_providers()  # should not raise
 
     def test_valid_providers_do_not_raise(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "OPENAI,ANTHROPIC")
-        from phoenix.config import validate_env_allowed_providers
+        from butterpaper.config import validate_env_allowed_providers
 
         validate_env_allowed_providers()  # should not raise
 
     def test_invalid_provider_raises(self, monkeypatch: MonkeyPatch) -> None:
         monkeypatch.setenv("PHOENIX_ALLOWED_PROVIDERS", "OPENAI,INVALID_PROVIDER")
-        from phoenix.config import validate_env_allowed_providers
+        from butterpaper.config import validate_env_allowed_providers
 
         with pytest.raises(ValueError, match="INVALID_PROVIDER"):
             validate_env_allowed_providers()

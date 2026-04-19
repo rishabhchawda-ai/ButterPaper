@@ -5,7 +5,7 @@ import {
   Icons,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 export function SpanAnnotationsEmpty() {
   return (
@@ -15,7 +15,7 @@ export function SpanAnnotationsEmpty() {
 
         <ExternalLinkButton
           leadingVisual={<Icon svg={<Icons.Edit2Outline />} />}
-          href="https://arize.com/docs/phoenix/tracing/how-to-tracing/feedback-and-annotations/annotating-in-the-ui"
+          href="https://ButterPaper.com/docs/ButterPaper/tracing/how-to-tracing/feedback-and-annotations/annotating-in-the-ui"
           size="S"
         >
           How to Annotate

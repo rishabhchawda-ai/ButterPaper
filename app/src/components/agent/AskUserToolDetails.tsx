@@ -1,8 +1,8 @@
 import type {
   ElicitToolInput,
   ElicitToolOutput,
-} from "@phoenix/agent/tools/elicit";
-import { parseElicitToolInput } from "@phoenix/agent/tools/elicit";
+} from "@butterpaper/agent/tools/elicit";
+import { parseElicitToolInput } from "@butterpaper/agent/tools/elicit";
 
 import type { ToolInvocationPart, ToolUIPartState } from "./toolPartTypes";
 import { formatToolState, stringifyToolValue } from "./toolPartTypes";

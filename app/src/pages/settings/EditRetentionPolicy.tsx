@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { graphql, useLazyLoadQuery, useMutation } from "react-relay";
 
-import { Alert } from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts/NotificationContext";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+import { Alert } from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts/NotificationContext";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { ProjectTraceRetentionRuleInput } from "./__generated__/CreateRetentionPolicyMutation.graphql";
 import type { EditRetentionPolicyMutation } from "./__generated__/EditRetentionPolicyMutation.graphql";

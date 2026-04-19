@@ -5,12 +5,12 @@ import httpx
 import pytest
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.types.pagination import Cursor
-from phoenix.server.api.types.ProjectSession import ProjectSession
-from phoenix.server.api.types.Span import Span
-from phoenix.server.api.types.Trace import Trace
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.types.pagination import Cursor
+from butterpaper.server.api.types.ProjectSession import ProjectSession
+from butterpaper.server.api.types.Span import Span
+from butterpaper.server.api.types.Trace import Trace
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 from ...._helpers import _add_project, _add_project_session, _add_span, _add_trace, _node

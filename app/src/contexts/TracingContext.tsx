@@ -6,8 +6,8 @@ import type {
   CreateTracingStoreProps,
   TracingState,
   TracingStore,
-} from "@phoenix/store/tracingStore";
-import { createTracingStore } from "@phoenix/store/tracingStore";
+} from "@butterpaper/store/tracingStore";
+import { createTracingStore } from "@butterpaper/store/tracingStore";
 
 export const TracingContext = createContext<TracingStore | null>(null);
 

@@ -12,7 +12,7 @@ import {
   YAxis,
 } from "recharts";
 
-import { Text } from "@phoenix/components";
+import { Text } from "@butterpaper/components";
 import {
   ChartTooltip,
   ChartTooltipItem,
@@ -22,9 +22,9 @@ import {
   defaultYAxisProps,
   truncateModelName,
   useCategoryChartColors,
-} from "@phoenix/components/chart";
-import type { ProjectMetricViewProps } from "@phoenix/pages/project/metrics/types";
-import { intFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components/chart";
+import type { ProjectMetricViewProps } from "@butterpaper/pages/project/metrics/types";
+import { intFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 import type { TopModelsByTokenQuery } from "./__generated__/TopModelsByTokenQuery.graphql";
 

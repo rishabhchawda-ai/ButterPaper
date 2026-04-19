@@ -10,7 +10,7 @@ import {
   SelectChevronUpDownIcon,
   SelectItem,
   SelectValue,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 /**
  * A select component that provides a dropdown selection interface.

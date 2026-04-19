@@ -2,11 +2,11 @@ import { css } from "@emotion/react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { useState } from "react";
 
-import { Card, Flex, View } from "@phoenix/components";
-import { MessageBar } from "@phoenix/components/chat/MessageBar";
-import { MessageBubble } from "@phoenix/components/chat/MessageBubble";
-import { PreferencesProvider } from "@phoenix/contexts";
-import { ViewerPreferences } from "@phoenix/pages/profile/ViewerPreferences";
+import { Card, Flex, View } from "@butterpaper/components";
+import { MessageBar } from "@butterpaper/components/chat/MessageBar";
+import { MessageBubble } from "@butterpaper/components/chat/MessageBubble";
+import { PreferencesProvider } from "@butterpaper/contexts";
+import { ViewerPreferences } from "@butterpaper/pages/profile/ViewerPreferences";
 
 interface Message {
   id: string;

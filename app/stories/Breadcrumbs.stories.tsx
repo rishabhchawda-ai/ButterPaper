@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { Breadcrumb, Breadcrumbs } from "@phoenix/components";
+import { Breadcrumb, Breadcrumbs } from "@butterpaper/components";
 
 const meta: Meta<typeof Breadcrumbs> = {
   title: "Core/Navigation/Breadcrumbs",

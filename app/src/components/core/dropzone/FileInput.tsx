@@ -1,11 +1,11 @@
 import { type ChangeEvent, useCallback, useRef } from "react";
 
-import { IconButton } from "@phoenix/components/core/button";
+import { IconButton } from "@butterpaper/components/core/button";
 import {
   Icon,
   CloseOutline,
   FolderOutline,
-} from "@phoenix/components/core/icon";
+} from "@butterpaper/components/core/icon";
 
 import { fileInputCSS } from "./styles";
 import type { FileInputProps } from "./types";

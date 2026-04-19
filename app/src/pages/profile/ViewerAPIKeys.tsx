@@ -11,12 +11,12 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import type { APIKeyFormParams } from "@phoenix/components/auth";
+} from "@butterpaper/components";
+import type { APIKeyFormParams } from "@butterpaper/components/auth";
 import {
   CreateAPIKeyDialog,
   OneTimeAPIKeyDialog,
-} from "@phoenix/components/auth";
+} from "@butterpaper/components/auth";
 
 import type { APIKeysTableFragment$key } from "./__generated__/APIKeysTableFragment.graphql";
 import type {

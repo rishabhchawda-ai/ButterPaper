@@ -1,13 +1,13 @@
 import { usePreloadedQuery } from "react-relay";
 import { useLoaderData } from "react-router";
 
-import { Flex } from "@phoenix/components";
-import { CustomProvidersCard } from "@phoenix/pages/settings/CustomProvidersCard";
-import { GenerativeProvidersCard } from "@phoenix/pages/settings/GenerativeProvidersCard";
+import { Flex } from "@butterpaper/components";
+import { CustomProvidersCard } from "@butterpaper/pages/settings/CustomProvidersCard";
+import { GenerativeProvidersCard } from "@butterpaper/pages/settings/GenerativeProvidersCard";
 import {
   settingsAIProvidersPageLoaderQuery,
   type SettingsAIProvidersLoaderData,
-} from "@phoenix/pages/settings/settingsAIProvidersPageLoader";
+} from "@butterpaper/pages/settings/settingsAIProvidersPageLoader";
 
 import type { settingsAIProvidersPageLoaderQuery as SettingsAIProvidersPageLoaderQuery } from "./__generated__/settingsAIProvidersPageLoaderQuery.graphql";
 

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { ContentSkeleton, Flex, Skeleton } from "@phoenix/components";
+import { ContentSkeleton, Flex, Skeleton } from "@butterpaper/components";
 
 const meta: Meta<typeof Skeleton> = {
   title: "Core/Feedback/Skeleton",

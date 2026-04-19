@@ -9,9 +9,9 @@ import {
 import { useCallback, useMemo, useRef } from "react";
 import { graphql, usePaginationFragment } from "react-relay";
 
-import { Link } from "@phoenix/components/core/Link";
-import { selectableTableCSS } from "@phoenix/components/table/styles";
-import { TableEmpty } from "@phoenix/components/table/TableEmpty";
+import { Link } from "@butterpaper/components/core/Link";
+import { selectableTableCSS } from "@butterpaper/components/table/styles";
+import { TableEmpty } from "@butterpaper/components/table/TableEmpty";
 
 import type { ProjectDashboardsTable_projects$key } from "./__generated__/ProjectDashboardsTable_projects.graphql";
 

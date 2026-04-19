@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { ListBoxProps } from "@phoenix/components";
-import { ListBox, ListBoxItem } from "@phoenix/components";
+import type { ListBoxProps } from "@butterpaper/components";
+import { ListBox, ListBoxItem } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Navigation/List Box",

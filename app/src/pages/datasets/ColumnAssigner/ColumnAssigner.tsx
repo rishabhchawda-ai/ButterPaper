@@ -11,12 +11,12 @@ import {
   Switch,
   Text,
   TooltipTrigger,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   RichTooltip,
   RichTooltipDescription,
   RichTooltipTitle,
-} from "@phoenix/components/core/tooltip";
+} from "@butterpaper/components/core/tooltip";
 
 import { NON_OBJECT_CONFLICT_MARKER } from "./collapseUtils";
 import { ColumnBucket } from "./ColumnBucket";

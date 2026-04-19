@@ -17,7 +17,7 @@ import {
   createDefaultBashCustomCommandPolicy,
   type BashCustomCommandPolicy,
 } from "./customCommandPolicy";
-import { createPhoenixGqlCommand } from "./phoenixGqlCommand";
+import { createButterPaperGqlCommand } from "./ButterPaperGqlCommand";
 
 /**
  * Default working directory for the browser bash runtime scratch space.
@@ -106,7 +106,7 @@ function getParentPath(filePath: string) {
   return filePath.slice(0, filePath.lastIndexOf("/")) || "/";
 }
 
-function buildPhoenixFileWriteCommand({
+function buildButterPaperFileWriteCommand({
   filePath,
   content,
   fileIndex,
@@ -115,7 +115,7 @@ function buildPhoenixFileWriteCommand({
   content: string;
   fileIndex: number;
 }) {
-  const heredocDelimiter = `__PHOENIX_CONTEXT_${fileIndex}__`;
+  const heredocDelimiter = `__ButterPaper_CONTEXT_${fileIndex}__`;
 
   return [
     `cat <<'${heredocDelimiter}' > ${escapeShellPath(filePath)}`,
@@ -155,7 +155,7 @@ async function writeInitialFiles(
 
       await executeInternalShellCommand(
         bash,
-        buildPhoenixFileWriteCommand({
+        buildButterPaperFileWriteCommand({
           filePath,
           content,
           fileIndex,
@@ -198,7 +198,7 @@ function createInstrumentedCommandResult({
 }
 
 /**
- * Creates an instrumented just-bash runtime with Phoenix filesystem policy and
+ * Creates an instrumented just-bash runtime with ButterPaper filesystem policy and
  * support for replacing generated context files between refreshes.
  */
 export async function createBashToolRuntime({
@@ -214,7 +214,7 @@ export async function createBashToolRuntime({
   const bash = new Bash({
     cwd: DEFAULT_BASH_TOOL_CWD,
     customCommands: [
-      createPhoenixGqlCommand({
+      createButterPaperGqlCommand({
         getPolicy: () => runtimePolicyRef.current,
       }),
     ],
@@ -248,13 +248,13 @@ export async function createBashToolRuntime({
         durationMs: Math.round(performance.now() - startTime),
       });
     },
-    replacePhoenixFiles: async (files) => {
+    replaceButterPaperFiles: async (files) => {
       await writeInitialFiles(bash, originalMutationMethods, files);
     },
   };
 
   if (initialFiles) {
-    await runtime.replacePhoenixFiles(initialFiles);
+    await runtime.replaceButterPaperFiles(initialFiles);
   }
 
   return runtime;

@@ -4,7 +4,7 @@ import pytest
 from smtpdfix.certs import Cert, _generate_certs
 from sqlalchemy import make_url
 
-from phoenix.db.pg_config import get_pg_config
+from butterpaper.db.pg_config import get_pg_config
 
 BASE = make_url("postgresql://postgres:phoenix@localhost:5432/postgres")
 

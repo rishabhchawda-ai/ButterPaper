@@ -9,7 +9,7 @@ import {
   SelectChevronUpDownIcon,
   SelectItem,
   SelectValue,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { isChatMessageRole } from "./playgroundUtils";
 

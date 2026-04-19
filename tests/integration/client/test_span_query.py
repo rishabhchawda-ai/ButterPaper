@@ -1,7 +1,7 @@
 from typing import Any, Dict
 
 import pytest
-from phoenix.client.types.spans import (
+from butterpaper.client.types.spans import (
     Concatenation,
     Explosion,
     Projection,
@@ -9,7 +9,7 @@ from phoenix.client.types.spans import (
     SpanQuery,
 )
 
-from phoenix.trace.dsl import SpanQuery as PhoenixSpanQuery
+from butterpaper.trace.dsl import SpanQuery as PhoenixSpanQuery
 
 
 def assert_dict_equivalence(dict1: Dict[str, Any], dict2: Dict[str, Any]) -> None:

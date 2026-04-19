@@ -1,8 +1,8 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { useState } from "react";
 
-import { Button } from "@phoenix/components/core/button/Button";
-import { RecordIcon } from "@phoenix/components/core/icon/RecordIcon";
+import { Button } from "@butterpaper/components/core/button/Button";
+import { RecordIcon } from "@butterpaper/components/core/icon/RecordIcon";
 
 const meta: Meta = {
   title: "Core/Content/Record Icon",

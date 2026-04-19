@@ -15,18 +15,18 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { ColorSwatch } from "@phoenix/components/color/ColorSwatch";
-import { useExperimentColors } from "@phoenix/components/experiment";
-import { useTheme } from "@phoenix/contexts";
-import { ExperimentComparePageQueriesCompareMetricsQuery } from "@phoenix/pages/experiment/ExperimentComparePageQueries";
-import { getWordColor } from "@phoenix/utils/colorUtils";
+} from "@butterpaper/components";
+import { ColorSwatch } from "@butterpaper/components/color/ColorSwatch";
+import { useExperimentColors } from "@butterpaper/components/experiment";
+import { useTheme } from "@butterpaper/contexts";
+import { ExperimentComparePageQueriesCompareMetricsQuery } from "@butterpaper/pages/experiment/ExperimentComparePageQueries";
+import { getWordColor } from "@butterpaper/utils/colorUtils";
 import {
   costFormatter,
   latencyMsFormatter,
   numberFormatter,
   percentFormatter,
-} from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/utils/numberFormatUtils";
 
 import type {
   ExperimentCompareMetricsPage_experiments$data,

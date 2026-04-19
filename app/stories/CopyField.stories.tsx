@@ -1,7 +1,7 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { CopyFieldProps } from "@phoenix/components";
-import { CopyField, CopyInput, Flex, Label, Text } from "@phoenix/components";
+import type { CopyFieldProps } from "@butterpaper/components";
+import { CopyField, CopyInput, Flex, Label, Text } from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Copy Field",

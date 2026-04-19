@@ -9,10 +9,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from strawberry.relay import GlobalID
 from typing_extensions import TypeAlias
 
-from phoenix.db import models
-from phoenix.server.api.types.node import from_global_id
-from phoenix.server.api.types.ProjectSession import ProjectSession
-from phoenix.server.api.types.Span import Span
+from butterpaper.db import models
+from butterpaper.server.api.types.node import from_global_id
+from butterpaper.server.api.types.ProjectSession import ProjectSession
+from butterpaper.server.api.types.Span import Span
 
 
 @singledispatch

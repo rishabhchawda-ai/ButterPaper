@@ -31,7 +31,7 @@ export const ContextualHelp = ({
   return (
     <TooltipTrigger delay={0}>
       <Button
-        // Special case styling to maintain compatability with arizeai/components contextual help
+        // Special case styling to maintain compatability with ButterPaperai/components contextual help
         css={css`
           & {
             all: unset;

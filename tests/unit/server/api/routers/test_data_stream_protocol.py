@@ -1,7 +1,7 @@
 import json
 
-from phoenix.server.api.routers.chat_tracing import StreamAccumulator
-from phoenix.server.api.routers.data_stream_protocol import (
+from butterpaper.server.api.routers.chat_tracing import StreamAccumulator
+from butterpaper.server.api.routers.data_stream_protocol import (
     ChatBody,
     _backend_tool_loop_limit_error,
     parse_chat_body,

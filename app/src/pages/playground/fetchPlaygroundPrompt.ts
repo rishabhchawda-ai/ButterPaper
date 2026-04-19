@@ -3,37 +3,37 @@ import { fetchQuery, graphql, readInlineData } from "react-relay";
 import type {
   GenerativeProviderKey,
   OpenAIApiType,
-} from "@phoenix/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
+} from "@butterpaper/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
 import {
   DEFAULT_MODEL_NAME,
   DEFAULT_OPENAI_API_TYPE,
-} from "@phoenix/constants/generativeConstants";
-import type { fetchPlaygroundPrompt_promptVersionToInstance_promptVersion$key } from "@phoenix/pages/playground/__generated__/fetchPlaygroundPrompt_promptVersionToInstance_promptVersion.graphql";
-import type { fetchPlaygroundPromptSupportedInvocationParametersQuery } from "@phoenix/pages/playground/__generated__/fetchPlaygroundPromptSupportedInvocationParametersQuery.graphql";
-import type { ChatPromptVersionInput } from "@phoenix/pages/playground/__generated__/UpsertPromptFromTemplateDialogCreateMutation.graphql";
-import { toCamelCase } from "@phoenix/pages/playground/invocationParameterUtils";
+} from "@butterpaper/constants/generativeConstants";
+import type { fetchPlaygroundPrompt_promptVersionToInstance_promptVersion$key } from "@butterpaper/pages/playground/__generated__/fetchPlaygroundPrompt_promptVersionToInstance_promptVersion.graphql";
+import type { fetchPlaygroundPromptSupportedInvocationParametersQuery } from "@butterpaper/pages/playground/__generated__/fetchPlaygroundPromptSupportedInvocationParametersQuery.graphql";
+import type { ChatPromptVersionInput } from "@butterpaper/pages/playground/__generated__/UpsertPromptFromTemplateDialogCreateMutation.graphql";
+import { toCamelCase } from "@butterpaper/pages/playground/invocationParameterUtils";
 import {
   applyProviderInvocationParameterConstraints,
   getChatRole,
   normalizeInvocationParameters,
   toCanonicalToolChoice,
   toolToPromptToolFunctionInput,
-} from "@phoenix/pages/playground/playgroundUtils";
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+} from "@butterpaper/pages/playground/playgroundUtils";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 import type {
   TextPart,
   ToolCallPart,
   ToolResultPart,
-} from "@phoenix/schemas/promptSchemas";
-import { fromPromptToolCallPart } from "@phoenix/schemas/toolCallSchemas";
-import type { PlaygroundInstance } from "@phoenix/store/playground";
+} from "@butterpaper/schemas/promptSchemas";
+import { fromPromptToolCallPart } from "@butterpaper/schemas/toolCallSchemas";
+import type { PlaygroundInstance } from "@butterpaper/store/playground";
 import {
   DEFAULT_INSTANCE_PARAMS,
   generateMessageId,
   generateToolId,
-} from "@phoenix/store/playground";
-import type { Mutable } from "@phoenix/typeUtils";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/store/playground";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 import {
   asTextPart,
   asToolCallPart,
@@ -41,7 +41,7 @@ import {
   makeTextPart,
   makeToolCallPart,
   makeToolResultPart,
-} from "@phoenix/utils/promptUtils";
+} from "@butterpaper/utils/promptUtils";
 
 import type {
   fetchPlaygroundPromptQuery as fetchPlaygroundPromptQueryType,
@@ -278,7 +278,7 @@ export const promptVersionToInstance = ({
               const textContent = (
                 m.content.map(asTextPart).filter(Boolean) as TextPart[]
               )
-                // summarize text parts into a single string, this is a temporary solution
+                // summButterPaper text parts into a single string, this is a temporary solution
                 // until the playground is updated to natively render message parts
                 .map((part) => part.text.text)
                 .join("");

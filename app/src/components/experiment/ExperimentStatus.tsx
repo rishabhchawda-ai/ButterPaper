@@ -6,8 +6,8 @@ import {
   TooltipArrow,
   TooltipTrigger,
   TriggerWrap,
-} from "@phoenix/components";
-import type { BadgeVariant } from "@phoenix/components/core/badge/types";
+} from "@butterpaper/components";
+import type { BadgeVariant } from "@butterpaper/components/core/badge/types";
 
 type ExperimentStatusValue = "RUNNING" | "COMPLETED" | "ERROR" | "STOPPED";
 

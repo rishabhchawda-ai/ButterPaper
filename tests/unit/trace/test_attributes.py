@@ -4,7 +4,7 @@ from typing import Any
 
 import pytest
 
-from phoenix.trace.attributes import get_attribute_value, unflatten
+from butterpaper.trace.attributes import get_attribute_value, unflatten
 
 
 @pytest.mark.parametrize(

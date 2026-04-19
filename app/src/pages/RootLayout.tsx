@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
 
-import { ToastRegion } from "@phoenix/components/core/toast/ToastRegion";
+import { ToastRegion } from "@butterpaper/components/core/toast/ToastRegion";
 
 export function RootLayout() {
   return (

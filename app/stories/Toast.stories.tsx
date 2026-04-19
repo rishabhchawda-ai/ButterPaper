@@ -1,8 +1,8 @@
 import type { Meta } from "@storybook/react";
 import type { QueuedToast } from "react-aria-components";
 
-import { Toast } from "@phoenix/components";
-import type { NotificationParams } from "@phoenix/contexts";
+import { Toast } from "@butterpaper/components";
+import type { NotificationParams } from "@butterpaper/contexts";
 
 const meta: Meta = {
   title: "Core/Feedback/Toast",

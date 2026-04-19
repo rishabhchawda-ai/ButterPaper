@@ -1,10 +1,10 @@
 import { css } from "@emotion/react";
 
-import { ToggleButton, ToggleButtonGroup } from "@phoenix/components";
-import type { SizingProps } from "@phoenix/components/core/types";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import { isTemplateFormat } from "@phoenix/components/templateEditor/types";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { ToggleButton, ToggleButtonGroup } from "@butterpaper/components";
+import type { SizingProps } from "@butterpaper/components/core/types";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import { isTemplateFormat } from "@butterpaper/components/templateEditor/types";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 
 export type TemplateFormatRadioGroupProps = SizingProps & {
   /**

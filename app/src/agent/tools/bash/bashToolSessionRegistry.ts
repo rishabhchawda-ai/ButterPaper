@@ -24,13 +24,13 @@ export function getOrCreateBashToolRuntime(sessionId: string | null) {
   return runtime;
 }
 
-export async function replaceBashToolPhoenixContext(
+export async function replaceBashToolButterPaperContext(
   sessionId: string | null,
   initialFiles: InitialFiles
 ) {
   const sessionKey = getBashToolSessionKey(sessionId);
   const runtime = await getOrCreateBashToolRuntime(sessionId);
-  await runtime.replacePhoenixFiles(initialFiles);
+  await runtime.replaceButterPaperFiles(initialFiles);
 
   const runtimePromise = Promise.resolve(runtime);
   bashToolSessionRegistry.set(sessionKey, runtimePromise);

@@ -6,9 +6,9 @@ from openinference.semconv.trace import OpenInferenceSpanKindValues
 from opentelemetry.trace import format_span_id, format_trace_id
 from sqlalchemy import select
 
-from phoenix.config import get_env_phoenix_agents_assistant_project_name
-from phoenix.db import models
-from phoenix.server.api.routers.chat_tracing import (
+from butterpaper.config import get_env_phoenix_agents_assistant_project_name
+from butterpaper.db import models
+from butterpaper.server.api.routers.chat_tracing import (
     create_agent_span,
     create_llm_span,
     ensure_project_exists,
@@ -18,10 +18,10 @@ from phoenix.server.api.routers.chat_tracing import (
     get_agent_message_metadata,
     persist_traces,
 )
-from phoenix.server.daemons.generative_model_store import GenerativeModelStore
-from phoenix.server.daemons.span_cost_calculator import SpanCostCalculator
-from phoenix.server.types import DbSessionFactory
-from phoenix.tracers import Tracer
+from butterpaper.server.daemons.generative_model_store import GenerativeModelStore
+from butterpaper.server.daemons.span_cost_calculator import SpanCostCalculator
+from butterpaper.server.types import DbSessionFactory
+from butterpaper.tracers import Tracer
 
 
 class _FakeEventQueue:

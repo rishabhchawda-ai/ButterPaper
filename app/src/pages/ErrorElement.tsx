@@ -2,8 +2,8 @@ import { css } from "@emotion/react";
 import { useMemo } from "react";
 import { useRouteError } from "react-router";
 
-import { Button, ExternalLink, Flex } from "@phoenix/components";
-import { isConnectionTimeoutError } from "@phoenix/components/exception/isConnectionTimeoutError";
+import { Button, ExternalLink, Flex } from "@butterpaper/components";
+import { isConnectionTimeoutError } from "@butterpaper/components/exception/isConnectionTimeoutError";
 
 export function ErrorElement() {
   const error = useRouteError();
@@ -52,7 +52,7 @@ function NotFoundContent() {
         <h1>Server disconnected</h1>
       </Flex>
       <p>
-        We are unable to reach the Phoenix server. Please ensure that Phoenix is
+        We are unable to reach the ButterPaper Analytics Engine. Please ensure that ButterPaper is
         running and try again.
       </p>
     </>
@@ -66,7 +66,7 @@ function ConnectionTimeoutContent() {
         <h1>Connection timed out</h1>
       </Flex>
       <p>
-        The connection to the Phoenix server timed out before a response was
+        The connection to the ButterPaper Analytics Engine timed out before a response was
         received. This typically happens when a load balancer or proxy closes
         the connection before the server can respond.
       </p>
@@ -78,7 +78,7 @@ function ConnectionTimeoutContent() {
         `}
       >
         <li>Increase your load balancer or proxy timeout settings</li>
-        <li>Check if the Phoenix server is overloaded or slow to respond</li>
+        <li>Check if the ButterPaper Analytics Engine is overloaded or slow to respond</li>
         <li>Verify network connectivity between components</li>
       </ul>
       <div
@@ -133,8 +133,8 @@ function ErrorContent({ error }: { error: unknown }) {
           `}
         >
           💙 the
-          <ExternalLink href="mailto:phoenix-devs@arize.com">
-            phoenix team
+          <ExternalLink href="mailto:ButterPaper-devs@ButterPaper.com">
+            ButterPaper team
           </ExternalLink>
         </span>
       </p>
@@ -147,7 +147,7 @@ function ErrorContent({ error }: { error: unknown }) {
           gap: var(--global-dimension-static-size-100);
         `}
       >
-        <ExternalLink href="https://github.com/Arize-ai/phoenix/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D">
+        <ExternalLink href="https://github.com/ButterPaper/ButterPaper/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D">
           file an issue with us
         </ExternalLink>
 

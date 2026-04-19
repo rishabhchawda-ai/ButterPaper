@@ -1,4 +1,4 @@
-import type { AdapterMetadata } from "@phoenix/agent/tools/bash/context/pageContextTypes";
+import type { AdapterMetadata } from "@butterpaper/agent/tools/bash/context/pageContextTypes";
 
 export function createManifestFile({
   metadata,
@@ -8,7 +8,7 @@ export function createManifestFile({
   manifestFragment?: string;
 }) {
   const sections = [
-    "# Phoenix Agent Filesystem",
+    "# ButterPaper Agent Filesystem",
     "",
     `Generated: ${metadata.generatedAt}`,
     `Refresh reason: ${metadata.refreshReason}`,
@@ -21,9 +21,9 @@ export function createManifestFile({
     ...metadata.files.map((filePath) => `- ${filePath}`),
     "",
     "## Suggested commands",
-    "- ls /phoenix",
-    "- cat /phoenix/_meta/context.json",
-    "- find /phoenix -maxdepth 4 -type f",
+    "- ls /ButterPaper",
+    "- cat /ButterPaper/_meta/context.json",
+    "- find /ButterPaper -maxdepth 4 -type f",
     manifestFragment ? `\n${manifestFragment}` : null,
   ].filter((section): section is string => section !== null);
 

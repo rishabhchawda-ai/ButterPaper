@@ -16,10 +16,10 @@ import {
   NumberField,
   Text,
   View,
-} from "@phoenix/components";
-import { useNotifySuccess } from "@phoenix/contexts";
-import type { GlobalRetentionPolicyCardMutation } from "@phoenix/pages/settings/__generated__/GlobalRetentionPolicyCardMutation.graphql";
-import type { GlobalRetentionPolicyCardQuery } from "@phoenix/pages/settings/__generated__/GlobalRetentionPolicyCardQuery.graphql";
+} from "@butterpaper/components";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import type { GlobalRetentionPolicyCardMutation } from "@butterpaper/pages/settings/__generated__/GlobalRetentionPolicyCardMutation.graphql";
+import type { GlobalRetentionPolicyCardQuery } from "@butterpaper/pages/settings/__generated__/GlobalRetentionPolicyCardQuery.graphql";
 
 export const GlobalRetentionPolicyCard = () => {
   const notifySuccess = useNotifySuccess();

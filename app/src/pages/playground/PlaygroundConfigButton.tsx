@@ -15,11 +15,11 @@ import {
   Switch,
   Text,
   View,
-} from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
-import type { AwsBedrockModelPrefix } from "@phoenix/store/preferencesStore";
-import { awsBedrockModelPrefixes } from "@phoenix/store/preferencesStore";
+} from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
+import type { AwsBedrockModelPrefix } from "@butterpaper/store/preferencesStore";
+import { awsBedrockModelPrefixes } from "@butterpaper/store/preferencesStore";
 
 export function PlaygroundConfigButton() {
   const streaming = usePlaygroundContext((state) => state.streaming);

@@ -1,8 +1,8 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
-import { INTEGRATION_ICONS } from "@phoenix/components/project/IntegrationIcons";
-import { ModelProviders } from "@phoenix/constants/generativeConstants";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
+import { INTEGRATION_ICONS } from "@butterpaper/components/project/IntegrationIcons";
+import { ModelProviders } from "@butterpaper/constants/generativeConstants";
 
 const meta: Meta = {
   title: "Reference/Provider & Integration Icons",

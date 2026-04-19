@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 
-import { List, ListItem } from "@phoenix/components";
+import { List, ListItem } from "@butterpaper/components";
 
 const meta: Meta<typeof List> = {
   title: "Core/Navigation/List",

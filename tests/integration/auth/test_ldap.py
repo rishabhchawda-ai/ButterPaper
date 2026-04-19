@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from secrets import token_hex
 from typing import Optional
 
-from phoenix.server.api.input_types.UserRoleInput import UserRoleInput
+from butterpaper.server.api.input_types.UserRoleInput import UserRoleInput
 from tests.integration._mock_ldap_server import _LDAPServer
 
 from .._helpers import (

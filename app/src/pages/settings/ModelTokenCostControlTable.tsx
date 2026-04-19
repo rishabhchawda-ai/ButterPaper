@@ -11,10 +11,10 @@ import {
   Icons,
   Input,
   NumberField,
-} from "@phoenix/components";
-import type { ModelFormParams } from "@phoenix/pages/settings/ModelForm";
-import type { ModelTokenKind } from "@phoenix/pages/settings/ModelTokenTypeComboBox";
-import { ModelTokenTypeComboBox } from "@phoenix/pages/settings/ModelTokenTypeComboBox";
+} from "@butterpaper/components";
+import type { ModelFormParams } from "@butterpaper/pages/settings/ModelForm";
+import type { ModelTokenKind } from "@butterpaper/pages/settings/ModelTokenTypeComboBox";
+import { ModelTokenTypeComboBox } from "@butterpaper/pages/settings/ModelTokenTypeComboBox";
 
 export function ModelTokenCostControlTable({
   title,

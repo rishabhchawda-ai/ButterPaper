@@ -2,7 +2,7 @@ import { css } from "@emotion/react";
 import type { PropsWithChildren, RefObject } from "react";
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 
-import { Icon, Icons } from "@phoenix/components";
+import { Icon, Icons } from "@butterpaper/components";
 
 const containerCSS = css`
   position: relative;

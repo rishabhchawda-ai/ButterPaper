@@ -1,4 +1,4 @@
-import type { FrontendToolDefinition } from "@phoenix/agent/tools/types";
+import type { FrontendToolDefinition } from "@butterpaper/agent/tools/types";
 
 import type { ElicitToolInput } from "./elicitToolTypes";
 import { elicitToolInputSchema } from "./elicitToolTypes";

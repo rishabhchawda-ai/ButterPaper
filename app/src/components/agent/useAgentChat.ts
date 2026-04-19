@@ -6,19 +6,19 @@ import {
 } from "ai";
 import { useEffect, useRef } from "react";
 
-import { buildAgentChatRequestBody } from "@phoenix/agent/chat/buildAgentChatRequestBody";
-import { handleAgentToolCall } from "@phoenix/agent/chat/handleAgentToolCall";
+import { buildAgentChatRequestBody } from "@butterpaper/agent/chat/buildAgentChatRequestBody";
+import { handleAgentToolCall } from "@butterpaper/agent/chat/handleAgentToolCall";
 import {
   assistantMessageMetadataSchema,
   type AgentUIMessage,
-} from "@phoenix/agent/chat/types";
+} from "@butterpaper/agent/chat/types";
 import type {
   ElicitToolOutput,
   PendingElicitation,
-} from "@phoenix/agent/tools/elicit";
-import { authFetch } from "@phoenix/authFetch";
-import { useAgentChatRuntime } from "@phoenix/contexts/AgentChatRuntimeContext";
-import { useAgentContext, useAgentStore } from "@phoenix/contexts/AgentContext";
+} from "@butterpaper/agent/tools/elicit";
+import { authFetch } from "@butterpaper/authFetch";
+import { useAgentChatRuntime } from "@butterpaper/contexts/AgentChatRuntimeContext";
+import { useAgentContext, useAgentStore } from "@butterpaper/contexts/AgentContext";
 
 import { useGenerateSessionSummary } from "./useGenerateSessionSummary";
 

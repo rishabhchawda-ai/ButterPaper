@@ -6,8 +6,8 @@ import type {
   DatasetStore,
   DatasetStoreState,
   InitialDatasetStoreProps,
-} from "@phoenix/store/datasetStore";
-import { createDatasetStore } from "@phoenix/store/datasetStore";
+} from "@butterpaper/store/datasetStore";
+import { createDatasetStore } from "@butterpaper/store/datasetStore";
 
 export const DatasetContext = createContext<DatasetStore | null>(null);
 

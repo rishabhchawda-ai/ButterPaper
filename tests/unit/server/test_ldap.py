@@ -15,8 +15,8 @@ import pytest
 from ldap3.core.exceptions import LDAPException
 from pytest import LogCaptureFixture
 
-from phoenix.config import LDAPConfig
-from phoenix.server.ldap import (
+from butterpaper.config import LDAPConfig
+from butterpaper.server.ldap import (
     LDAPAuthenticator,
     LDAPUserInfo,
     _get_attribute,

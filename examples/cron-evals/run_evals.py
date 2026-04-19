@@ -8,11 +8,11 @@ import json
 from datetime import datetime, timedelta
 
 import pandas as pd
-from phoenix.client import Client
-from phoenix.client.helpers.spans import get_input_output_context, get_retrieved_documents
-from phoenix.evals import bind_evaluator, evaluate_dataframe
-from phoenix.evals.llm import LLM
-from phoenix.evals.metrics import (
+from butterpaper.client import Client
+from butterpaper.client.helpers.spans import get_input_output_context, get_retrieved_documents
+from butterpaper.evals import bind_evaluator, evaluate_dataframe
+from butterpaper.evals.llm import LLM
+from butterpaper.evals.metrics import (
     CorrectnessEvaluator,
     DocumentRelevanceEvaluator,
     FaithfulnessEvaluator,

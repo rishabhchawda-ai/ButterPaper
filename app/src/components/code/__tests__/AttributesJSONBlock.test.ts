@@ -1,7 +1,7 @@
 import {
   formatValue,
   hasStringifiedJSON,
-} from "@phoenix/components/code/AttributesJSONBlock";
+} from "@butterpaper/components/code/AttributesJSONBlock";
 
 describe("formatValue", () => {
   it("parses stringified objects", () => {

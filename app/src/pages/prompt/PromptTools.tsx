@@ -11,10 +11,10 @@ import {
   SectionHeading,
   Text,
   View,
-} from "@phoenix/components";
-import { JSONBlock } from "@phoenix/components/code";
-import type { PromptTools__main$key } from "@phoenix/pages/prompt/__generated__/PromptTools__main.graphql";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/components";
+import { JSONBlock } from "@butterpaper/components/code";
+import type { PromptTools__main$key } from "@butterpaper/pages/prompt/__generated__/PromptTools__main.graphql";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 type ToolDefinitionItem = {
   name: string;

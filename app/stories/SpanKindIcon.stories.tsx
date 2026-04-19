@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import { SpanKindIcon } from "@phoenix/components/trace";
+import { SpanKindIcon } from "@butterpaper/components/trace";
 
 const meta: Meta = {
   title: "Trace/Span Kind Icon",

@@ -1,7 +1,7 @@
 import {
   getBashToolCommandDisplayResult,
   getBashToolInput,
-} from "@phoenix/agent/tools/bash";
+} from "@butterpaper/agent/tools/bash";
 
 import type { ToolInvocationPart } from "./toolPartTypes";
 import { stringifyToolValue } from "./toolPartTypes";

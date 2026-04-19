@@ -1,9 +1,9 @@
-import { handleRegisteredAgentToolCall } from "@phoenix/agent/extensions/toolRegistry";
-import { createAgentStore } from "@phoenix/store/agentStore";
+import { handleRegisteredAgentToolCall } from "@butterpaper/agent/extensions/toolRegistry";
+import { createAgentStore } from "@butterpaper/store/agentStore";
 
 describe("toolRegistry", () => {
   beforeEach(() => {
-    localStorage.removeItem("arize-phoenix-agent");
+    localStorage.removeItem("ButterPaper-agent");
   });
 
   it("returns an error output for unknown tools", async () => {

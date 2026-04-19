@@ -5,7 +5,7 @@ from typing import Any
 import pytest
 from syrupy.assertion import SnapshotAssertion
 
-from phoenix.server.api.helpers.experiment_run_filters import (
+from butterpaper.server.api.helpers.experiment_run_filters import (
     ExperimentRunFilterConditionSyntaxError,
     FreeAttributeNameBinder,
     SQLAlchemyTransformer,

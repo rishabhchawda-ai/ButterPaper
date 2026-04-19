@@ -5,10 +5,10 @@ import {
   Icons,
   LinkButton,
   View,
-} from "@phoenix/components";
-import { CanModify } from "@phoenix/components/auth";
-import { usePromptsFilterContext } from "@phoenix/pages/prompts/PromptsFilterProvider";
-import { PromptsLabelMenu } from "@phoenix/pages/prompts/PromptsLabelMenu";
+} from "@butterpaper/components";
+import { CanModify } from "@butterpaper/components/auth";
+import { usePromptsFilterContext } from "@butterpaper/pages/prompts/PromptsFilterProvider";
+import { PromptsLabelMenu } from "@butterpaper/pages/prompts/PromptsLabelMenu";
 
 export const PromptsFilterBar = () => {
   const {

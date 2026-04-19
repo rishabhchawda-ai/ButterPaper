@@ -3,7 +3,7 @@ import type { Ref } from "react";
 import type { PopoverProps } from "react-aria-components";
 import { Popover as AriaPopover } from "react-aria-components";
 
-import { classNames } from "@phoenix/utils/classNames";
+import { classNames } from "@butterpaper/utils/classNames";
 
 const popoverSlideKeyframes = keyframes`
  100% {

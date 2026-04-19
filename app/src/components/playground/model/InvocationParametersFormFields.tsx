@@ -13,14 +13,14 @@ import {
   Switch,
   Text,
   TextField,
-} from "@phoenix/components";
-import type { ModelSupportedParamsFetcherQuery$data } from "@phoenix/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
-import { OpenAIReasoningEffortConfigField } from "@phoenix/components/playground/model/OpenAIReasoningEffortConfigField";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { AnthropicReasoningConfigField } from "@phoenix/pages/playground/AnthropicReasoningConfigField";
-import { GoogleGenAIThinkingLevelConfigField } from "@phoenix/pages/playground/GoogleGenAIThinkingLevelConfigField";
-import type { ModelInvocationParameterInput } from "@phoenix/store";
-import type { Mutable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import type { ModelSupportedParamsFetcherQuery$data } from "@butterpaper/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
+import { OpenAIReasoningEffortConfigField } from "@butterpaper/components/playground/model/OpenAIReasoningEffortConfigField";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { AnthropicReasoningConfigField } from "@butterpaper/pages/playground/AnthropicReasoningConfigField";
+import { GoogleGenAIThinkingLevelConfigField } from "@butterpaper/pages/playground/GoogleGenAIThinkingLevelConfigField";
+import type { ModelInvocationParameterInput } from "@butterpaper/store";
+import type { Mutable } from "@butterpaper/typeUtils";
 
 import {
   areInvocationParamsEqual,

@@ -1,14 +1,14 @@
 import { Suspense } from "react";
 import { Pressable } from "react-aria";
 
-import type { TextProps } from "@phoenix/components";
+import type { TextProps } from "@butterpaper/components";
 import {
   Loading,
   RichTooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components";
-import { TokenCosts } from "@phoenix/components/trace/TokenCosts";
+} from "@butterpaper/components";
+import { TokenCosts } from "@butterpaper/components/trace/TokenCosts";
 
 import { ExperimentRepeatedRunGroupTokenCostDetails } from "./ExperimentRepeatedRunGroupTokenCostDetails";
 

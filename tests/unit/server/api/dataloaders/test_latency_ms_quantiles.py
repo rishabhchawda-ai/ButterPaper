@@ -6,11 +6,11 @@ import pandas as pd
 import pytest
 from sqlalchemy import select
 
-from phoenix.db import models
-from phoenix.server.api.dataloaders import LatencyMsQuantileDataLoader
-from phoenix.server.api.dataloaders.latency_ms_quantile import Key
-from phoenix.server.api.input_types.TimeRange import TimeRange
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.dataloaders import LatencyMsQuantileDataLoader
+from butterpaper.server.api.dataloaders.latency_ms_quantile import Key
+from butterpaper.server.api.input_types.TimeRange import TimeRange
+from butterpaper.server.types import DbSessionFactory
 
 
 async def test_latency_ms_quantiles_p25_p50_p75(

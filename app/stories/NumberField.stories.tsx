@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { NumberFieldProps } from "@phoenix/components";
+import type { NumberFieldProps } from "@butterpaper/components";
 import {
   FieldError,
   Flex,
@@ -9,7 +9,7 @@ import {
   NumberField,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Number Field",

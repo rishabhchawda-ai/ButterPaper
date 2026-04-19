@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { usePreloadedQuery } from "react-relay";
 import { Outlet, useLoaderData } from "react-router";
 
-import { DatasetHistoryTable } from "@phoenix/pages/dataset/DatasetHistoryTable";
+import { DatasetHistoryTable } from "@butterpaper/pages/dataset/DatasetHistoryTable";
 
 import type { datasetVersionsLoaderQuery as DatasetVersionsLoaderQuery } from "./__generated__/datasetVersionsLoaderQuery.graphql";
 import type { DatasetVersionsLoaderData } from "./datasetVersionsLoader";

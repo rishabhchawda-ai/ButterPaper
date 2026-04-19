@@ -1,8 +1,8 @@
 import type { Meta, StoryFn } from "@storybook/react";
 import { Group, Panel } from "react-resizable-panels";
 
-import { Card, Text, Token, View } from "@phoenix/components";
-import { TitledPanel } from "@phoenix/components/react-resizable-panels";
+import { Card, Text, Token, View } from "@butterpaper/components";
+import { TitledPanel } from "@butterpaper/components/react-resizable-panels";
 
 const meta: Meta = {
   title: "Core/Layout/Titled Panel",

@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 import openai
 from dotenv import load_dotenv
 from mcp.server.fastmcp import FastMCP
-from phoenix.otel import register
+from butterpaper.otel import register
 from pydantic import BaseModel
 
 load_dotenv()

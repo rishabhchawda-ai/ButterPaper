@@ -1,6 +1,6 @@
 import React from "react";
 
-import { classNames } from "@phoenix/utils/classNames";
+import { classNames } from "@butterpaper/utils/classNames";
 
 import { getShimmerAnimationCSS, shimmerBaseCSS } from "./styles";
 import type { ShimmerProps } from "./types";

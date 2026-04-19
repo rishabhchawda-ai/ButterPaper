@@ -3,8 +3,8 @@ import type { ChatStatus } from "ai";
 import type { PropsWithChildren } from "react";
 import { createContext, useContext, useEffect, useState } from "react";
 
-import type { AgentUIMessage } from "@phoenix/agent/chat/types";
-import { useAgentContext, useAgentStore } from "@phoenix/contexts/AgentContext";
+import type { AgentUIMessage } from "@butterpaper/agent/chat/types";
+import { useAgentContext, useAgentStore } from "@butterpaper/contexts/AgentContext";
 
 type AgentChatRuntime = {
   /**

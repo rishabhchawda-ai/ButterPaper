@@ -1,8 +1,8 @@
 /**
  * For the workflow to add, edit, or remove a frontend tool, see
- * `.agents/skills/phoenix-pxi/rules/extending-frontend-tool-registry.md`.
+ * `.agents/skills/ButterPaper-pxi/rules/extending-frontend-tool-registry.md`.
  */
-import { agentToolDefinitions } from "@phoenix/agent/extensions/toolRegistry";
+import { agentToolDefinitions } from "@butterpaper/agent/extensions/toolRegistry";
 
 /**
  * Client-side tool definitions sent alongside every chat request so the

@@ -1,13 +1,13 @@
 import { Suspense } from "react";
 import { Pressable } from "react-aria";
 
-import type { TextProps } from "@phoenix/components";
+import type { TextProps } from "@butterpaper/components";
 import {
   Loading,
   RichTooltip,
   TooltipArrow,
   TooltipTrigger,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { SpanCumulativeTokenCountDetails } from "./SpanCumulativeTokenCountDetails";
 import { TokenCount } from "./TokenCount";

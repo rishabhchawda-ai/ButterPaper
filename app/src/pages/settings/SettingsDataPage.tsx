@@ -16,8 +16,8 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import { CanManageRetentionPolicy } from "@phoenix/components/auth";
+} from "@butterpaper/components";
+import { CanManageRetentionPolicy } from "@butterpaper/components/auth";
 
 import { CreateRetentionPolicy } from "./CreateRetentionPolicy";
 import { RetentionPoliciesTable } from "./RetentionPoliciesTable";

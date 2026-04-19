@@ -8,9 +8,9 @@ on:
         required: true
         type: choice
         options:
-          - arize-phoenix-client
-          - arize-phoenix-evals
-          - arize-phoenix-otel
+          - butterpaper-client
+          - butterpaper-evals
+          - butterpaper-otel
       version:
         description: 'Version to update to (e.g., 1.23.0)'
         required: true

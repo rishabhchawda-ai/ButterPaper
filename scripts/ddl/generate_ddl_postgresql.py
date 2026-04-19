@@ -55,7 +55,7 @@ from psycopg import sql
 from psycopg.rows import dict_row
 from sqlalchemy import URL, create_engine
 
-import phoenix.db
+import butterpaper.db
 
 # Configuration constants
 DEFAULT_SCHEMA = "public"

@@ -2,18 +2,18 @@ import { Suspense, useMemo } from "react";
 import { useLazyLoadQuery } from "react-relay";
 import { graphql } from "relay-runtime";
 
-import { Button } from "@phoenix/components/core/button";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import { ListBox } from "@phoenix/components/core/listbox";
-import { Popover } from "@phoenix/components/core/overlay";
+import { Button } from "@butterpaper/components/core/button";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import { ListBox } from "@butterpaper/components/core/listbox";
+import { Popover } from "@butterpaper/components/core/overlay";
 import {
   Select,
   SelectItem,
   SelectValue,
-} from "@phoenix/components/core/select";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import type { DatasetExampleSelect_ExampleSelectPopoverContentQuery } from "@phoenix/components/dataset/__generated__/DatasetExampleSelect_ExampleSelectPopoverContentQuery.graphql";
-import { IdTruncate } from "@phoenix/pages/playground/PromptMenu";
+} from "@butterpaper/components/core/select";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import type { DatasetExampleSelect_ExampleSelectPopoverContentQuery } from "@butterpaper/components/dataset/__generated__/DatasetExampleSelect_ExampleSelectPopoverContentQuery.graphql";
+import { IdTruncate } from "@butterpaper/pages/playground/PromptMenu";
 
 export type DatasetExampleSelectProps = {
   datasetId: string | null;

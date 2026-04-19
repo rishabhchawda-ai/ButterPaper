@@ -8,12 +8,12 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import anyio
 import pytest
 
-from phoenix.db import models
-from phoenix.server.api.types.ChatCompletionSubscriptionPayload import (
+from butterpaper.db import models
+from butterpaper.server.api.types.ChatCompletionSubscriptionPayload import (
     ChatCompletionSubscriptionError,
     EvaluationChunk,
 )
-from phoenix.server.daemons.experiment_runner import (
+from butterpaper.server.daemons.experiment_runner import (
     CircuitBreaker,
     EvaluatorRunSpec,
     EvalWorkItem,
@@ -22,8 +22,8 @@ from phoenix.server.daemons.experiment_runner import (
     TaskWorkItem,
     _NoOpLLMClient,
 )
-from phoenix.server.rate_limiters import UnavailableTokensError
-from phoenix.server.types import DbSessionFactory
+from butterpaper.server.rate_limiters import UnavailableTokensError
+from butterpaper.server.types import DbSessionFactory
 
 # ---------------------------------------------------------------------------
 # Helpers / Factories
@@ -840,7 +840,7 @@ class TestRoundRobinFairness:
     @pytest.mark.anyio
     async def test_round_robin_picks_least_recently_served(self) -> None:
         """_try_get_ready_work_item in ExperimentRunner picks least-recently-served experiment."""
-        from phoenix.server.daemons.experiment_runner import ExperimentRunner
+        from butterpaper.server.daemons.experiment_runner import ExperimentRunner
 
         runner = object.__new__(ExperimentRunner)
         runner._experiments = {}
@@ -896,7 +896,7 @@ class TestGracefulShutdown:
     @pytest.mark.anyio
     async def test_graceful_shutdown_stops_all(self) -> None:
         """_graceful_shutdown calls stop() on each experiment."""
-        from phoenix.server.daemons.experiment_runner import ExperimentRunner
+        from butterpaper.server.daemons.experiment_runner import ExperimentRunner
 
         runner = object.__new__(ExperimentRunner)
         runner._experiments = {}

@@ -4,10 +4,10 @@ import { useState } from "react";
 import type {
   OpenTimeRangeWithKey,
   TimeRangeSelectorProps,
-} from "@phoenix/components";
-import { TimeRangeSelector } from "@phoenix/components";
-import { PreferencesProvider } from "@phoenix/contexts";
-import { createTimeRangeFormatter } from "@phoenix/utils/timeFormatUtils";
+} from "@butterpaper/components";
+import { TimeRangeSelector } from "@butterpaper/components";
+import { PreferencesProvider } from "@butterpaper/contexts";
+import { createTimeRangeFormatter } from "@butterpaper/utils/timeFormatUtils";
 
 const meta: Meta = {
   title: "DateTime/Time Range Selector",

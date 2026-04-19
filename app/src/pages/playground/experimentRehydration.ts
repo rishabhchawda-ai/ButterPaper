@@ -7,15 +7,15 @@
 
 import { fetchQuery, graphql } from "relay-runtime";
 
-import type { GenerativeProviderKey } from "@phoenix/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
-import { DEFAULT_OPENAI_API_TYPE } from "@phoenix/constants/generativeConstants";
-import RelayEnvironment from "@phoenix/RelayEnvironment";
+import type { GenerativeProviderKey } from "@butterpaper/components/playground/model/__generated__/ModelSupportedParamsFetcherQuery.graphql";
+import { DEFAULT_OPENAI_API_TYPE } from "@butterpaper/constants/generativeConstants";
+import RelayEnvironment from "@butterpaper/RelayEnvironment";
 import type {
   TextPart,
   ToolCallPart,
   ToolResultPart,
-} from "@phoenix/schemas/promptSchemas";
-import { fromPromptToolCallPart } from "@phoenix/schemas/toolCallSchemas";
+} from "@butterpaper/schemas/promptSchemas";
+import { fromPromptToolCallPart } from "@butterpaper/schemas/toolCallSchemas";
 import {
   DEFAULT_INSTANCE_PARAMS,
   DEFAULT_MAX_CONCURRENCY,
@@ -23,18 +23,18 @@ import {
   generateInstanceId,
   generateMessageId,
   generateToolId,
-} from "@phoenix/store/playground/playgroundStore";
+} from "@butterpaper/store/playground/playgroundStore";
 import type {
   ModelConfig,
   PlaygroundInstance,
   PlaygroundProps,
-} from "@phoenix/store/playground/types";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/store/playground/types";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 import {
   asTextPart,
   asToolCallPart,
   asToolResultPart,
-} from "@phoenix/utils/promptUtils";
+} from "@butterpaper/utils/promptUtils";
 
 import type { experimentRehydrationQuery } from "./__generated__/experimentRehydrationQuery.graphql";
 import {

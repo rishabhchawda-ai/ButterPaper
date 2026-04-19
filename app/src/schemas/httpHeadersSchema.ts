@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { isObject } from "@phoenix/typeUtils";
+import { isObject } from "@butterpaper/typeUtils";
 
 /**
  * Detect duplicate keys in raw JSON string before parsing.

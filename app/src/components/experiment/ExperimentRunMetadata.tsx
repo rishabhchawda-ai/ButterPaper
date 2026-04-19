@@ -1,9 +1,9 @@
-import { Flex } from "@phoenix/components";
+import { Flex } from "@butterpaper/components";
 import {
   ExperimentRunTokenCosts,
   ExperimentRunTokenCount,
-} from "@phoenix/components/experiment";
-import { TokenCount } from "@phoenix/components/trace";
+} from "@butterpaper/components/experiment";
+import { TokenCount } from "@butterpaper/components/trace";
 
 import { ExperimentRunLatency } from "./ExperimentRunLatency";
 

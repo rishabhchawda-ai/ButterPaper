@@ -1,4 +1,4 @@
-import { isStringKeyedObject } from "@phoenix/typeUtils";
+import { isStringKeyedObject } from "@butterpaper/typeUtils";
 
 /**
  * Type guard for plain objects (excludes arrays and null).

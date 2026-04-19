@@ -10,12 +10,12 @@ import {
   SelectItem,
   SelectValue,
   Text,
-} from "@phoenix/components";
-import { AnnotationInputExplanation } from "@phoenix/components/annotation/AnnotationInputExplanation";
-import { AnnotationInputLabel } from "@phoenix/components/annotation/AnnotationInputLabel";
-import { SelectChevronUpDownIcon } from "@phoenix/components/core/icon";
-import type { SelectProps } from "@phoenix/components/core/select";
-import type { AnnotationConfigCategorical } from "@phoenix/pages/settings/types";
+} from "@butterpaper/components";
+import { AnnotationInputExplanation } from "@butterpaper/components/annotation/AnnotationInputExplanation";
+import { AnnotationInputLabel } from "@butterpaper/components/annotation/AnnotationInputLabel";
+import { SelectChevronUpDownIcon } from "@butterpaper/components/core/icon";
+import type { SelectProps } from "@butterpaper/components/core/select";
+import type { AnnotationConfigCategorical } from "@butterpaper/pages/settings/types";
 
 import type { AnnotationInputPropsBase } from "./types";
 

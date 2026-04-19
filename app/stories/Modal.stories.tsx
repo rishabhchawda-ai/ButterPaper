@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { ModalProps } from "@phoenix/components";
+import type { ModalProps } from "@butterpaper/components";
 import {
   Button,
   Dialog,
@@ -10,14 +10,14 @@ import {
   ModalOverlay,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   DialogCloseButton,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTitleExtra,
-} from "@phoenix/components/core/dialog";
+} from "@butterpaper/components/core/dialog";
 
 const meta: Meta = {
   title: "Core/Overlays/Modal",

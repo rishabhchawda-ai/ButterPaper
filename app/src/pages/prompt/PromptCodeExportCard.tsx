@@ -12,15 +12,15 @@ import {
   Flex,
   Text,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import {
   CodeLanguageRadioGroup,
   PythonBlock,
   TypeScriptBlock,
-} from "@phoenix/components/code";
-import { usePreferencesContext } from "@phoenix/contexts";
-import type { ProgrammingLanguage } from "@phoenix/types/code";
-import { assertUnreachable } from "@phoenix/typeUtils";
+} from "@butterpaper/components/code";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import type { ProgrammingLanguage } from "@butterpaper/types/code";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import type { PromptCodeExportCard__main$key } from "./__generated__/PromptCodeExportCard__main.graphql";
 import {

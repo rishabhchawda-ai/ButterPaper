@@ -15,13 +15,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from strawberry.relay import GlobalID
 from typing_extensions import assert_never
 
-from phoenix.config import DEFAULT_PROJECT_NAME
-from phoenix.db import models
-from phoenix.server.api.input_types.TimeBinConfig import TimeBinConfig, TimeBinScale
-from phoenix.server.api.input_types.TimeRange import TimeRange
-from phoenix.server.api.types.pagination import Cursor, CursorSortColumn, CursorSortColumnDataType
-from phoenix.server.api.types.Project import Project
-from phoenix.server.types import DbSessionFactory
+from butterpaper.config import DEFAULT_PROJECT_NAME
+from butterpaper.db import models
+from butterpaper.server.api.input_types.TimeBinConfig import TimeBinConfig, TimeBinScale
+from butterpaper.server.api.input_types.TimeRange import TimeRange
+from butterpaper.server.api.types.pagination import Cursor, CursorSortColumn, CursorSortColumnDataType
+from butterpaper.server.api.types.Project import Project
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 from ...._helpers import _add_project, _add_project_session, _add_span, _add_trace, _gid, _node

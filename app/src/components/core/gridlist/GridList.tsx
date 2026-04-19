@@ -12,14 +12,14 @@ import {
   GridListSection as AriaGridListSection,
 } from "react-aria-components";
 
-import { Checkbox } from "@phoenix/components/core/checkbox";
-import { Text } from "@phoenix/components/core/content";
+import { Checkbox } from "@butterpaper/components/core/checkbox";
+import { Text } from "@butterpaper/components/core/content";
 import {
   gridListCss,
   gridListItemCss,
   gridListSectionTitleCss,
-} from "@phoenix/components/core/gridlist/styles";
-import { Flex } from "@phoenix/components/core/layout";
+} from "@butterpaper/components/core/gridlist/styles";
+import { Flex } from "@butterpaper/components/core/layout";
 
 import type { StylableProps } from "../types";
 

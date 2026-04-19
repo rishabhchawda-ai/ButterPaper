@@ -1,5 +1,5 @@
-import type { ColorValue } from "@phoenix/components/core/types";
-import { assertUnreachable } from "@phoenix/typeUtils";
+import type { ColorValue } from "@butterpaper/components/core/types";
+import { assertUnreachable } from "@butterpaper/typeUtils";
 
 import type { SpanStatusCodeType } from "./types";
 

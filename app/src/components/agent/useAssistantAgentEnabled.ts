@@ -1,5 +1,5 @@
-import { useFeatureFlag } from "@phoenix/contexts/FeatureFlagsContext";
-import { usePreferencesContext } from "@phoenix/contexts/PreferencesContext";
+import { useFeatureFlag } from "@butterpaper/contexts/FeatureFlagsContext";
+import { usePreferencesContext } from "@butterpaper/contexts/PreferencesContext";
 
 export function useAssistantAgentEnabled() {
   const isAgentsFeatureEnabled = useFeatureFlag("agents");

@@ -1,6 +1,6 @@
 import type { Meta, StoryFn } from "@storybook/react";
 
-import type { CredentialFieldProps } from "@phoenix/components";
+import type { CredentialFieldProps } from "@butterpaper/components";
 import {
   CredentialField,
   CredentialInput,
@@ -8,7 +8,7 @@ import {
   Flex,
   Label,
   Text,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 const meta: Meta = {
   title: "Core/Forms/Credential Field",

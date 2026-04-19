@@ -18,19 +18,19 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
-import { GenerativeProviderIcon } from "@phoenix/components/generative/GenerativeProviderIcon";
-import { RegexField } from "@phoenix/components/RegexField";
-import { ModelTokenCostControlTable } from "@phoenix/pages/settings/ModelTokenCostControlTable";
-import type { ModelTokenKind } from "@phoenix/pages/settings/ModelTokenTypeComboBox";
+} from "@butterpaper/components";
+import { GenerativeProviderIcon } from "@butterpaper/components/generative/GenerativeProviderIcon";
+import { RegexField } from "@butterpaper/components/RegexField";
+import { ModelTokenCostControlTable } from "@butterpaper/pages/settings/ModelTokenCostControlTable";
+import type { ModelTokenKind } from "@butterpaper/pages/settings/ModelTokenTypeComboBox";
 import {
   DEFAULT_TOKEN_COMPLETION_OPTIONS,
   DEFAULT_TOKEN_PROMPT_OPTIONS,
-} from "@phoenix/pages/settings/ModelTokenTypeComboBox";
+} from "@butterpaper/pages/settings/ModelTokenTypeComboBox";
 import {
   getProviderName,
   getSemConvProvider,
-} from "@phoenix/utils/generativeUtils";
+} from "@butterpaper/utils/generativeUtils";
 
 export type TokenPrice = {
   kind: ModelTokenKind;

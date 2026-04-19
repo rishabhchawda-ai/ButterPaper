@@ -3,7 +3,7 @@ export function getVercelAiSdkCodeTypescript({
 }: {
   projectName: string;
 }): string {
-  return `import { register } from "@arizeai/phoenix-otel";
+  return `import { register } from "@ButterPaperai/ButterPaper-otel";
 import { generateText } from "ai";
 import { openai } from "@ai-sdk/openai";
 

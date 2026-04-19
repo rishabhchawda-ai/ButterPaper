@@ -11,25 +11,25 @@ import {
   Loading,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
-import type { CreateBuiltInDatasetEvaluatorSlideover_CreateDatasetBuiltinEvaluatorMutation } from "@phoenix/components/dataset/__generated__/CreateBuiltInDatasetEvaluatorSlideover_CreateDatasetBuiltinEvaluatorMutation.graphql";
-import type { CreateBuiltInDatasetEvaluatorSlideover_evaluatorQuery } from "@phoenix/components/dataset/__generated__/CreateBuiltInDatasetEvaluatorSlideover_evaluatorQuery.graphql";
-import { EditBuiltInEvaluatorDialogContent } from "@phoenix/components/evaluators/EditBuiltInEvaluatorDialogContent";
-import { EvaluatorPlaygroundProvider } from "@phoenix/components/evaluators/EvaluatorPlaygroundProvider";
-import { buildOutputConfigsInput } from "@phoenix/components/evaluators/utils";
-import { useNotifySuccess } from "@phoenix/contexts";
-import { EvaluatorStoreProvider } from "@phoenix/contexts/EvaluatorContext";
+} from "@butterpaper/components";
+import type { CreateBuiltInDatasetEvaluatorSlideover_CreateDatasetBuiltinEvaluatorMutation } from "@butterpaper/components/dataset/__generated__/CreateBuiltInDatasetEvaluatorSlideover_CreateDatasetBuiltinEvaluatorMutation.graphql";
+import type { CreateBuiltInDatasetEvaluatorSlideover_evaluatorQuery } from "@butterpaper/components/dataset/__generated__/CreateBuiltInDatasetEvaluatorSlideover_evaluatorQuery.graphql";
+import { EditBuiltInEvaluatorDialogContent } from "@butterpaper/components/evaluators/EditBuiltInEvaluatorDialogContent";
+import { EvaluatorPlaygroundProvider } from "@butterpaper/components/evaluators/EvaluatorPlaygroundProvider";
+import { buildOutputConfigsInput } from "@butterpaper/components/evaluators/utils";
+import { useNotifySuccess } from "@butterpaper/contexts";
+import { EvaluatorStoreProvider } from "@butterpaper/contexts/EvaluatorContext";
 import {
   DEFAULT_CODE_EVALUATOR_STORE_VALUES,
   type EvaluatorStoreInstance,
   type EvaluatorStoreProps,
-} from "@phoenix/store/evaluatorStore";
+} from "@butterpaper/store/evaluatorStore";
 import type {
   ClassificationEvaluatorAnnotationConfig,
   ContinuousEvaluatorAnnotationConfig,
-} from "@phoenix/types";
-import type { Mutable } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/types";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 export function CreateBuiltInDatasetEvaluatorSlideover({
   evaluatorId,

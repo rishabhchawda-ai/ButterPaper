@@ -26,25 +26,25 @@ import {
   Text,
   TitleWithID,
   View,
-} from "@phoenix/components";
-import { JSONBlock } from "@phoenix/components/code";
-import { CopyToClipboardButton } from "@phoenix/components/core/copy";
-import { Skeleton } from "@phoenix/components/core/loading";
-import { LoadMoreButton } from "@phoenix/components/core/LoadMoreButton";
+} from "@butterpaper/components";
+import { JSONBlock } from "@butterpaper/components/code";
+import { CopyToClipboardButton } from "@butterpaper/components/core/copy";
+import { Skeleton } from "@butterpaper/components/core/loading";
+import { LoadMoreButton } from "@butterpaper/components/core/LoadMoreButton";
 import {
   ExperimentStatus,
   SequenceNumberToken,
-} from "@phoenix/components/experiment";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { LatencyText } from "@phoenix/components/trace/LatencyText";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { useViewer } from "@phoenix/contexts";
-import { useTimeFormatters } from "@phoenix/hooks";
+} from "@butterpaper/components/experiment";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { LatencyText } from "@butterpaper/components/trace/LatencyText";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { useViewer } from "@butterpaper/contexts";
+import { useTimeFormatters } from "@butterpaper/hooks";
 import {
   formatCost,
   formatPercent,
   intFormatter,
-} from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/utils/numberFormatUtils";
 
 import type {
   ExperimentDetailsDialog_jobErrors$data,

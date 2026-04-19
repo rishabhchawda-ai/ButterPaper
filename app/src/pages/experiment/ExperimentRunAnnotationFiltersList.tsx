@@ -1,9 +1,9 @@
 import { useMemo } from "react";
 
-import { ListBox, ListBoxItem } from "@phoenix/components";
-import type { Annotation } from "@phoenix/components/annotation";
-import { useExperimentRunFilterCondition } from "@phoenix/pages/experiment/ExperimentRunFilterConditionContext";
-import { formatFloat } from "@phoenix/utils/numberFormatUtils";
+import { ListBox, ListBoxItem } from "@butterpaper/components";
+import type { Annotation } from "@butterpaper/components/annotation";
+import { useExperimentRunFilterCondition } from "@butterpaper/pages/experiment/ExperimentRunFilterConditionContext";
+import { formatFloat } from "@butterpaper/utils/numberFormatUtils";
 
 type AnnotationFilter = {
   text: string;

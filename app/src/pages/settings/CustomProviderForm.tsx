@@ -35,9 +35,9 @@ import {
   TextArea,
   TextField,
   View,
-} from "@phoenix/components";
-import { CodeEditorFieldWrapper } from "@phoenix/components/code";
-import { JSONEditor } from "@phoenix/components/code/JSONEditor";
+} from "@butterpaper/components";
+import { CodeEditorFieldWrapper } from "@butterpaper/components/code";
+import { JSONEditor } from "@butterpaper/components/code/JSONEditor";
 import {
   AWS_AUTH_METHOD_OPTIONS,
   type AWSAuthMethod,
@@ -48,8 +48,8 @@ import {
   type GenerativeModelSDK,
   SDK_DEFAULT_PROVIDER,
   SDK_OPTIONS,
-} from "@phoenix/constants/generativeConstants";
-import { httpHeadersJSONSchema } from "@phoenix/schemas/httpHeadersSchema";
+} from "@butterpaper/constants/generativeConstants";
+import { httpHeadersJSONSchema } from "@butterpaper/schemas/httpHeadersSchema";
 
 import type { CustomProviderFormTestCredentialsQuery } from "./__generated__/CustomProviderFormTestCredentialsQuery.graphql";
 import { providerFormSchema } from "./customProviderFormSchema";

@@ -29,27 +29,27 @@ import {
   Label,
   TextField,
   View,
-} from "@phoenix/components";
-import { CodeWrap, JSONEditor } from "@phoenix/components/code";
-import { fieldBaseCSS } from "@phoenix/components/core/field/styles";
-import { DragHandle } from "@phoenix/components/dnd/DragHandle";
+} from "@butterpaper/components";
+import { CodeWrap, JSONEditor } from "@butterpaper/components/code";
+import { fieldBaseCSS } from "@butterpaper/components/core/field/styles";
+import { DragHandle } from "@butterpaper/components/dnd/DragHandle";
 import {
   TemplateEditor,
   TemplateEditorWrap,
-} from "@phoenix/components/templateEditor";
-import { TemplateFormats } from "@phoenix/components/templateEditor/constants";
-import { validateMustacheSections } from "@phoenix/components/templateEditor/language/mustacheLike";
-import type { TemplateFormat } from "@phoenix/components/templateEditor/types";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import { useChatMessageStyles } from "@phoenix/hooks/useChatMessageStyles";
-import type { ChatMessage, PlaygroundState } from "@phoenix/store";
-import { convertMessageToolCallsToProvider } from "@phoenix/store/playground/playgroundStoreUtils";
+} from "@butterpaper/components/templateEditor";
+import { TemplateFormats } from "@butterpaper/components/templateEditor/constants";
+import { validateMustacheSections } from "@butterpaper/components/templateEditor/language/mustacheLike";
+import type { TemplateFormat } from "@butterpaper/components/templateEditor/types";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import { useChatMessageStyles } from "@butterpaper/hooks/useChatMessageStyles";
+import type { ChatMessage, PlaygroundState } from "@butterpaper/store";
+import { convertMessageToolCallsToProvider } from "@butterpaper/store/playground/playgroundStoreUtils";
 import {
   selectPlaygroundInstance,
   selectPlaygroundInstanceMessage,
-} from "@phoenix/store/playground/selectors";
-import { assertUnreachable } from "@phoenix/typeUtils";
-import { safelyStringifyJSON } from "@phoenix/utils/jsonUtils";
+} from "@butterpaper/store/playground/selectors";
+import { assertUnreachable } from "@butterpaper/typeUtils";
+import { safelyStringifyJSON } from "@butterpaper/utils/jsonUtils";
 
 import { ChatMessageToolCallsEditor } from "./ChatMessageToolCallsEditor";
 import type { AIMessageMode, MessageMode } from "./MessageContentRadioGroup";

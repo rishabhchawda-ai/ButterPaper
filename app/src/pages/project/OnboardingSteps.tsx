@@ -1,16 +1,16 @@
 import { css } from "@emotion/react";
 
-import { ExternalLink, Flex, Heading, Text, View } from "@phoenix/components";
-import { IsAuthenticated } from "@phoenix/components/auth";
-import { GenerateAPIKeyButton } from "@phoenix/components/auth";
-import { BashBlockWithCopy } from "@phoenix/components/code/BashBlockWithCopy";
-import { CodeWrap } from "@phoenix/components/code/CodeWrap";
-import { PackageManagerCommandBlock } from "@phoenix/components/code/PackageManagerCommandBlock";
-import { Separator } from "@phoenix/components/core/toolbar";
-import { IS_HOSTED_DEPLOYMENT } from "@phoenix/components/project/hosting";
-import { getEnvironmentVariables } from "@phoenix/components/project/integrationSnippets";
-import type { EnvVar } from "@phoenix/pages/project/integrationDefinitions";
-import type { ProgrammingLanguage } from "@phoenix/types/code";
+import { ExternalLink, Flex, Heading, Text, View } from "@butterpaper/components";
+import { IsAuthenticated } from "@butterpaper/components/auth";
+import { GenerateAPIKeyButton } from "@butterpaper/components/auth";
+import { BashBlockWithCopy } from "@butterpaper/components/code/BashBlockWithCopy";
+import { CodeWrap } from "@butterpaper/components/code/CodeWrap";
+import { PackageManagerCommandBlock } from "@butterpaper/components/code/PackageManagerCommandBlock";
+import { Separator } from "@butterpaper/components/core/toolbar";
+import { IS_HOSTED_DEPLOYMENT } from "@butterpaper/components/project/hosting";
+import { getEnvironmentVariables } from "@butterpaper/components/project/integrationSnippets";
+import type { EnvVar } from "@butterpaper/pages/project/integrationDefinitions";
+import type { ProgrammingLanguage } from "@butterpaper/types/code";
 
 import { ImplementationCodeBlock } from "./ImplementationCodeBlock";
 

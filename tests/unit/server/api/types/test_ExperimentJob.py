@@ -5,9 +5,9 @@ import pytest
 from sqlalchemy import insert
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.api.types.ExperimentJob import ExperimentJob
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.api.types.ExperimentJob import ExperimentJob
+from butterpaper.server.types import DbSessionFactory
 from tests.unit.graphql import AsyncGraphQLClient
 
 QUERY = """

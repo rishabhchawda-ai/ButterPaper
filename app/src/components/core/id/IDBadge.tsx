@@ -1,7 +1,7 @@
-import { Badge } from "@phoenix/components/core/badge";
-import { Text } from "@phoenix/components/core/content";
-import { Icon } from "@phoenix/components/core/icon";
-import type { ComponentSize } from "@phoenix/components/core/types";
+import { Badge } from "@butterpaper/components/core/badge";
+import { Text } from "@butterpaper/components/core/content";
+import { Icon } from "@butterpaper/components/core/icon";
+import type { ComponentSize } from "@butterpaper/components/core/types";
 
 interface IDBadgeProps {
   /**

@@ -29,7 +29,7 @@ export function BugReportErrorBoundaryFallback({
         </p>
 
         <Flex direction="row" width="100%" justifyContent="end">
-          <ExternalLink href="https://github.com/Arize-ai/phoenix/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D">
+          <ExternalLink href="https://github.com/ButterPaper/ButterPaper/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D">
             file an issue with us
           </ExternalLink>
         </Flex>
@@ -64,7 +64,7 @@ function ConnectionTimeoutFallback({
           <h1>Connection timed out</h1>
         </Flex>
         <p>
-          The connection to the Phoenix server timed out before a response was
+          The connection to the ButterPaper Analytics Engine timed out before a response was
           received. This typically happens when a load balancer or proxy closes
           the connection before the server can respond.
         </p>
@@ -76,7 +76,7 @@ function ConnectionTimeoutFallback({
           `}
         >
           <li>Increase your load balancer or proxy timeout settings</li>
-          <li>Check if the Phoenix server is overloaded or slow to respond</li>
+          <li>Check if the ButterPaper Analytics Engine is overloaded or slow to respond</li>
           <li>Verify network connectivity between components</li>
         </ul>
         <Flex direction="row" width="100%" justifyContent="end">

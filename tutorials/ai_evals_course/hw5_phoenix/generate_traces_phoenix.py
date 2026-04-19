@@ -39,7 +39,7 @@ from openinference.semconv.trace import (
 )
 
 # Phoenix instrumentation
-from phoenix.otel import register
+from butterpaper.otel import register
 from tavily import TavilyClient
 from tqdm import tqdm
 

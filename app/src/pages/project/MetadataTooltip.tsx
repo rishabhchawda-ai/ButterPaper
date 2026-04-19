@@ -8,9 +8,9 @@ import {
   TooltipTrigger,
   TriggerWrap,
   View,
-} from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { toPythonPrimitiveStr } from "@phoenix/utils/pythonUtils";
+} from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { toPythonPrimitiveStr } from "@butterpaper/utils/pythonUtils";
 
 import { useSpanFilterCondition } from "./SpanFilterConditionContext";
 

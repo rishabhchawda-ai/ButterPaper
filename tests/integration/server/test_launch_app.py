@@ -14,8 +14,8 @@ from _pytest.tmpdir import TempPathFactory
 from faker import Faker
 from opentelemetry.trace import format_span_id, format_trace_id
 from pandas.core.dtypes.common import is_datetime64_any_dtype
-from phoenix.client import Client as _PhoenixClient
-from phoenix.client.types.spans import SpanQuery
+from butterpaper.client import Client as _PhoenixClient
+from butterpaper.client.types.spans import SpanQuery
 from sqlalchemy import URL
 
 from .._helpers import (
@@ -81,8 +81,8 @@ class TestDbMigrate:
         from sqlalchemy.ext.asyncio import create_async_engine
         from sqlalchemy.pool import NullPool
 
-        import phoenix.db as _phoenix_db
-        from phoenix.db.engines import get_async_db_url
+        import butterpaper.db as _phoenix_db
+        from butterpaper.db.engines import get_async_db_url
 
         raw_url = _env_sql_database["PHOENIX_SQL_DATABASE_URL"]
         schema = _env_sql_database.get("PHOENIX_SQL_DATABASE_SCHEMA") or None

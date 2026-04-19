@@ -3,15 +3,15 @@ import type { Meta, StoryObj } from "@storybook/react";
 import React from "react";
 import { userEvent, within } from "storybook/test";
 
-import { CompositeField } from "@phoenix/components";
+import { CompositeField } from "@butterpaper/components";
 import type {
   PromptData,
   PromptVersion,
-} from "@phoenix/pages/playground/PromptMenu";
+} from "@butterpaper/pages/playground/PromptMenu";
 import {
   PromptSelector,
   PromptVersionSelector,
-} from "@phoenix/pages/playground/PromptMenu";
+} from "@butterpaper/pages/playground/PromptMenu";
 
 /**
  * Container CSS that matches the PromptMenu component's wrapper.

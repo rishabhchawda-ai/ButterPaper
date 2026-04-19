@@ -1,7 +1,7 @@
 import { css } from "@emotion/react";
 import { useMemo } from "react";
 
-import { Token } from "@phoenix/components";
+import { Token } from "@butterpaper/components";
 
 import { useSpanFilterCondition } from "./SpanFilterConditionContext";
 

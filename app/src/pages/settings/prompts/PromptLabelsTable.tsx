@@ -7,10 +7,10 @@ import {
 import { useMemo } from "react";
 import { graphql, useFragment } from "react-relay";
 
-import { Flex, Token } from "@phoenix/components";
-import { TableEmpty } from "@phoenix/components/table";
-import { tableCSS } from "@phoenix/components/table/styles";
-import { DeletePromptLabelButton } from "@phoenix/pages/settings/prompts/DeletePromptLabelButton";
+import { Flex, Token } from "@butterpaper/components";
+import { TableEmpty } from "@butterpaper/components/table";
+import { tableCSS } from "@butterpaper/components/table/styles";
+import { DeletePromptLabelButton } from "@butterpaper/pages/settings/prompts/DeletePromptLabelButton";
 
 import type { PromptLabelsTableFragment$key } from "./__generated__/PromptLabelsTableFragment.graphql";
 

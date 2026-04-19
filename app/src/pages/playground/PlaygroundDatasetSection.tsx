@@ -1,17 +1,17 @@
 import { useCallback, useMemo, useState } from "react";
 import { graphql, readInlineData, useLazyLoadQuery } from "react-relay";
 
-import { Flex } from "@phoenix/components";
-import type { EvaluatorItem } from "@phoenix/components/evaluators/EvaluatorSelectMenuItem";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
-import type { EvaluatorInputMappingInput } from "@phoenix/pages/playground/__generated__/PlaygroundDatasetExamplesTableMutation.graphql";
+import { Flex } from "@butterpaper/components";
+import type { EvaluatorItem } from "@butterpaper/components/evaluators/EvaluatorSelectMenuItem";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
+import type { EvaluatorInputMappingInput } from "@butterpaper/pages/playground/__generated__/PlaygroundDatasetExamplesTableMutation.graphql";
 import type {
   PlaygroundDatasetSection_evaluator$data,
   PlaygroundDatasetSection_evaluator$key,
-} from "@phoenix/pages/playground/__generated__/PlaygroundDatasetSection_evaluator.graphql";
-import type { PlaygroundDatasetSectionQuery } from "@phoenix/pages/playground/__generated__/PlaygroundDatasetSectionQuery.graphql";
-import type { Mutable } from "@phoenix/typeUtils";
-import { datasetEvaluatorsToAnnotationConfigs } from "@phoenix/utils/datasetEvaluatorUtils";
+} from "@butterpaper/pages/playground/__generated__/PlaygroundDatasetSection_evaluator.graphql";
+import type { PlaygroundDatasetSectionQuery } from "@butterpaper/pages/playground/__generated__/PlaygroundDatasetSectionQuery.graphql";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { datasetEvaluatorsToAnnotationConfigs } from "@butterpaper/utils/datasetEvaluatorUtils";
 
 import { PlaygroundDatasetExamplesTable } from "./PlaygroundDatasetExamplesTable";
 import { PlaygroundDatasetExamplesTableProvider } from "./PlaygroundDatasetExamplesTableContext";

@@ -10,8 +10,8 @@ import {
   Tooltip,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
 
 const meta: Meta = {
   title: "Core/Content/Icons",

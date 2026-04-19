@@ -8,9 +8,9 @@ import {
   ToggleButton,
   ToggleButtonGroup,
   View,
-} from "@phoenix/components";
-import { usePreferencesContext } from "@phoenix/contexts";
-import type { ProjectViewMode } from "@phoenix/store/preferencesStore";
+} from "@butterpaper/components";
+import { usePreferencesContext } from "@butterpaper/contexts";
+import type { ProjectViewMode } from "@butterpaper/store/preferencesStore";
 
 export const ProjectViewModeToggle = () => {
   const { projectViewMode, setProjectViewMode } = usePreferencesContext(

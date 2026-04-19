@@ -74,7 +74,7 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
-          ref: refs/tags/arize-phoenix-v${{ steps.version.outputs.version }}
+          ref: refs/tags/butterpaper-v${{ steps.version.outputs.version }}
       - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v5.0.0
         with:
           package_json_file: app/package.json
@@ -127,7 +127,7 @@ jobs:
     needs: build-phoenix
     environment:
       name: pypi
-      url: https://pypi.org/p/arize-phoenix
+      url: https://pypi.org/p/butterpaper
     permissions:
       id-token: write
     steps:
@@ -148,12 +148,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - path: packages/phoenix-client
-            package_name: arize-phoenix-client
-          - path: packages/phoenix-evals
-            package_name: arize-phoenix-evals
-          - path: packages/phoenix-otel
-            package_name: arize-phoenix-otel
+          - path: packages/butterpaper-client
+            package_name: butterpaper-client
+          - path: packages/butterpaper-evals
+            package_name: butterpaper-evals
+          - path: packages/butterpaper-otel
+            package_name: butterpaper-otel
     steps:
       - name: Check if package needs building
         id: check
@@ -216,15 +216,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - path: packages/phoenix-client
-            package_name: arize-phoenix-client
-            environment_name: pypi/arize-phoenix-client
-          - path: packages/phoenix-evals
-            package_name: arize-phoenix-evals
-            environment_name: pypi/arize-phoenix-evals
-          - path: packages/phoenix-otel
-            package_name: arize-phoenix-otel
-            environment_name: pypi/arize-phoenix-otel
+          - path: packages/butterpaper-client
+            package_name: butterpaper-client
+            environment_name: pypi/butterpaper-client
+          - path: packages/butterpaper-evals
+            package_name: butterpaper-evals
+            environment_name: pypi/butterpaper-evals
+          - path: packages/butterpaper-otel
+            package_name: butterpaper-otel
+            environment_name: pypi/butterpaper-otel
     steps:
       - name: Check if package needs publishing
         id: check
@@ -254,12 +254,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - path: packages/phoenix-client
-            package_name: arize-phoenix-client
-          - path: packages/phoenix-evals
-            package_name: arize-phoenix-evals
-          - path: packages/phoenix-otel
-            package_name: arize-phoenix-otel
+          - path: packages/butterpaper-client
+            package_name: butterpaper-client
+          - path: packages/butterpaper-evals
+            package_name: butterpaper-evals
+          - path: packages/butterpaper-otel
+            package_name: butterpaper-otel
     steps:
       - name: Check if package was published
         id: check

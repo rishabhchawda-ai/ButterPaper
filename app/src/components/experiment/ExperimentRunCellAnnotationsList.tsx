@@ -20,18 +20,18 @@ import {
   TooltipArrow,
   TooltipTrigger,
   View,
-} from "@phoenix/components";
-import type { Annotation } from "@phoenix/components/annotation";
+} from "@butterpaper/components";
+import type { Annotation } from "@butterpaper/components/annotation";
 import {
   type AnnotationConfig,
   getPositiveOptimizationFromConfig,
-} from "@phoenix/components/annotation";
-import { AnnotationDetailsContent } from "@phoenix/components/annotation/AnnotationDetailsContent";
-import { Skeleton } from "@phoenix/components/core/loading";
-import type { ExecutionState } from "@phoenix/components/core/types";
-import { ExperimentAnnotationButton } from "@phoenix/components/experiment/ExperimentAnnotationButton";
-import { ExperimentRunAnnotationFiltersList } from "@phoenix/pages/experiment/ExperimentRunAnnotationFiltersList";
-import { floatFormatter } from "@phoenix/utils/numberFormatUtils";
+} from "@butterpaper/components/annotation";
+import { AnnotationDetailsContent } from "@butterpaper/components/annotation/AnnotationDetailsContent";
+import { Skeleton } from "@butterpaper/components/core/loading";
+import type { ExecutionState } from "@butterpaper/components/core/types";
+import { ExperimentAnnotationButton } from "@butterpaper/components/experiment/ExperimentAnnotationButton";
+import { ExperimentRunAnnotationFiltersList } from "@butterpaper/pages/experiment/ExperimentRunAnnotationFiltersList";
+import { floatFormatter } from "@butterpaper/utils/numberFormatUtils";
 
 const listCSS = css`
   display: flex;

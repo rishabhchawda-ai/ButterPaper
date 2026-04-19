@@ -4,7 +4,7 @@ import {
   isDocsToolName,
   parseDocsGetPageInput,
   parseDocsSearchInput,
-} from "@phoenix/agent/tools/docs";
+} from "@butterpaper/agent/tools/docs";
 
 import type { ToolInvocationPart, ToolUIPartState } from "./toolPartTypes";
 import { formatToolState, stringifyToolValue } from "./toolPartTypes";
@@ -19,11 +19,11 @@ const OUTPUT_PREVIEW_LENGTH = 200;
  */
 export function getDocsToolPreview(part: ToolInvocationPart): string {
   const toolName = getToolName(part);
-  if (toolName === "search_phoenix") {
+  if (toolName === "search_ButterPaper") {
     const input = parseDocsSearchInput(part.input);
     return input ? `Searching: ${input.query}` : "";
   }
-  if (toolName === "get_page_phoenix") {
+  if (toolName === "get_page_ButterPaper") {
     const input = parseDocsGetPageInput(part.input);
     return input ? `Fetching: ${input.page}` : "";
   }
@@ -40,7 +40,7 @@ export function formatDocsToolState(
   const toolName = getToolName(part);
   switch (state) {
     case "input-streaming":
-      return toolName === "get_page_phoenix" ? "Fetching…" : "Searching…";
+      return toolName === "get_page_ButterPaper" ? "Fetching…" : "Searching…";
     case "input-available":
       return "Running…";
     case "output-available":
@@ -58,7 +58,7 @@ export function formatDocsToolState(
  */
 export function DocsToolDetails({ part }: { part: ToolInvocationPart }) {
   const toolName = getToolName(part);
-  const isSearch = toolName === "search_phoenix";
+  const isSearch = toolName === "search_ButterPaper";
 
   const inputLabel = isSearch ? "Query" : "Page";
   const inputText = getInputText(part, isSearch);

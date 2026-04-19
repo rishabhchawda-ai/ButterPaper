@@ -1,7 +1,7 @@
 import { ConnectionHandler, graphql, useFragment } from "react-relay";
 
-import { Card } from "@phoenix/components";
-import { NewDatasetLabelButton } from "@phoenix/components/dataset/NewDatasetLabelButton";
+import { Card } from "@butterpaper/components";
+import { NewDatasetLabelButton } from "@butterpaper/components/dataset/NewDatasetLabelButton";
 
 import type { DatasetLabelsSettingsCardFragment$key } from "./__generated__/DatasetLabelsSettingsCardFragment.graphql";
 import { DatasetLabelsTable } from "./DatasetLabelsTable";

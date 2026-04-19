@@ -2,10 +2,10 @@ import { formatRelative } from "date-fns/formatRelative";
 import { useFragment } from "react-relay";
 import { graphql } from "relay-runtime";
 
-import { Flex, Text, Token, View } from "@phoenix/components";
-import { Truncate } from "@phoenix/components/core/utility/Truncate";
-import { UserPicture } from "@phoenix/components/user/UserPicture";
-import { useCurrentTime } from "@phoenix/hooks";
+import { Flex, Text, Token, View } from "@butterpaper/components";
+import { Truncate } from "@butterpaper/components/core/utility/Truncate";
+import { UserPicture } from "@butterpaper/components/user/UserPicture";
+import { useCurrentTime } from "@butterpaper/hooks";
 
 import type { PromptVersionSummaryFragment$key } from "./__generated__/PromptVersionSummaryFragment.graphql";
 import { PromptVersionTagsList } from "./PromptVersionTagsList";

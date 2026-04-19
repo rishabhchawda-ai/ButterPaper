@@ -32,27 +32,27 @@ import {
   useFilter,
   useNullableTimeRangeContext,
   View,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 import type {
   Annotation,
   AnnotationConfig,
-} from "@phoenix/components/annotation";
-import { AnnotationConfigDialog } from "@phoenix/components/annotation/AnnotationConfigDialog";
-import { Empty } from "@phoenix/components/core/Empty";
-import { FocusHotkey } from "@phoenix/components/FocusHotkey";
-import type { SpanAnnotationsEditorAddAnnotationConfigToProjectMutation } from "@phoenix/components/trace/__generated__/SpanAnnotationsEditorAddAnnotationConfigToProjectMutation.graphql";
-import type { SpanAnnotationsEditorCreateAnnotationMutation } from "@phoenix/components/trace/__generated__/SpanAnnotationsEditorCreateAnnotationMutation.graphql";
-import type { SpanAnnotationsEditorDeleteAnnotationMutation } from "@phoenix/components/trace/__generated__/SpanAnnotationsEditorDeleteAnnotationMutation.graphql";
-import type { SpanAnnotationsEditorSpanAnnotationsListQuery } from "@phoenix/components/trace/__generated__/SpanAnnotationsEditorSpanAnnotationsListQuery.graphql";
-import { AnnotationConfigList } from "@phoenix/components/trace/AnnotationConfigList";
-import type { AnnotationFormMutationResult } from "@phoenix/components/trace/AnnotationFormProvider";
-import { AnnotationFormProvider } from "@phoenix/components/trace/AnnotationFormProvider";
-import { useViewer } from "@phoenix/contexts/ViewerContext";
-import type { AnnotationConfig as AnnotationConfigType } from "@phoenix/pages/settings/types";
-import { deduplicateAnnotationsByName } from "@phoenix/pages/trace/utils";
-import type { Mutable } from "@phoenix/typeUtils";
-import { isStringArray } from "@phoenix/typeUtils";
-import { getErrorMessagesFromRelayMutationError } from "@phoenix/utils/errorUtils";
+} from "@butterpaper/components/annotation";
+import { AnnotationConfigDialog } from "@butterpaper/components/annotation/AnnotationConfigDialog";
+import { Empty } from "@butterpaper/components/core/Empty";
+import { FocusHotkey } from "@butterpaper/components/FocusHotkey";
+import type { SpanAnnotationsEditorAddAnnotationConfigToProjectMutation } from "@butterpaper/components/trace/__generated__/SpanAnnotationsEditorAddAnnotationConfigToProjectMutation.graphql";
+import type { SpanAnnotationsEditorCreateAnnotationMutation } from "@butterpaper/components/trace/__generated__/SpanAnnotationsEditorCreateAnnotationMutation.graphql";
+import type { SpanAnnotationsEditorDeleteAnnotationMutation } from "@butterpaper/components/trace/__generated__/SpanAnnotationsEditorDeleteAnnotationMutation.graphql";
+import type { SpanAnnotationsEditorSpanAnnotationsListQuery } from "@butterpaper/components/trace/__generated__/SpanAnnotationsEditorSpanAnnotationsListQuery.graphql";
+import { AnnotationConfigList } from "@butterpaper/components/trace/AnnotationConfigList";
+import type { AnnotationFormMutationResult } from "@butterpaper/components/trace/AnnotationFormProvider";
+import { AnnotationFormProvider } from "@butterpaper/components/trace/AnnotationFormProvider";
+import { useViewer } from "@butterpaper/contexts/ViewerContext";
+import type { AnnotationConfig as AnnotationConfigType } from "@butterpaper/pages/settings/types";
+import { deduplicateAnnotationsByName } from "@butterpaper/pages/trace/utils";
+import type { Mutable } from "@butterpaper/typeUtils";
+import { isStringArray } from "@butterpaper/typeUtils";
+import { getErrorMessagesFromRelayMutationError } from "@butterpaper/utils/errorUtils";
 
 import type { SpanAnnotationsEditor_spanAnnotations$key } from "./__generated__/SpanAnnotationsEditor_spanAnnotations.graphql";
 import type { SpanAnnotationsEditorCreateAnnotationConfigMutation } from "./__generated__/SpanAnnotationsEditorCreateAnnotationConfigMutation.graphql";

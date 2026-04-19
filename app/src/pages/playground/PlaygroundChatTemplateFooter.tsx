@@ -1,10 +1,10 @@
-import { Button, Flex, Icon, Icons } from "@phoenix/components";
-import { usePlaygroundContext } from "@phoenix/contexts/PlaygroundContext";
+import { Button, Flex, Icon, Icons } from "@butterpaper/components";
+import { usePlaygroundContext } from "@butterpaper/contexts/PlaygroundContext";
 import type {
   CanonicalResponseFormat,
   PlaygroundNormalizedInstance,
-} from "@phoenix/store";
-import { generateMessageId } from "@phoenix/store";
+} from "@butterpaper/store";
+import { generateMessageId } from "@butterpaper/store";
 
 import { createTool } from "./playgroundUtils";
 

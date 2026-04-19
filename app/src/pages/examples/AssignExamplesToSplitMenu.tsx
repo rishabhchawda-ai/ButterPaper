@@ -1,7 +1,7 @@
 import { Suspense, useCallback, useMemo, useRef, useState } from "react";
 import { graphql, useLazyLoadQuery, useMutation } from "react-relay";
 
-import type { ButtonProps } from "@phoenix/components";
+import type { ButtonProps } from "@butterpaper/components";
 import {
   Alert,
   Autocomplete,
@@ -23,12 +23,12 @@ import {
   SearchField,
   Token,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
-import { NewDatasetSplitForm } from "@phoenix/components/datasetSplit/NewDatasetSplitForm";
-import { useDatasetSplitMutations } from "@phoenix/components/datasetSplit/useDatasetSplitMutations";
-import type { ExamplesCache } from "@phoenix/pages/examples/ExamplesFilterContext";
-import type { Mutable } from "@phoenix/typeUtils";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
+import { NewDatasetSplitForm } from "@butterpaper/components/datasetSplit/NewDatasetSplitForm";
+import { useDatasetSplitMutations } from "@butterpaper/components/datasetSplit/useDatasetSplitMutations";
+import type { ExamplesCache } from "@butterpaper/pages/examples/ExamplesFilterContext";
+import type { Mutable } from "@butterpaper/typeUtils";
 
 import type { AssignExamplesToSplitMenuQuery } from "./__generated__/AssignExamplesToSplitMenuQuery.graphql";
 

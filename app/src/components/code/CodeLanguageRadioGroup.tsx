@@ -1,7 +1,7 @@
-import { ToggleButton, ToggleButtonGroup } from "@phoenix/components";
-import type { SizingProps } from "@phoenix/components/core/types";
-import type { ProgrammingLanguage } from "@phoenix/types/code";
-import { isProgrammingLanguage } from "@phoenix/types/code";
+import { ToggleButton, ToggleButtonGroup } from "@butterpaper/components";
+import type { SizingProps } from "@butterpaper/components/core/types";
+import type { ProgrammingLanguage } from "@butterpaper/types/code";
+import { isProgrammingLanguage } from "@butterpaper/types/code";
 
 export function CodeLanguageRadioGroup({
   language,

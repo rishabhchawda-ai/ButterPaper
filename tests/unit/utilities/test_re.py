@@ -1,6 +1,6 @@
 import pytest
 
-from phoenix.utilities.re import parse_env_headers
+from butterpaper.utilities.re import parse_env_headers
 
 
 @pytest.mark.parametrize(

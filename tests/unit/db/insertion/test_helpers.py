@@ -4,10 +4,10 @@ from typing import Any, Mapping, Optional
 import pytest
 from sqlalchemy import insert, select
 
-from phoenix.db import models
-from phoenix.db.helpers import SupportedSQLDialect
-from phoenix.db.insertion.helpers import OnConflict, insert_on_conflict, should_calculate_span_cost
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.db.helpers import SupportedSQLDialect
+from butterpaper.db.insertion.helpers import OnConflict, insert_on_conflict, should_calculate_span_cost
+from butterpaper.server.types import DbSessionFactory
 
 
 class Test_insert_on_conflict:

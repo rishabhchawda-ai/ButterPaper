@@ -11,8 +11,8 @@ import {
   Text,
   TextField,
   View,
-} from "@phoenix/components";
-import { prependBasename } from "@phoenix/utils/routingUtils";
+} from "@butterpaper/components";
+import { prependBasename } from "@butterpaper/utils/routingUtils";
 
 type ForgotPasswordFormParams = {
   email: string;

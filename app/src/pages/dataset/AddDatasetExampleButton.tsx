@@ -5,7 +5,7 @@ import {
   Icons,
   Modal,
   ModalOverlay,
-} from "@phoenix/components";
+} from "@butterpaper/components";
 
 import { AddDatasetExampleDialog } from "./AddDatasetExampleDialog";
 

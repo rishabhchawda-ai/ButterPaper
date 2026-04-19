@@ -12,8 +12,8 @@ from opentelemetry.proto.collector.trace.v1.trace_service_pb2 import (
 from sqlalchemy import insert, select
 from strawberry.relay import GlobalID
 
-from phoenix.db import models
-from phoenix.server.types import DbSessionFactory
+from butterpaper.db import models
+from butterpaper.server.types import DbSessionFactory
 
 
 @pytest.fixture

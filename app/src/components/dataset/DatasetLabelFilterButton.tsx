@@ -20,8 +20,8 @@ import {
   SearchField,
   type Selection,
   useFilter,
-} from "@phoenix/components";
-import { SearchIcon } from "@phoenix/components/core/field";
+} from "@butterpaper/components";
+import { SearchIcon } from "@butterpaper/components/core/field";
 
 import type { DatasetLabelFilterButtonQuery } from "./__generated__/DatasetLabelFilterButtonQuery.graphql";
 

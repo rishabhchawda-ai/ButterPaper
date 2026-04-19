@@ -2,10 +2,10 @@ import type { Ref } from "react";
 import type { PressEvent } from "react-aria-components";
 import { useHotkeys } from "react-hotkeys-hook";
 
-import { Flex, Keyboard, VisuallyHidden } from "@phoenix/components";
-import type { ButtonProps } from "@phoenix/components/core/button";
-import { Button } from "@phoenix/components/core/button";
-import { useModifierKey } from "@phoenix/hooks/useModifierKey";
+import { Flex, Keyboard, VisuallyHidden } from "@butterpaper/components";
+import type { ButtonProps } from "@butterpaper/components/core/button";
+import { Button } from "@butterpaper/components/core/button";
+import { useModifierKey } from "@butterpaper/hooks/useModifierKey";
 
 type AnnotationSaveButtonProps = ButtonProps;
 

@@ -1,8 +1,8 @@
 import { useRef, useState } from "react";
 
-import type { SizeValue } from "@phoenix/types/sizing";
+import type { SizeValue } from "@butterpaper/types/sizing";
 
-const STORAGE_KEY_PREFIX = "arize-phoenix-drawer";
+const STORAGE_KEY_PREFIX = "ButterPaper-drawer";
 // Drag emits at rAF rate (~60/sec); wait for motion to settle before
 // writing so we persist once per resize session rather than on every tick.
 const PERSIST_DEBOUNCE_MS = 250;

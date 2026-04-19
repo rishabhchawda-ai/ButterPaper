@@ -3,8 +3,8 @@ import { usePreloadedQuery } from "react-relay";
 import { Outlet, useLoaderData } from "react-router";
 import invariant from "tiny-invariant";
 
-import { ExamplesFilterBar } from "@phoenix/pages/examples/ExamplesFilterBar";
-import { ExamplesFilterProvider } from "@phoenix/pages/examples/ExamplesFilterContext";
+import { ExamplesFilterBar } from "@butterpaper/pages/examples/ExamplesFilterBar";
+import { ExamplesFilterProvider } from "@butterpaper/pages/examples/ExamplesFilterContext";
 
 import type { examplesLoader } from "./examplesLoader";
 import { examplesLoaderGql } from "./examplesLoader";

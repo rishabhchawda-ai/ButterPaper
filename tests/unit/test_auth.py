@@ -1,6 +1,6 @@
 import pytest
 
-from phoenix.auth import (
+from butterpaper.auth import (
     validate_email_format,
     validate_password_format,
 )
@@ -59,7 +59,7 @@ class TestEmailSanitization:
 
     def test_sanitize_email_lowercase(self) -> None:
         """Test that sanitize_email converts uppercase to lowercase."""
-        from phoenix.auth import sanitize_email
+        from butterpaper.auth import sanitize_email
 
         test_cases = [
             ("test@example.com", "test@example.com"),  # already lowercase
@@ -76,7 +76,7 @@ class TestEmailSanitization:
 
     def test_sanitize_email_trim_whitespace(self) -> None:
         """Test that sanitize_email trims whitespace."""
-        from phoenix.auth import sanitize_email
+        from butterpaper.auth import sanitize_email
 
         test_cases = [
             ("  test@example.com  ", "test@example.com"),
@@ -94,7 +94,7 @@ class TestEmailSanitization:
 
     def test_sanitize_email_combined(self) -> None:
         """Test that sanitize_email handles both case and whitespace."""
-        from phoenix.auth import sanitize_email
+        from butterpaper.auth import sanitize_email
 
         # Test comprehensive sanitization
         messy_email = "  \t TEST.USER@EXAMPLE.COM \n  "
@@ -108,7 +108,7 @@ class TestEmailSanitization:
 
     def test_sanitize_email_empty_and_edge_cases(self) -> None:
         """Test edge cases for sanitize_email."""
-        from phoenix.auth import sanitize_email
+        from butterpaper.auth import sanitize_email
 
         test_cases = [
             ("", ""),  # empty string

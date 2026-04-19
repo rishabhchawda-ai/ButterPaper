@@ -56,10 +56,10 @@ importers:
         version: 3.0.29(zod@4.3.6)
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../packages/phoenix-client
+        version: link:../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../packages/phoenix-evals
+        version: link:../../packages/butterpaper-evals
     devDependencies:
       '@types/node':
         specifier: ^25.2.3
@@ -87,13 +87,13 @@ importers:
         version: 2.0.5
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@arizeai/phoenix-otel':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-otel
+        version: link:../../../packages/butterpaper-otel
       '@clack/prompts':
         specifier: ^1.0.1
         version: 1.0.1
@@ -124,10 +124,10 @@ importers:
         version: 3.2.5
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       dotenv:
         specifier: ^16.4.7
         version: 16.6.1
@@ -149,13 +149,13 @@ importers:
         version: 1.1.0
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@arizeai/phoenix-otel':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-otel
+        version: link:../../../packages/butterpaper-otel
       '@opentelemetry/api':
         specifier: ^1.9.0
         version: 1.9.0
@@ -186,13 +186,13 @@ importers:
         version: 4.0.6(@langchain/core@1.1.18(@opentelemetry/api@1.9.0)(@opentelemetry/exporter-trace-otlp-proto@0.205.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.5.1(@opentelemetry/api@1.9.0))(openai@6.22.0(ws@8.19.0)(zod@4.3.6)))
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@arizeai/phoenix-otel':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-otel
+        version: link:../../../packages/butterpaper-otel
       '@langchain/core':
         specifier: 1.1.18
         version: 1.1.18(@opentelemetry/api@1.9.0)(@opentelemetry/exporter-trace-otlp-proto@0.205.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.5.1(@opentelemetry/api@1.9.0))(openai@6.22.0(ws@8.19.0)(zod@4.3.6))
@@ -226,10 +226,10 @@ importers:
         version: 3.0.29(zod@3.25.76)
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@mastra/arize':
         specifier: ^1.0.3
         version: 1.0.3(@mastra/core@1.5.0(@cfworker/json-schema@4.1.1)(@standard-community/standard-json@0.3.5(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(quansync@0.2.11)(zod-to-json-schema@3.25.2(zod@3.25.76))(zod@3.25.76))(@standard-community/standard-openapi@0.2.9(@standard-community/standard-json@0.3.5(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(quansync@0.2.11)(zod-to-json-schema@3.25.2(zod@3.25.76))(zod@3.25.76))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@3.25.76))(@types/json-schema@7.0.15)(openapi-types@12.1.3)(zod@3.25.76))(@opentelemetry/api@1.9.1)
@@ -266,10 +266,10 @@ importers:
         version: 3.0.29(zod@4.3.6)
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@mastra/arize':
         specifier: ^1.0.3
         version: 1.0.3(@mastra/core@1.5.0(@cfworker/json-schema@4.1.1)(@standard-community/standard-json@0.3.5(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(quansync@0.2.11)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(@standard-community/standard-openapi@0.2.9(@standard-community/standard-json@0.3.5(@standard-schema/spec@1.1.0)(@types/json-schema@7.0.15)(quansync@0.2.11)(zod-to-json-schema@3.25.2(zod@4.3.6))(zod@4.3.6))(@standard-schema/spec@1.1.0)(openapi-types@12.1.3)(zod@4.3.6))(@types/json-schema@7.0.15)(openapi-types@12.1.3)(zod@4.3.6))(@opentelemetry/api@1.9.1)
@@ -324,13 +324,13 @@ importers:
         version: 2.1.7
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@arizeai/phoenix-otel':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-otel
+        version: link:../../../packages/butterpaper-otel
       '@clack/prompts':
         specifier: ^0.8.2
         version: 0.8.2
@@ -370,13 +370,13 @@ importers:
         version: 1.1.0
       '@arizeai/phoenix-client':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-client
+        version: link:../../../packages/butterpaper-client
       '@arizeai/phoenix-evals':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-evals
+        version: link:../../../packages/butterpaper-evals
       '@arizeai/phoenix-otel':
         specifier: workspace:*
-        version: link:../../../packages/phoenix-otel
+        version: link:../../../packages/butterpaper-otel
       ai:
         specifier: ^6.0.90
         version: 6.0.90(zod@4.3.6)
@@ -428,7 +428,7 @@ importers:
         specifier: ^4.1.0
         version: 4.1.2(@opentelemetry/api@1.9.1)(@types/node@22.19.11)(msw@2.12.10(@types/node@22.19.11)(typescript@6.0.2))(vite@8.0.3(@types/node@22.19.11)(esbuild@0.27.3)(jiti@2.6.1)(tsx@4.21.0)(yaml@2.8.2))
 
-  packages/phoenix-client:
+  packages/butterpaper-client:
     dependencies:
       '@arizeai/openinference-semantic-conventions':
         specifier: ^2.1.7
@@ -501,7 +501,7 @@ importers:
         specifier: ^4.1.0
         version: 4.1.2(@opentelemetry/api@1.9.1)(@types/node@20.19.33)(msw@2.12.10(@types/node@20.19.33)(typescript@6.0.2))(vite@8.0.3(@types/node@20.19.33)(esbuild@0.27.3)(jiti@2.6.1)(tsx@4.21.0)(yaml@2.8.2))
 
-  packages/phoenix-evals:
+  packages/butterpaper-evals:
     dependencies:
       '@arizeai/openinference-core':
         specifier: ^2.0.0
@@ -593,7 +593,7 @@ importers:
         specifier: ^4.1.0
         version: 4.1.2(@opentelemetry/api@1.9.1)(@types/node@22.19.11)(msw@2.12.10(@types/node@22.19.11)(typescript@6.0.2))(vite@8.0.3(@types/node@22.19.11)(esbuild@0.27.3)(jiti@2.6.1)(tsx@4.21.0)(yaml@2.8.2))
 
-  packages/phoenix-otel:
+  packages/butterpaper-otel:
     dependencies:
       '@arizeai/openinference-core':
         specifier: ^2.0.7

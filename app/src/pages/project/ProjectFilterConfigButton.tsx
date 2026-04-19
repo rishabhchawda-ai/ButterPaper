@@ -11,8 +11,8 @@ import {
   PopoverArrow,
   Switch,
   View,
-} from "@phoenix/components";
-import { useProjectContext } from "@phoenix/contexts/ProjectContext";
+} from "@butterpaper/components";
+import { useProjectContext } from "@butterpaper/contexts/ProjectContext";
 
 /**
  * A button that opens a configuration popover for project filters.

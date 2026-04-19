@@ -1,16 +1,16 @@
 import { useMemo, useState } from "react";
 import { graphql, useFragment, useMutation } from "react-relay";
 
-import { Alert, Card, Flex, Link, Text, View } from "@phoenix/components";
-import { ProjectTraceRetentionPolicySelect } from "@phoenix/components/retention/ProjectTraceRetentionPolicySelect";
+import { Alert, Card, Flex, Link, Text, View } from "@butterpaper/components";
+import { ProjectTraceRetentionPolicySelect } from "@butterpaper/components/retention/ProjectTraceRetentionPolicySelect";
 import {
   useNotifySuccess,
   useViewerCanManageRetentionPolicy,
-} from "@phoenix/contexts";
+} from "@butterpaper/contexts";
 import {
   createPolicyDeletionSummaryText,
   createPolicyScheduleSummaryText,
-} from "@phoenix/utils/retentionPolicyUtils";
+} from "@butterpaper/utils/retentionPolicyUtils";
 
 import type { ProjectRetentionPolicyCard_policy$key } from "./__generated__/ProjectRetentionPolicyCard_policy.graphql";
 import type { ProjectRetentionPolicyCard_query$key } from "./__generated__/ProjectRetentionPolicyCard_query.graphql";

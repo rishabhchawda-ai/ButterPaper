@@ -11,7 +11,7 @@ from sqlalchemy import URL, NullPool, event
 from sqlalchemy.ext.asyncio import AsyncEngine, create_async_engine
 
 import phoenix
-from phoenix.db.engines import get_async_db_url
+from butterpaper.db.engines import get_async_db_url
 
 from .._helpers import _SCHEMA_PREFIX, _random_schema
 

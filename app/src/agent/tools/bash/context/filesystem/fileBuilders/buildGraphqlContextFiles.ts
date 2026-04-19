@@ -1,7 +1,7 @@
-import { PHOENIX_ROOT } from "@phoenix/agent/tools/bash/context/filesystem/pathConstants";
-import type { AgentPageContext } from "@phoenix/agent/tools/bash/context/pageContextTypes";
-import { authFetch } from "@phoenix/authFetch";
-import { BASE_URL } from "@phoenix/config";
+import { ButterPaper_ROOT } from "@butterpaper/agent/tools/bash/context/filesystem/pathConstants";
+import type { AgentPageContext } from "@butterpaper/agent/tools/bash/context/pageContextTypes";
+import { authFetch } from "@butterpaper/authFetch";
+import { BASE_URL } from "@butterpaper/config";
 
 import {
   buildDatasetRecipeFiles,
@@ -19,7 +19,7 @@ import {
   buildPromptRecipeFiles,
   buildPromptStarterFiles,
 } from "./graphql/prompt";
-import { PHOENIX_GQL_GUIDE } from "./graphql/shared";
+import { ButterPaper_GQL_GUIDE } from "./graphql/shared";
 import { buildTraceRecipeFiles, buildTraceStarterFiles } from "./graphql/trace";
 import type { GeneratedContextFile } from "./types";
 
@@ -79,8 +79,8 @@ async function fetchSchemaIntrospection(): Promise<string | null> {
 function buildFallbackStarterFiles(): GeneratedContextFile[] {
   return [
     {
-      path: `${PHOENIX_ROOT}/graphql/examples/discover-root-fields.sh`,
-      content: `phoenix-gql '{ __schema { queryType { name } types { name kind fields { name } } } }' --data-only | jq '..__schema.types[] | select(.kind == "OBJECT" and .name == "Query") | .fields[].name'
+      path: `${ButterPaper_ROOT}/graphql/examples/discover-root-fields.sh`,
+      content: `ButterPaper-gql '{ __schema { queryType { name } types { name kind fields { name } } } }' --data-only | jq '..__schema.types[] | select(.kind == "OBJECT" and .name == "Query") | .fields[].name'
 `,
     },
   ];
@@ -142,12 +142,12 @@ export async function buildGraphqlContextFiles(pageContext: AgentPageContext) {
 
   const entries: Array<[string, string]> = [
     [
-      `${PHOENIX_ROOT}/agent-start.md`,
+      `${ButterPaper_ROOT}/agent-start.md`,
       buildAgentStartGuide({ pageContext, recipePaths }),
     ],
-    [`${PHOENIX_ROOT}/graphql/README.md`, PHOENIX_GQL_GUIDE],
+    [`${ButterPaper_ROOT}/graphql/README.md`, ButterPaper_GQL_GUIDE],
     [
-      `${PHOENIX_ROOT}/graphql/current-page.md`,
+      `${ButterPaper_ROOT}/graphql/current-page.md`,
       buildCurrentPageGuide({ pageContext, recipePaths }),
     ],
     ...starterFiles.map((file): [string, string] => [file.path, file.content]),
@@ -155,7 +155,7 @@ export async function buildGraphqlContextFiles(pageContext: AgentPageContext) {
   ];
 
   if (schema) {
-    entries.push([`${PHOENIX_ROOT}/graphql/schema.json`, schema]);
+    entries.push([`${ButterPaper_ROOT}/graphql/schema.json`, schema]);
   }
 
   return Object.fromEntries(entries);

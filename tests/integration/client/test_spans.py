@@ -9,7 +9,7 @@ from typing import Any, Sequence, cast
 
 import pandas as pd
 import pytest
-from phoenix.client.__generated__ import v1
+from butterpaper.client.__generated__ import v1
 from strawberry.relay import GlobalID
 from typing_extensions import TypeAlias
 
@@ -48,8 +48,8 @@ class TestClientForSpanAnnotationsRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -167,8 +167,8 @@ class TestClientForSpanAnnotationsRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -259,7 +259,7 @@ class TestClientForSpanAnnotationsRetrieval:
         _app: _AppInfo,
     ) -> None:
         """Supplying multiple or no parameters should error."""
-        from phoenix.client import Client
+        from butterpaper.client import Client
 
         spans_client = Client(base_url=_app.base_url).spans
         project_name = _existing_project.name
@@ -345,8 +345,8 @@ class TestClientForSpanAnnotationsRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -485,8 +485,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -530,8 +530,8 @@ class TestClientForSpansRetrieval:
         """Test that start_time and end_time filters work correctly."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -670,8 +670,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -714,8 +714,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -752,8 +752,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -817,8 +817,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -847,8 +847,8 @@ class TestClientForSpansRetrieval:
         api_key = _app.admin_secret
 
         import httpx
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -877,8 +877,8 @@ class TestClientForSpansRetrieval:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -938,8 +938,8 @@ class TestClientForSpanCreation:
         """Test basic span creation, duplicates, and error handling in one efficient test."""
         api_key = _app.admin_secret
 
-        from phoenix.client import Client
-        from phoenix.client.exceptions import SpanCreationError
+        from butterpaper.client import Client
+        from butterpaper.client.exceptions import SpanCreationError
 
         client = Client(base_url=_app.base_url, api_key=api_key)
 
@@ -1081,9 +1081,9 @@ class TestClientForSpanCreation:
 
             api_key = _app.admin_secret
 
-            from phoenix.client import AsyncClient
-            from phoenix.client import Client as SyncClient
-            from phoenix.client.helpers.spans import (
+            from butterpaper.client import AsyncClient
+            from butterpaper.client import Client as SyncClient
+            from butterpaper.client.helpers.spans import (
                 dataframe_to_spans,
                 uniquify_spans,
                 uniquify_spans_dataframe,
@@ -1227,8 +1227,8 @@ class TestClientForSpanCreation:
         """Test efficient batch span creation and retrieval."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1277,8 +1277,8 @@ class TestClientForSpanCreation:
     ) -> None:
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1517,8 +1517,8 @@ class TestClientForSpanCreation:
         """
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1609,8 +1609,8 @@ class TestClientForSpanCreation:
         """
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1841,8 +1841,8 @@ class TestClientForSpanNotes:
 
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1902,8 +1902,8 @@ class TestClientForSpanDeletion:
         """Test deleting a span by OpenTelemetry span_id."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -1976,8 +1976,8 @@ class TestClientForSpanDeletion:
         """Test deleting a span by Phoenix Global ID."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -2061,8 +2061,8 @@ class TestClientForSpanDeletion:
         """Test that deleting a parent span orphans its children but doesn't delete them."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -2175,8 +2175,8 @@ class TestClientForSpanDeletion:
         api_key = _app.admin_secret
 
         import httpx
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
@@ -2202,8 +2202,8 @@ class TestClientForSpanDeletion:
         """Test that timeout parameter is properly handled."""
         api_key = _app.admin_secret
 
-        from phoenix.client import AsyncClient
-        from phoenix.client import Client as SyncClient
+        from butterpaper.client import AsyncClient
+        from butterpaper.client import Client as SyncClient
 
         Client = AsyncClient if is_async else SyncClient  # type: ignore[unused-ignore]
 
